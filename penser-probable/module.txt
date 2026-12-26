@@ -2,7 +2,7 @@ id: penser-probable
 genre: cursus
 nom: Penser en probabilités
 description: Remplacer « oui ou non » par « combien de chances », et changer d'avis au bon moment.
-version: 0.1.0
+version: 0.1.1
 base: 0.1.0
 groupe: base | Remplacer « oui ou non » par « combien de chances »
 groupe: decider | Décider sans être sûr

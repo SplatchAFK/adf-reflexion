@@ -7,6 +7,6 @@ ressource: Wikipédia, Terre rare | https://fr.wikipedia.org/wiki/Terre_rare | f
 ressource: Wikipédia, Industrie des semi-conducteurs | https://fr.wikipedia.org/wiki/Industrie_des_semi-conducteurs | français | article | CC BY-SA
 ressource: Wikipedia, Rare-earth element | https://en.wikipedia.org/wiki/Rare-earth_element | anglais | article | CC BY-SA
 ressource: Wikipedia, Semiconductor industry | https://en.wikipedia.org/wiki/Semiconductor_industry | anglais | article | CC BY-SA
-ressource: Wikipedia, 2020–2023 global chip shortage | https://en.wikipedia.org/wiki/2020%E2%80%932023_global_chip_shortage | anglais | article | CC BY-SA
+ressource: Wikipedia, 2020-2023 global chip shortage | https://en.wikipedia.org/wiki/2020%E2%80%932023_global_chip_shortage | anglais | article | CC BY-SA
 ressource: Wikipedia, TSMC | https://en.wikipedia.org/wiki/TSMC | anglais | article | CC BY-SA
 ressource: Wikipedia, Technology policy | https://en.wikipedia.org/wiki/Technology_policy | anglais | article | CC BY-SA

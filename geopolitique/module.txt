@@ -2,7 +2,7 @@ id: geopolitique
 genre: cursus
 nom: La géopolitique
 description: Qui veut quoi, et pourquoi là : lire une carte, un détroit, une alliance.
-version: 0.1.0
+version: 0.1.1
 base: 0.1.0
 groupe: bases | Lire une carte du pouvoir
 groupe: regles | Les règles entre les pays

@@ -4,7 +4,7 @@ genre: liens
 ressource: Dive into Deep Learning, Temporal-Difference Learning | https://d2l.ai/chapter_reinforcement-learning/qlearning.html | anglais | cours | CC BY-SA
 ressource: Wikipédia, Problème du bandit manchot | https://fr.wikipedia.org/wiki/Probl%C3%A8me_du_bandit_manchot | français | article | CC BY-SA
 ressource: Wikipédia, Problème du secrétaire | https://fr.wikipedia.org/wiki/Probl%C3%A8me_du_secr%C3%A9taire | français | article | CC BY-SA
-ressource: Wikipedia, Exploration–exploitation dilemma | https://en.wikipedia.org/wiki/Exploration%E2%80%93exploitation_dilemma | anglais | article | CC BY-SA
+ressource: Wikipedia, Exploration-exploitation dilemma | https://en.wikipedia.org/wiki/Exploration%E2%80%93exploitation_dilemma | anglais | article | CC BY-SA
 ressource: Wikipedia, Multi-armed bandit | https://en.wikipedia.org/wiki/Multi-armed_bandit | anglais | article | CC BY-SA
 ressource: Wikipedia, Optimal stopping | https://en.wikipedia.org/wiki/Optimal_stopping | anglais | article | CC BY-SA
 ressource: Wikipedia, Secretary problem | https://en.wikipedia.org/wiki/Secretary_problem | anglais | article | CC BY-SA
