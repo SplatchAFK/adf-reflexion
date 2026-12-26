@@ -1,0 +1,11 @@
+titre: L'Union européenne
+genre: liens
+
+ressource: Vikidia, Union européenne | https://fr.vikidia.org/wiki/Union_europ%C3%A9enne | français | cours | CC BY-SA
+ressource: Wikibooks, The European Union/Institutions | https://en.wikibooks.org/wiki/International_Relations/The_European_Union/Institutions | anglais | cours | CC BY-SA
+ressource: Wikipédia, Union européenne | https://fr.wikipedia.org/wiki/Union_europ%C3%A9enne | français | article | CC BY-SA
+ressource: Wikipédia, Institutions de l'Union européenne | https://fr.wikipedia.org/wiki/Institutions_de_l'Union_europ%C3%A9enne | français | article | CC BY-SA
+ressource: Wikipédia, Marché commun européen | https://fr.wikipedia.org/wiki/March%C3%A9_commun_europ%C3%A9en | français | article | CC BY-SA
+ressource: Wikipédia, Parlement européen | https://fr.wikipedia.org/wiki/Parlement_europ%C3%A9en | français | article | CC BY-SA
+ressource: Wikipedia, European Union | https://en.wikipedia.org/wiki/European_Union | anglais | article | CC BY-SA
+ressource: Wikipedia, History of the European Union | https://en.wikipedia.org/wiki/History_of_the_European_Union | anglais | article | CC BY-SA

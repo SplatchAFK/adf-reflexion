@@ -1,0 +1,12 @@
+titre: Le Moyen Âge, ici et ailleurs
+genre: liens
+
+ressource: Vikidia, Moyen Âge | https://fr.vikidia.org/wiki/Moyen_%C3%82ge | français | cours | CC BY-SA
+ressource: Wikibooks, Ancient Kingdoms of Africa | https://en.wikibooks.org/wiki/World_History/Ancient_Kingdoms_of_Africa | anglais | cours | CC BY-SA
+ressource: Wikibooks, The Middle Ages in Europe | https://en.wikibooks.org/wiki/World_History/The_Middle_Ages_in_Europe | anglais | cours | CC BY-SA
+ressource: Wikipédia, Moyen Âge | https://fr.wikipedia.org/wiki/Moyen_%C3%82ge | français | article | CC BY-SA
+ressource: Wikipédia, Âge d'or de l'Islam | https://fr.wikipedia.org/wiki/%C3%82ge_d'or_de_l'Islam | français | article | CC BY-SA
+ressource: Wikipédia, Empire byzantin | https://fr.wikipedia.org/wiki/Empire_byzantin | français | article | CC BY-SA
+ressource: Wikipédia, Empire du Mali | https://fr.wikipedia.org/wiki/Empire_du_Mali | français | article | CC BY-SA
+ressource: Wikipedia, Islamic Golden Age | https://en.wikipedia.org/wiki/Islamic_Golden_Age | anglais | article | CC BY-SA
+ressource: Wikipedia, Black Death | https://en.wikipedia.org/wiki/Black_Death | anglais | article | CC BY-SA

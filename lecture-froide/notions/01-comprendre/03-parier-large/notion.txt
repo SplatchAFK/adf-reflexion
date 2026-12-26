@@ -1,0 +1,11 @@
+titre: Lancer une hypothèse, puis l'affiner
+genre: liens
+
+ressource: Wikibooks, Reasoning and Decision Making | https://en.wikibooks.org/wiki/Cognitive_Psychology_and_Cognitive_Neuroscience/Reasoning_and_Decision_Making | anglais | cours | CC BY-SA
+ressource: Wikipédia, Abduction (logique) | https://fr.wikipedia.org/wiki/Abduction_(logique) | français | article | CC BY-SA
+ressource: Wikipédia, Hypothèse | https://fr.wikipedia.org/wiki/Hypoth%C3%A8se | français | article | CC BY-SA
+ressource: Wikipedia, Cold reading | https://en.wikipedia.org/wiki/Cold_reading | anglais | article | CC BY-SA
+ressource: Wikipedia, Abductive reasoning | https://en.wikipedia.org/wiki/Abductive_reasoning | anglais | article | CC BY-SA
+ressource: Wikipedia, Hypothesis | https://en.wikipedia.org/wiki/Hypothesis | anglais | article | CC BY-SA
+ressource: Wikipedia, Bayesian inference | https://en.wikipedia.org/wiki/Bayesian_inference | anglais | article | CC BY-SA
+ressource: Wikipedia, Twenty questions | https://en.wikipedia.org/wiki/Twenty_questions | anglais | article | CC BY-SA

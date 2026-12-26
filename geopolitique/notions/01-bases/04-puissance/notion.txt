@@ -1,0 +1,11 @@
+titre: Ce qui rend un pays puissant
+genre: liens
+
+ressource: Wikibooks, Liberal International Theory vs. International Realism Theory | https://en.wikibooks.org/wiki/International_Relations/Liberal_International_Theory_vs._International_Realism_Theory | anglais | cours | CC BY-SA
+ressource: Wikipédia, Puissance (relations internationales) | https://fr.wikipedia.org/wiki/Puissance_(relations_internationales) | français | article | CC BY-SA
+ressource: Wikipédia, Soft power | https://fr.wikipedia.org/wiki/Soft_power | français | article | CC BY-SA
+ressource: Wikipédia, Superpuissance | https://fr.wikipedia.org/wiki/Superpuissance | français | article | CC BY-SA
+ressource: Wikipédia, Hégémonie | https://fr.wikipedia.org/wiki/H%C3%A9g%C3%A9monie | français | article | CC BY-SA
+ressource: Wikipedia, Soft power | https://en.wikipedia.org/wiki/Soft_power | anglais | article | CC BY-SA
+ressource: Wikipedia, Hard power | https://en.wikipedia.org/wiki/Hard_power | anglais | article | CC BY-SA
+ressource: Wikipedia, Great power | https://en.wikipedia.org/wiki/Great_power | anglais | article | CC BY-SA

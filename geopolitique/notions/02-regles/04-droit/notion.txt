@@ -1,0 +1,11 @@
+titre: Le droit de la guerre
+genre: liens
+
+ressource: Wikibooks, War and Peace in a Globalised World | https://en.wikibooks.org/wiki/International_Relations/War_and_Peace_in_a_Globalised_World | anglais | cours | CC BY-SA
+ressource: Wikipédia, Droit international humanitaire | https://fr.wikipedia.org/wiki/Droit_international_humanitaire | français | article | CC BY-SA
+ressource: Wikipédia, Conventions de Genève | https://fr.wikipedia.org/wiki/Conventions_de_Gen%C3%A8ve | français | article | CC BY-SA
+ressource: Wikipédia, Cour pénale internationale | https://fr.wikipedia.org/wiki/Cour_p%C3%A9nale_internationale | français | article | CC BY-SA
+ressource: Wikipédia, Crime de guerre | https://fr.wikipedia.org/wiki/Crime_de_guerre | français | article | CC BY-SA
+ressource: Wikipedia, Geneva Conventions | https://en.wikipedia.org/wiki/Geneva_Conventions | anglais | article | CC BY-SA
+ressource: Wikipedia, International Criminal Court | https://en.wikipedia.org/wiki/International_Criminal_Court | anglais | article | CC BY-SA
+ressource: Wikipedia, War crime | https://en.wikipedia.org/wiki/War_crime | anglais | article | CC BY-SA

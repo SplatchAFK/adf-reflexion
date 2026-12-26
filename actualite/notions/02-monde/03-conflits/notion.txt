@@ -1,0 +1,11 @@
+titre: Suivre une guerre avec prudence
+genre: liens
+
+ressource: Wikibooks, The Causes of War | https://en.wikibooks.org/wiki/International_Relations/The_Causes_of_War | anglais | cours | CC BY-SA
+ressource: Wikipédia, Propagande | https://fr.wikipedia.org/wiki/Propagande | français | article | CC BY-SA
+ressource: Wikipédia, Brouillard de guerre | https://fr.wikipedia.org/wiki/Brouillard_de_guerre | français | article | CC BY-SA
+ressource: Wikipédia, Liste des guerres contemporaines | https://fr.wikipedia.org/wiki/Liste_des_guerres_contemporaines | français | article | CC BY-SA
+ressource: Our World in Data, War and Peace | https://ourworldindata.org/war-and-peace | anglais | article | CC BY
+ressource: Wikipedia, Fog of war | https://en.wikipedia.org/wiki/Fog_of_war | anglais | article | CC BY-SA
+ressource: Wikipedia, Propaganda | https://en.wikipedia.org/wiki/Propaganda | anglais | article | CC BY-SA
+ressource: Wikipedia, List of ongoing armed conflicts | https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts | anglais | article | CC BY-SA

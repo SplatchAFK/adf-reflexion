@@ -1,0 +1,11 @@
+titre: Les alliances
+genre: liens
+
+ressource: Wikibooks, International Organisations | https://en.wikibooks.org/wiki/International_Relations/International_Organisations | anglais | cours | CC BY-SA
+ressource: Wikipédia, Organisation du traité de l'Atlantique nord | https://fr.wikipedia.org/wiki/Organisation_du_trait%C3%A9_de_l'Atlantique_nord | français | article | CC BY-SA
+ressource: Wikipédia, BRICS+ | https://fr.wikipedia.org/wiki/BRICS%2B | français | article | CC BY-SA
+ressource: Wikipédia, Union africaine | https://fr.wikipedia.org/wiki/Union_africaine | français | article | CC BY-SA
+ressource: Wikipedia, NATO | https://en.wikipedia.org/wiki/NATO | anglais | article | CC BY-SA
+ressource: Wikipedia, BRICS | https://en.wikipedia.org/wiki/BRICS | anglais | article | CC BY-SA
+ressource: Wikipedia, Military alliance | https://en.wikipedia.org/wiki/Military_alliance | anglais | article | CC BY-SA
+ressource: Wikipedia, Collective security | https://en.wikipedia.org/wiki/Collective_security | anglais | article | CC BY-SA

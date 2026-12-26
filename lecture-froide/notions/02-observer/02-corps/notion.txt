@@ -1,0 +1,10 @@
+titre: Le corps parle, mais pas si clairement
+genre: liens
+
+ressource: Wikiversity, Facial Action Coding System | https://en.wikiversity.org/wiki/Motivation_and_emotion/Book/2014/Facial_Action_Coding_System | anglais | cours | CC BY-SA
+ressource: Wikipédia, Communication non verbale | https://fr.wikipedia.org/wiki/Communication_non_verbale | français | article | CC BY-SA
+ressource: Wikipedia, Nonverbal communication | https://en.wikipedia.org/wiki/Nonverbal_communication | anglais | article | CC BY-SA
+ressource: Wikipedia, Body language | https://en.wikipedia.org/wiki/Body_language | anglais | article | CC BY-SA
+ressource: Wikipedia, Microexpression | https://en.wikipedia.org/wiki/Microexpression | anglais | article | CC BY-SA
+ressource: Wikipedia, Kinesics | https://en.wikipedia.org/wiki/Kinesics | anglais | article | CC BY-SA
+ressource: Wikipedia, Facial expression | https://en.wikipedia.org/wiki/Facial_expression | anglais | article | CC BY-SA

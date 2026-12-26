@@ -1,0 +1,9 @@
+id: estimer
+genre: cursus
+nom: Le calcul de Fermi
+description: Trouver un ordre de grandeur avec presque rien : couper la question, estimer chaque morceau, multiplier.
+version: 0.1.0
+base: 0.1.0
+groupe: methode | La méthode de Fermi
+groupe: reperes | Se construire des repères
+groupe: servir | S'en servir pour de vrai

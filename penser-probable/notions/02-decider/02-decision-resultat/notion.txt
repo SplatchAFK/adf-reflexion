@@ -1,0 +1,11 @@
+titre: Une bonne décision peut mal finir
+genre: liens
+
+ressource: Wikibooks, Decision Making and Reasoning | https://en.wikibooks.org/wiki/Cognitive_Psychology_and_Cognitive_Neuroscience/Decision_Making_and_Reasoning | anglais | cours | CC BY-SA
+ressource: Wikipédia, Biais rétrospectif | https://fr.wikipedia.org/wiki/Biais_r%C3%A9trospectif | français | article | CC BY-SA
+ressource: Wikipédia, Prise de décision | https://fr.wikipedia.org/wiki/Prise_de_d%C3%A9cision | français | article | CC BY-SA
+ressource: Wikipedia, Outcome bias | https://en.wikipedia.org/wiki/Outcome_bias | anglais | article | CC BY-SA
+ressource: Wikipedia, Hindsight bias | https://en.wikipedia.org/wiki/Hindsight_bias | anglais | article | CC BY-SA
+ressource: Wikipedia, Moral luck | https://en.wikipedia.org/wiki/Moral_luck | anglais | article | CC BY-SA
+ressource: Wikipedia, Decision quality | https://en.wikipedia.org/wiki/Decision_quality | anglais | article | CC BY-SA
+ressource: Wikipedia, Decision-making | https://en.wikipedia.org/wiki/Decision-making | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: On ne voit que ceux qui restent
+genre: liens
+
+ressource: Learning statistics with R, A brief introduction to research design | https://learningstatisticswithr.com/02-studydesign.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Biais des survivants | https://fr.wikipedia.org/wiki/Biais_des_survivants | français | article | CC BY-SA
+ressource: Wikipédia, Biais de sélection | https://fr.wikipedia.org/wiki/Biais_de_s%C3%A9lection | français | article | CC BY-SA
+ressource: Wikipedia, Survivorship bias | https://en.wikipedia.org/wiki/Survivorship_bias | anglais | article | CC BY-SA
+ressource: Wikipedia, Selection bias | https://en.wikipedia.org/wiki/Selection_bias | anglais | article | CC BY-SA
+ressource: Wikipedia, Sampling bias | https://en.wikipedia.org/wiki/Sampling_bias | anglais | article | CC BY-SA
+ressource: Wikipedia, Publication bias | https://en.wikipedia.org/wiki/Publication_bias | anglais | article | CC BY-SA
+ressource: Wikipedia, Abraham Wald | https://en.wikipedia.org/wiki/Abraham_Wald | anglais | article | CC BY-SA

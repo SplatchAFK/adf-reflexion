@@ -1,0 +1,11 @@
+titre: Ce qu'on a le droit de faire
+genre: liens
+
+ressource: Privacy Guides, Pourquoi la vie privée est importante | https://www.privacyguides.org/fr/basics/why-privacy-matters/ | français | cours | CC BY-SA
+ressource: Wikipédia, Vie privée | https://fr.wikipedia.org/wiki/Vie_priv%C3%A9e | français | article | CC BY-SA
+ressource: Wikipédia, Règlement général sur la protection des données | https://fr.wikipedia.org/wiki/R%C3%A8glement_g%C3%A9n%C3%A9ral_sur_la_protection_des_donn%C3%A9es | français | article | CC BY-SA
+ressource: Wikipedia, Informed consent | https://en.wikipedia.org/wiki/Informed_consent | anglais | article | CC BY-SA
+ressource: Wikipedia, Privacy | https://en.wikipedia.org/wiki/Privacy | anglais | article | CC BY-SA
+ressource: Wikipedia, Ethics | https://en.wikipedia.org/wiki/Ethics | anglais | article | CC BY-SA
+ressource: Wikipedia, Profiling (information science) | https://en.wikipedia.org/wiki/Profiling_(information_science) | anglais | article | CC BY-SA
+ressource: Wikipedia, Personality rights | https://en.wikipedia.org/wiki/Personality_rights | anglais | article | CC BY-SA

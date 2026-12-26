@@ -1,0 +1,10 @@
+titre: La dissuasion et la théorie des choix
+genre: liens
+
+ressource: Wikibooks, The Causes of War | https://en.wikibooks.org/wiki/International_Relations/The_Causes_of_War | anglais | cours | CC BY-SA
+ressource: Wikipédia, Dissuasion nucléaire | https://fr.wikipedia.org/wiki/Dissuasion_nucl%C3%A9aire | français | article | CC BY-SA
+ressource: Wikipédia, Dilemme du prisonnier | https://fr.wikipedia.org/wiki/Dilemme_du_prisonnier | français | article | CC BY-SA
+ressource: Wikipédia, Théorie des jeux | https://fr.wikipedia.org/wiki/Th%C3%A9orie_des_jeux | français | article | CC BY-SA
+ressource: Wikipedia, Deterrence theory | https://en.wikipedia.org/wiki/Deterrence_theory | anglais | article | CC BY-SA
+ressource: Wikipedia, Prisoner's dilemma | https://en.wikipedia.org/wiki/Prisoner's_dilemma | anglais | article | CC BY-SA
+ressource: Wikipedia, Mutually assured destruction | https://en.wikipedia.org/wiki/Mutually_assured_destruction | anglais | article | CC BY-SA

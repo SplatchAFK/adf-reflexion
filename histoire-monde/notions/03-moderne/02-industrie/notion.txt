@@ -1,0 +1,11 @@
+titre: La révolution industrielle
+genre: liens
+
+ressource: Vikidia, Révolution industrielle | https://fr.vikidia.org/wiki/R%C3%A9volution_industrielle | français | cours | CC BY-SA
+ressource: Vikidia, Machine à vapeur | https://fr.vikidia.org/wiki/Machine_%C3%A0_vapeur | français | cours | CC BY-SA
+ressource: Wikibooks, The Industrial Revolution | https://en.wikibooks.org/wiki/World_History/The_Industrial_Revolution | anglais | cours | CC BY-SA
+ressource: Wikipédia, Révolution industrielle | https://fr.wikipedia.org/wiki/R%C3%A9volution_industrielle | français | article | CC BY-SA
+ressource: Wikipédia, Machine à vapeur | https://fr.wikipedia.org/wiki/Machine_%C3%A0_vapeur | français | article | CC BY-SA
+ressource: Wikipedia, Industrial Revolution | https://en.wikipedia.org/wiki/Industrial_Revolution | anglais | article | CC BY-SA
+ressource: Our World in Data, Economic Growth | https://ourworldindata.org/economic-growth | anglais | article | CC BY
+ressource: Wikipedia, Labour movement | https://en.wikipedia.org/wiki/Labour_movement | anglais | article | CC BY-SA

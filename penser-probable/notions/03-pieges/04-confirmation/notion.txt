@@ -1,0 +1,11 @@
+titre: Chercher ce qui pourrait nous donner tort
+genre: liens
+
+ressource: Wikiversity, Confirmation bias motivation | https://en.wikiversity.org/wiki/Motivation_and_emotion/Book/2018/Confirmation_bias_motivation | anglais | cours | CC BY-SA
+ressource: Wikipédia, Biais de confirmation | https://fr.wikipedia.org/wiki/Biais_de_confirmation | français | article | CC BY-SA
+ressource: Wikipédia, Réfutabilité | https://fr.wikipedia.org/wiki/R%C3%A9futabilit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipédia, Tâche de sélection de Wason | https://fr.wikipedia.org/wiki/T%C3%A2che_de_s%C3%A9lection_de_Wason | français | article | CC BY-SA
+ressource: Wikipedia, Confirmation bias | https://en.wikipedia.org/wiki/Confirmation_bias | anglais | article | CC BY-SA
+ressource: Wikipedia, Falsifiability | https://en.wikipedia.org/wiki/Falsifiability | anglais | article | CC BY-SA
+ressource: Wikipedia, Wason selection task | https://en.wikipedia.org/wiki/Wason_selection_task | anglais | article | CC BY-SA
+ressource: Wikipedia, Motivated reasoning | https://en.wikipedia.org/wiki/Motivated_reasoning | anglais | article | CC BY-SA

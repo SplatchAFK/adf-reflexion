@@ -1,0 +1,11 @@
+titre: Demander à plusieurs, puis faire la moyenne
+genre: liens
+
+ressource: Wikibooks, Software Estimation | https://en.wikibooks.org/wiki/Introduction_to_Software_Engineering/Project_Management/Software_Estimation | anglais | cours | CC BY-SA
+ressource: Wikipédia, La Sagesse des foules | https://fr.wikipedia.org/wiki/La_Sagesse_des_foules | français | article | CC BY-SA
+ressource: Wikipédia, Méthode de Delphes | https://fr.wikipedia.org/wiki/M%C3%A9thode_de_Delphes | français | article | CC BY-SA
+ressource: Wikipedia, Wisdom of the crowd | https://en.wikipedia.org/wiki/Wisdom_of_the_crowd | anglais | article | CC BY-SA
+ressource: Wikipedia, The Wisdom of Crowds | https://en.wikipedia.org/wiki/The_Wisdom_of_Crowds | anglais | article | CC BY-SA
+ressource: Wikipedia, Delphi method | https://en.wikipedia.org/wiki/Delphi_method | anglais | article | CC BY-SA
+ressource: Wikipedia, Planning poker | https://en.wikipedia.org/wiki/Planning_poker | anglais | article | CC BY-SA
+ressource: Wikipedia, Anchoring effect | https://en.wikipedia.org/wiki/Anchoring_effect | anglais | article | CC BY-SA

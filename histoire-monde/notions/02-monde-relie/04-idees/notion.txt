@@ -1,0 +1,10 @@
+titre: L'imprimerie, les sciences, les Lumières
+genre: liens
+
+ressource: Vikidia, Imprimerie | https://fr.vikidia.org/wiki/Imprimerie | français | cours | CC BY-SA
+ressource: Wikibooks, Scientific Revolution and Enlightenment | https://en.wikibooks.org/wiki/European_History/Scientific_Revolution_and_Enlightenment | anglais | cours | CC BY-SA
+ressource: Wikipédia, Imprimerie | https://fr.wikipedia.org/wiki/Imprimerie | français | article | CC BY-SA
+ressource: Wikipédia, Révolution scientifique | https://fr.wikipedia.org/wiki/R%C3%A9volution_scientifique | français | article | CC BY-SA
+ressource: Wikipédia, Lumières (philosophie) | https://fr.wikipedia.org/wiki/Lumi%C3%A8res_(philosophie) | français | article | CC BY-SA
+ressource: Wikipedia, Scientific Revolution | https://en.wikipedia.org/wiki/Scientific_Revolution | anglais | article | CC BY-SA
+ressource: Wikipedia, Age of Enlightenment | https://en.wikipedia.org/wiki/Age_of_Enlightenment | anglais | article | CC BY-SA

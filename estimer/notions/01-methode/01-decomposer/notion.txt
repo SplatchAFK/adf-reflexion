@@ -1,0 +1,11 @@
+titre: Couper une question énorme en petites questions
+genre: liens
+
+ressource: Wikiversity, Estimation | https://en.wikiversity.org/wiki/Estimation | anglais | cours | CC BY-SA
+ressource: Wikipédia, Estimation de Fermi | https://fr.wikipedia.org/wiki/Estimation_de_Fermi | français | article | CC BY-SA
+ressource: Wikipédia, Enrico Fermi | https://fr.wikipedia.org/wiki/Enrico_Fermi | français | article | CC BY-SA
+ressource: Wikipedia, Estimation | https://en.wikipedia.org/wiki/Estimation | anglais | article | CC BY-SA
+ressource: Wikipedia, Fermi problem | https://en.wikipedia.org/wiki/Fermi_problem | anglais | article | CC BY-SA
+ressource: Wikipedia, Back-of-the-envelope calculation | https://en.wikipedia.org/wiki/Back-of-the-envelope_calculation | anglais | article | CC BY-SA
+ressource: Wikipedia, Problem solving | https://en.wikipedia.org/wiki/Problem_solving | anglais | article | CC BY-SA
+ressource: Wikipedia, Guesstimate | https://en.wikipedia.org/wiki/Guesstimate | anglais | article | CC BY-SA

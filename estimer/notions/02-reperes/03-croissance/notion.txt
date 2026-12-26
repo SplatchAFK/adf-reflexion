@@ -1,0 +1,11 @@
+titre: Sentir une croissance qui double
+genre: liens
+
+ressource: Wikiversity, Quantitative literacy course | https://en.wikiversity.org/wiki/Eventmath/Quantitative_literacy_course | anglais | cours | CC BY-SA
+ressource: Exercism, Grains | https://exercism.org/fr/tracks/python/exercises/grains | français | exercice | MIT
+ressource: Wikipédia, Croissance exponentielle | https://fr.wikipedia.org/wiki/Croissance_exponentielle | français | article | CC BY-SA
+ressource: Wikipédia, Problème de l'échiquier de Sissa | https://fr.wikipedia.org/wiki/Probl%C3%A8me_de_l'%C3%A9chiquier_de_Sissa | français | article | CC BY-SA
+ressource: Wikipedia, Exponential growth | https://en.wikipedia.org/wiki/Exponential_growth | anglais | article | CC BY-SA
+ressource: Wikipedia, Doubling time | https://en.wikipedia.org/wiki/Doubling_time | anglais | article | CC BY-SA
+ressource: Wikipedia, Rule of 72 | https://en.wikipedia.org/wiki/Rule_of_72 | anglais | article | CC BY-SA
+ressource: Wikipedia, Wheat and chessboard problem | https://en.wikipedia.org/wiki/Wheat_and_chessboard_problem | anglais | article | CC BY-SA

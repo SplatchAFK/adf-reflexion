@@ -1,0 +1,11 @@
+titre: Rare ne veut pas dire impossible
+genre: liens
+
+ressource: Wikiversity, Risk-as-feelings | https://en.wikiversity.org/wiki/Motivation_and_emotion/Book/2022/Risk-as-feelings | anglais | cours | CC BY-SA
+ressource: Wikipédia, Théorie du cygne noir | https://fr.wikipedia.org/wiki/Th%C3%A9orie_du_cygne_noir | français | article | CC BY-SA
+ressource: Wikipédia, Loi de Littlewood | https://fr.wikipedia.org/wiki/Loi_de_Littlewood | français | article | CC BY-SA
+ressource: Wikipedia, Black swan theory | https://en.wikipedia.org/wiki/Black_swan_theory | anglais | article | CC BY-SA
+ressource: Wikipedia, Fat-tailed distribution | https://en.wikipedia.org/wiki/Fat-tailed_distribution | anglais | article | CC BY-SA
+ressource: Wikipedia, Tail risk | https://en.wikipedia.org/wiki/Tail_risk | anglais | article | CC BY-SA
+ressource: Wikipedia, Law of truly large numbers | https://en.wikipedia.org/wiki/Law_of_truly_large_numbers | anglais | article | CC BY-SA
+ressource: Wikipedia, Rare event sampling | https://en.wikipedia.org/wiki/Rare_event_sampling | anglais | article | CC BY-SA

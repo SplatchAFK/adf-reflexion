@@ -1,0 +1,11 @@
+titre: Les indépendances
+genre: liens
+
+ressource: Vikidia, Décolonisation | https://fr.vikidia.org/wiki/D%C3%A9colonisation | français | cours | CC BY-SA
+ressource: Vikidia, Nelson Mandela | https://fr.vikidia.org/wiki/Nelson_Mandela | français | cours | CC BY-SA
+ressource: Wikibooks, The Collapse of Imperialism - Freedom, Change, and Revolution | https://en.wikibooks.org/wiki/World_History/The_Collapse_of_Imperialism_-_Freedom,_Change,_and_Revolution | anglais | cours | CC BY-SA
+ressource: Wikipédia, Décolonisation | https://fr.wikipedia.org/wiki/D%C3%A9colonisation | français | article | CC BY-SA
+ressource: Wikipédia, Guerre d'Algérie | https://fr.wikipedia.org/wiki/Guerre_d'Alg%C3%A9rie | français | article | CC BY-SA
+ressource: Wikipédia, Conférence de Bandung | https://fr.wikipedia.org/wiki/Conf%C3%A9rence_de_Bandung | français | article | CC BY-SA
+ressource: Wikipédia, Apartheid | https://fr.wikipedia.org/wiki/Apartheid | français | article | CC BY-SA
+ressource: Wikipedia, Decolonization | https://en.wikipedia.org/wiki/Decolonization | anglais | article | CC BY-SA

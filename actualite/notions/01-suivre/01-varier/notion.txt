@@ -1,0 +1,11 @@
+titre: Lire plusieurs sources, de plusieurs pays
+genre: liens
+
+ressource: Vikidia, Journal | https://fr.vikidia.org/wiki/Journal | français | cours | CC BY-SA
+ressource: Global Voices, l'actualité racontée depuis partout | https://fr.globalvoices.org/ | français | article | CC BY
+ressource: Wikinews, écrire l'actualité à plusieurs | https://fr.wikinews.org/wiki/Accueil | français | article | CC BY-SA
+ressource: Wikipédia, Agence de presse | https://fr.wikipedia.org/wiki/Agence_de_presse | français | article | CC BY-SA
+ressource: Wikipedia, Concentration of media ownership | https://en.wikipedia.org/wiki/Concentration_of_media_ownership | anglais | article | CC BY-SA
+ressource: Wikipedia, News agency | https://en.wikipedia.org/wiki/News_agency | anglais | article | CC BY-SA
+ressource: Wikipedia, Media pluralism | https://en.wikipedia.org/wiki/Media_pluralism | anglais | article | CC BY-SA
+ressource: Wikipedia, Media bias | https://en.wikipedia.org/wiki/Media_bias | anglais | article | CC BY-SA

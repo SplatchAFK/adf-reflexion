@@ -1,0 +1,10 @@
+titre: Le retour vers la moyenne
+genre: liens
+
+ressource: Learning statistics with R, A brief introduction to research design | https://learningstatisticswithr.com/02-studydesign.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Régression vers la moyenne | https://fr.wikipedia.org/wiki/R%C3%A9gression_vers_la_moyenne | français | article | CC BY-SA
+ressource: Wikipedia, Regression toward the mean | https://en.wikipedia.org/wiki/Regression_toward_the_mean | anglais | article | CC BY-SA
+ressource: Wikipedia, Regression fallacy | https://en.wikipedia.org/wiki/Regression_fallacy | anglais | article | CC BY-SA
+ressource: Wikipedia, Placebo | https://en.wikipedia.org/wiki/Placebo | anglais | article | CC BY-SA
+ressource: Wikipedia, Natural experiment | https://en.wikipedia.org/wiki/Natural_experiment | anglais | article | CC BY-SA
+ressource: Wikipedia, Treatment and control groups | https://en.wikipedia.org/wiki/Treatment_and_control_groups | anglais | article | CC BY-SA

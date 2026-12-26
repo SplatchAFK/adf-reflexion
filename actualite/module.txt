@@ -1,0 +1,9 @@
+id: actualite
+genre: cursus
+nom: Suivre l'actualité
+description: Savoir ce qui se passe dans le monde, avec plusieurs sources et la tête froide.
+version: 0.1.0
+base: 0.1.0
+groupe: suivre | Suivre ce qui se passe
+groupe: monde | Comprendre le monde avec des chiffres
+groupe: esprit | Garder la tête froide

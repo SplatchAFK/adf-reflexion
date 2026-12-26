@@ -1,0 +1,11 @@
+titre: Voir un sens là où il n'y a que du hasard
+genre: liens
+
+ressource: Wikiversity, Gambling addiction motivation | https://en.wikiversity.org/wiki/Motivation_and_emotion/Book/2018/Gambling_addiction_motivation | anglais | cours | CC BY-SA
+ressource: Wikipédia, Apophénie | https://fr.wikipedia.org/wiki/Apoph%C3%A9nie | français | article | CC BY-SA
+ressource: Wikipédia, Erreur du parieur | https://fr.wikipedia.org/wiki/Erreur_du_parieur | français | article | CC BY-SA
+ressource: Wikipedia, Apophenia | https://en.wikipedia.org/wiki/Apophenia | anglais | article | CC BY-SA
+ressource: Wikipedia, Clustering illusion | https://en.wikipedia.org/wiki/Clustering_illusion | anglais | article | CC BY-SA
+ressource: Wikipedia, Gambler's fallacy | https://en.wikipedia.org/wiki/Gambler's_fallacy | anglais | article | CC BY-SA
+ressource: Wikipedia, Texas sharpshooter fallacy | https://en.wikipedia.org/wiki/Texas_sharpshooter_fallacy | anglais | article | CC BY-SA
+ressource: Wikipedia, Hot hand | https://en.wikipedia.org/wiki/Hot_hand | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: La guerre froide
+genre: liens
+
+ressource: Vikidia, Guerre froide | https://fr.vikidia.org/wiki/Guerre_froide | français | cours | CC BY-SA
+ressource: Vikidia, Mur de Berlin | https://fr.vikidia.org/wiki/Mur_de_Berlin | français | cours | CC BY-SA
+ressource: Wikibooks, Europe: 1945 to Present | https://en.wikibooks.org/wiki/European_History/Europe:_1945_to_Present | anglais | cours | CC BY-SA
+ressource: Wikipédia, Guerre froide | https://fr.wikipedia.org/wiki/Guerre_froide | français | article | CC BY-SA
+ressource: Wikipédia, Crise des missiles de Cuba | https://fr.wikipedia.org/wiki/Crise_des_missiles_de_Cuba | français | article | CC BY-SA
+ressource: Wikipédia, Mur de Berlin | https://fr.wikipedia.org/wiki/Mur_de_Berlin | français | article | CC BY-SA
+ressource: Wikipédia, Dislocation de l'URSS | https://fr.wikipedia.org/wiki/Dislocation_de_l'URSS | français | article | CC BY-SA
+ressource: Wikipedia, Cold War | https://en.wikipedia.org/wiki/Cold_War | anglais | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Les élections et les régimes politiques
+genre: liens
+
+ressource: Vikidia, Démocratie | https://fr.vikidia.org/wiki/D%C3%A9mocratie | français | cours | CC BY-SA
+ressource: Wikipédia, Démocratie | https://fr.wikipedia.org/wiki/D%C3%A9mocratie | français | article | CC BY-SA
+ressource: Wikipédia, Séparation des pouvoirs | https://fr.wikipedia.org/wiki/S%C3%A9paration_des_pouvoirs | français | article | CC BY-SA
+ressource: Wikipédia, Système électoral | https://fr.wikipedia.org/wiki/Syst%C3%A8me_%C3%A9lectoral | français | article | CC BY-SA
+ressource: Wikipédia, Régime politique | https://fr.wikipedia.org/wiki/R%C3%A9gime_politique | français | article | CC BY-SA
+ressource: Our World in Data, Democracy | https://ourworldindata.org/democracy | anglais | article | CC BY
+ressource: Wikipedia, Electoral system | https://en.wikipedia.org/wiki/Electoral_system | anglais | article | CC BY-SA

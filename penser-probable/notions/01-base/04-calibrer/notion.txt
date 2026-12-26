@@ -1,0 +1,10 @@
+titre: Être bien calibré : 70 %, ça doit marcher 7 fois sur 10
+genre: liens
+
+ressource: Wikibooks, Probability | https://en.wikibooks.org/wiki/Statistics/Probability | anglais | cours | CC BY-SA
+ressource: Wikipédia, Effet Dunning-Kruger | https://fr.wikipedia.org/wiki/Effet_Dunning-Kruger | français | article | CC BY-SA
+ressource: Wikipedia, Calibrated probability assessment | https://en.wikipedia.org/wiki/Calibrated_probability_assessment | anglais | article | CC BY-SA
+ressource: Wikipedia, Overconfidence effect | https://en.wikipedia.org/wiki/Overconfidence_effect | anglais | article | CC BY-SA
+ressource: Wikipedia, Brier score | https://en.wikipedia.org/wiki/Brier_score | anglais | article | CC BY-SA
+ressource: Wikipedia, Calibration (statistics) | https://en.wikipedia.org/wiki/Calibration_(statistics) | anglais | article | CC BY-SA
+ressource: Wikipedia, The Good Judgment Project | https://en.wikipedia.org/wiki/The_Good_Judgment_Project | anglais | article | CC BY-SA

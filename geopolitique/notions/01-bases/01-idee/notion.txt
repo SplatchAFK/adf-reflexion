@@ -1,0 +1,11 @@
+titre: La géopolitique, c'est quoi
+genre: liens
+
+ressource: Vikidia, Géopolitique | https://fr.vikidia.org/wiki/G%C3%A9opolitique | français | cours | CC BY-SA
+ressource: Wikibooks, International Relations | https://en.wikibooks.org/wiki/International_Relations | anglais | cours | CC BY-SA
+ressource: Wikipédia, Géopolitique | https://fr.wikipedia.org/wiki/G%C3%A9opolitique | français | article | CC BY-SA
+ressource: Wikipédia, Relations internationales | https://fr.wikipedia.org/wiki/Relations_internationales | français | article | CC BY-SA
+ressource: Wikipédia, Géographie politique | https://fr.wikipedia.org/wiki/G%C3%A9ographie_politique | français | article | CC BY-SA
+ressource: Wikipedia, Geopolitics | https://en.wikipedia.org/wiki/Geopolitics | anglais | article | CC BY-SA
+ressource: Wikipedia, International relations | https://en.wikipedia.org/wiki/International_relations | anglais | article | CC BY-SA
+ressource: Wikipedia, Power (international relations) | https://en.wikipedia.org/wiki/Power_(international_relations) | anglais | article | CC BY-SA

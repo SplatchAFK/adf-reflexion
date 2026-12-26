@@ -1,0 +1,10 @@
+titre: Vérifier avec les unités
+genre: liens
+
+ressource: Wikibooks, Measurements in Physics (2016) | https://en.wikibooks.org/wiki/IB_Physics/Measurements_and_Uncertainties_(2016)/Measurements_in_Physics_(2016) | anglais | cours | CC BY-SA
+ressource: Wikipédia, Analyse dimensionnelle | https://fr.wikipedia.org/wiki/Analyse_dimensionnelle | français | article | CC BY-SA
+ressource: Wikipédia, Système international d'unités | https://fr.wikipedia.org/wiki/Syst%C3%A8me_international_d'unit%C3%A9s | français | article | CC BY-SA
+ressource: Wikipédia, Conversion des unités | https://fr.wikipedia.org/wiki/Conversion_des_unit%C3%A9s | français | article | CC BY-SA
+ressource: Wikipedia, Dimensional analysis | https://en.wikipedia.org/wiki/Dimensional_analysis | anglais | article | CC BY-SA
+ressource: Wikipedia, Conversion of units | https://en.wikipedia.org/wiki/Conversion_of_units | anglais | article | CC BY-SA
+ressource: Wikipedia, Sanity check | https://en.wikipedia.org/wiki/Sanity_check | anglais | article | CC BY-SA

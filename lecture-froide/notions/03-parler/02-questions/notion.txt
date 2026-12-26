@@ -1,0 +1,11 @@
+titre: Poser la bonne question
+genre: liens
+
+ressource: Wikiversity, Motivational interviewing | https://en.wikiversity.org/wiki/Motivation_and_emotion/Book/2016/Motivational_interviewing | anglais | cours | CC BY-SA
+ressource: Wikipédia, Maïeutique (philosophie) | https://fr.wikipedia.org/wiki/Ma%C3%AFeutique_(philosophie) | français | article | CC BY-SA
+ressource: Wikipedia, Motivational interviewing | https://en.wikipedia.org/wiki/Motivational_interviewing | anglais | article | CC BY-SA
+ressource: Wikipedia, Open-ended question | https://en.wikipedia.org/wiki/Open-ended_question | anglais | article | CC BY-SA
+ressource: Wikipedia, Leading question | https://en.wikipedia.org/wiki/Leading_question | anglais | article | CC BY-SA
+ressource: Wikipedia, Socratic questioning | https://en.wikipedia.org/wiki/Socratic_questioning | anglais | article | CC BY-SA
+ressource: Wikipedia, Interview | https://en.wikipedia.org/wiki/Interview | anglais | article | CC BY-SA
+ressource: Wikipedia, Cognitive interview | https://en.wikipedia.org/wiki/Cognitive_interview | anglais | article | CC BY-SA

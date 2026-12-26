@@ -1,0 +1,11 @@
+titre: Écouter vraiment
+genre: liens
+
+ressource: Wikiversity, Empathy training | https://en.wikiversity.org/wiki/Motivation_and_emotion/Book/2023/Empathy_training | anglais | cours | CC BY-SA
+ressource: Wikipédia, Écoute active | https://fr.wikipedia.org/wiki/%C3%89coute_active | français | article | CC BY-SA
+ressource: Wikipédia, Empathie | https://fr.wikipedia.org/wiki/Empathie | français | article | CC BY-SA
+ressource: Wikipedia, Rapport | https://en.wikipedia.org/wiki/Rapport | anglais | article | CC BY-SA
+ressource: Wikipedia, Active listening | https://en.wikipedia.org/wiki/Active_listening | anglais | article | CC BY-SA
+ressource: Wikipedia, Reflective listening | https://en.wikipedia.org/wiki/Reflective_listening | anglais | article | CC BY-SA
+ressource: Wikipedia, Empathy | https://en.wikipedia.org/wiki/Empathy | anglais | article | CC BY-SA
+ressource: Wikipedia, Paraphrase | https://en.wikipedia.org/wiki/Paraphrase | anglais | article | CC BY-SA

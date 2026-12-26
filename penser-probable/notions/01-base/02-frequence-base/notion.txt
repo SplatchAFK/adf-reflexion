@@ -1,0 +1,11 @@
+titre: Partir de ce qui arrive d'habitude
+genre: liens
+
+ressource: Wikibooks, Reasoning and Decision Making | https://en.wikibooks.org/wiki/Cognitive_Psychology_and_Cognitive_Neuroscience/Reasoning_and_Decision_Making | anglais | cours | CC BY-SA
+ressource: Wikipédia, Sophisme de la fréquence de base | https://fr.wikipedia.org/wiki/Sophisme_de_la_fr%C3%A9quence_de_base | français | article | CC BY-SA
+ressource: Wikipédia, Erreur de conjonction | https://fr.wikipedia.org/wiki/Erreur_de_conjonction | français | article | CC BY-SA
+ressource: Wikipedia, Base rate | https://en.wikipedia.org/wiki/Base_rate | anglais | article | CC BY-SA
+ressource: Wikipedia, Base rate fallacy | https://en.wikipedia.org/wiki/Base_rate_fallacy | anglais | article | CC BY-SA
+ressource: Wikipedia, Reference class forecasting | https://en.wikipedia.org/wiki/Reference_class_forecasting | anglais | article | CC BY-SA
+ressource: Wikipedia, Representativeness heuristic | https://en.wikipedia.org/wiki/Representativeness_heuristic | anglais | article | CC BY-SA
+ressource: Wikipedia, Reference class problem | https://en.wikipedia.org/wiki/Reference_class_problem | anglais | article | CC BY-SA

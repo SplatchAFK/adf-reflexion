@@ -1,0 +1,10 @@
+titre: Regarder avant de conclure
+genre: liens
+
+ressource: Wikibooks, Research methods | https://en.wikibooks.org/wiki/Social_Psychology/Research_methods | anglais | cours | CC BY-SA
+ressource: Wikipédia, Cécité d'inattention | https://fr.wikipedia.org/wiki/C%C3%A9cit%C3%A9_d'inattention | français | article | CC BY-SA
+ressource: Wikipédia, Sherlock Holmes | https://fr.wikipedia.org/wiki/Sherlock_Holmes | français | article | CC BY-SA
+ressource: Wikipedia, Observation | https://en.wikipedia.org/wiki/Observation | anglais | article | CC BY-SA
+ressource: Wikipedia, Situation awareness | https://en.wikipedia.org/wiki/Situation_awareness | anglais | article | CC BY-SA
+ressource: Wikipedia, Inattentional blindness | https://en.wikipedia.org/wiki/Inattentional_blindness | anglais | article | CC BY-SA
+ressource: Wikipedia, Attention | https://en.wikipedia.org/wiki/Attention | anglais | article | CC BY-SA

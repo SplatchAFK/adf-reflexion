@@ -1,0 +1,11 @@
+titre: Les nombres à garder en tête
+genre: liens
+
+ressource: Wikiversity, Quantitative literacy course | https://en.wikiversity.org/wiki/Eventmath/Quantitative_literacy_course | anglais | cours | CC BY-SA
+ressource: Wikipédia, Population mondiale | https://fr.wikipedia.org/wiki/Population_mondiale | français | article | CC BY-SA
+ressource: Our World in Data, Population Growth | https://ourworldindata.org/population-growth | anglais | article | CC BY
+ressource: Wikipedia, Orders of magnitude (length) | https://en.wikipedia.org/wiki/Orders_of_magnitude_(length) | anglais | article | CC BY-SA
+ressource: Wikipedia, Orders of magnitude (numbers) | https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers) | anglais | article | CC BY-SA
+ressource: Wikipedia, Orders of magnitude (time) | https://en.wikipedia.org/wiki/Orders_of_magnitude_(time) | anglais | article | CC BY-SA
+ressource: Wikipedia, Orders of magnitude (data) | https://en.wikipedia.org/wiki/Orders_of_magnitude_(data) | anglais | article | CC BY-SA
+ressource: Wikipedia, Orders of magnitude (energy) | https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy) | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Un chiffre annoncé est-il possible ?
+genre: liens
+
+ressource: Wikiversity, Quantitative literacy course | https://en.wikiversity.org/wiki/Eventmath/Quantitative_literacy_course | anglais | cours | CC BY-SA
+ressource: Wikipédia, Vérification des faits | https://fr.wikipedia.org/wiki/V%C3%A9rification_des_faits | français | article | CC BY-SA
+ressource: Wikipedia, Fact-checking | https://en.wikipedia.org/wiki/Fact-checking | anglais | article | CC BY-SA
+ressource: Wikipedia, Misuse of statistics | https://en.wikipedia.org/wiki/Misuse_of_statistics | anglais | article | CC BY-SA
+ressource: Wikipedia, Lies, damned lies, and statistics | https://en.wikipedia.org/wiki/Lies,_damned_lies,_and_statistics | anglais | article | CC BY-SA
+ressource: Our World in Data, Global comparison: how much energy do people consume? | https://ourworldindata.org/per-capita-energy | anglais | article | CC BY
+ressource: Wikipedia, Numeracy | https://en.wikipedia.org/wiki/Numeracy | anglais | article | CC BY-SA
+ressource: Wikipedia, Innumeracy (book) | https://en.wikipedia.org/wiki/Innumeracy_(book) | anglais | article | CC BY-SA

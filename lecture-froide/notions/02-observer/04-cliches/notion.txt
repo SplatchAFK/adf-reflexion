@@ -1,0 +1,12 @@
+titre: L'indice ou le cliché ?
+genre: liens
+
+ressource: Wikiversity, Prejudice and emotion | https://en.wikiversity.org/wiki/Motivation_and_emotion/Book/2016/Prejudice_and_emotion | anglais | cours | CC BY-SA
+ressource: Wikibooks, Cognitive Social Psychology | https://en.wikibooks.org/wiki/Social_Psychology/Cognitive_Social_Psychology | anglais | cours | CC BY-SA
+ressource: Wikipédia, Stéréotype | https://fr.wikipedia.org/wiki/St%C3%A9r%C3%A9otype | français | article | CC BY-SA
+ressource: Wikipédia, Effet de halo | https://fr.wikipedia.org/wiki/Effet_de_halo | français | article | CC BY-SA
+ressource: Wikipedia, Stereotype | https://en.wikipedia.org/wiki/Stereotype | anglais | article | CC BY-SA
+ressource: Wikipedia, Implicit stereotype | https://en.wikipedia.org/wiki/Implicit_stereotype | anglais | article | CC BY-SA
+ressource: Wikipedia, Halo effect | https://en.wikipedia.org/wiki/Halo_effect | anglais | article | CC BY-SA
+ressource: Wikipedia, First impression (psychology) | https://en.wikipedia.org/wiki/First_impression_(psychology) | anglais | article | CC BY-SA
+ressource: Wikipedia, Fundamental attribution error | https://en.wikipedia.org/wiki/Fundamental_attribution_error | anglais | article | CC BY-SA

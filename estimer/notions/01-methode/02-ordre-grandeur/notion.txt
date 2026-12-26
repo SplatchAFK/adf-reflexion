@@ -1,0 +1,11 @@
+titre: L'ordre de grandeur, plutôt que le chiffre juste
+genre: liens
+
+ressource: Vikidia, Puissance (mathématiques) | https://fr.vikidia.org/wiki/Puissance_(math%C3%A9matiques) | français | cours | CC BY-SA
+ressource: Wikibooks, Scientific Notation, Significant Figures, and Rounding | https://en.wikibooks.org/wiki/FHSST_Physics/Units/Scientific_Notation,_Significant_Figures,_and_Rounding | anglais | cours | CC BY-SA
+ressource: Wikipédia, Ordre de grandeur | https://fr.wikipedia.org/wiki/Ordre_de_grandeur | français | article | CC BY-SA
+ressource: Wikipédia, Notation scientifique | https://fr.wikipedia.org/wiki/Notation_scientifique | français | article | CC BY-SA
+ressource: Wikipédia, Puissance d'un nombre | https://fr.wikipedia.org/wiki/Puissance_d'un_nombre | français | article | CC BY-SA
+ressource: Wikipedia, Order of magnitude | https://en.wikipedia.org/wiki/Order_of_magnitude | anglais | article | CC BY-SA
+ressource: Wikipedia, Scientific notation | https://en.wikipedia.org/wiki/Scientific_notation | anglais | article | CC BY-SA
+ressource: Wikipedia, Power of 10 | https://en.wikipedia.org/wiki/Power_of_10 | anglais | article | CC BY-SA

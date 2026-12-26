@@ -1,0 +1,11 @@
+titre: Trop petit, trop grand : encadrer
+genre: liens
+
+ressource: Wikibooks, Interval Estimation | https://en.wikibooks.org/wiki/Statistics/Interval_Estimation | anglais | cours | CC BY-SA
+ressource: Wikipédia, Moyenne géométrique | https://fr.wikipedia.org/wiki/Moyenne_g%C3%A9om%C3%A9trique | français | article | CC BY-SA
+ressource: Wikipédia, Intervalle de confiance | https://fr.wikipedia.org/wiki/Intervalle_de_confiance | français | article | CC BY-SA
+ressource: Wikipédia, Majorant ou minorant | https://fr.wikipedia.org/wiki/Majorant_ou_minorant | français | article | CC BY-SA
+ressource: Wikipedia, Upper and lower bounds | https://en.wikipedia.org/wiki/Upper_and_lower_bounds | anglais | article | CC BY-SA
+ressource: Wikipedia, Interval estimation | https://en.wikipedia.org/wiki/Interval_estimation | anglais | article | CC BY-SA
+ressource: Wikipedia, Geometric mean | https://en.wikipedia.org/wiki/Geometric_mean | anglais | article | CC BY-SA
+ressource: Wikipedia, Interval arithmetic | https://en.wikipedia.org/wiki/Interval_arithmetic | anglais | article | CC BY-SA

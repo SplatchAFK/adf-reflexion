@@ -1,0 +1,11 @@
+titre: Changer d'avis, un peu, à chaque indice
+genre: liens
+
+ressource: Learning statistics with R, Bayesian statistics | https://learningstatisticswithr.com/17-bayes.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Théorème de Bayes | https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Bayes | français | article | CC BY-SA
+ressource: Wikipédia, Inférence bayésienne | https://fr.wikipedia.org/wiki/Inf%C3%A9rence_bay%C3%A9sienne | français | article | CC BY-SA
+ressource: Wikipedia, Bayesian inference | https://en.wikipedia.org/wiki/Bayesian_inference | anglais | article | CC BY-SA
+ressource: Wikipedia, Bayes' theorem | https://en.wikipedia.org/wiki/Bayes'_theorem | anglais | article | CC BY-SA
+ressource: Wikipedia, Likelihood function | https://en.wikipedia.org/wiki/Likelihood_function | anglais | article | CC BY-SA
+ressource: Wikipedia, Prior probability | https://en.wikipedia.org/wiki/Prior_probability | anglais | article | CC BY-SA
+ressource: Wikipedia, Belief revision | https://en.wikipedia.org/wiki/Belief_revision | anglais | article | CC BY-SA

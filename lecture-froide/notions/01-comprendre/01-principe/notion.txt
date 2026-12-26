@@ -1,0 +1,11 @@
+titre: Le cold reading, c'est quoi
+genre: liens
+
+ressource: Wikibooks, Evolutionary Perspective on Social Cognitions | https://en.wikibooks.org/wiki/Cognitive_Psychology_and_Cognitive_Neuroscience/Evolutionary_Perspective_on_Social_Cognitions | anglais | cours | CC BY-SA
+ressource: Wikipédia, Mentalisme (illusionnisme) | https://fr.wikipedia.org/wiki/Mentalisme_(illusionnisme) | français | article | CC BY-SA
+ressource: Wikipédia, Lecture à froid | https://fr.wikipedia.org/wiki/Lecture_%C3%A0_froid | français | article | CC BY-SA
+ressource: Wikipedia, Theory of mind | https://en.wikipedia.org/wiki/Theory_of_mind | anglais | article | CC BY-SA
+ressource: Wikipedia, Cold reading | https://en.wikipedia.org/wiki/Cold_reading | anglais | article | CC BY-SA
+ressource: Wikipedia, Mentalism | https://en.wikipedia.org/wiki/Mentalism | anglais | article | CC BY-SA
+ressource: Wikipedia, Hot reading | https://en.wikipedia.org/wiki/Hot_reading | anglais | article | CC BY-SA
+ressource: Wikipedia, Psychic reading | https://en.wikipedia.org/wiki/Psychic_reading | anglais | article | CC BY-SA

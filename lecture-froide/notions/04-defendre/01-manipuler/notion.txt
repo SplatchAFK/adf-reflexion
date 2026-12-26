@@ -1,0 +1,11 @@
+titre: Reconnaître quand on te lit
+genre: liens
+
+ressource: Wikiversity, Emotional manipulation by others | https://en.wikiversity.org/wiki/Motivation_and_emotion/Book/2014/Emotional_manipulation_by_others | anglais | cours | CC BY-SA
+ressource: Wikipédia, Manipulation mentale | https://fr.wikipedia.org/wiki/Manipulation_mentale | français | article | CC BY-SA
+ressource: Wikipédia, Ingénierie sociale (sécurité de l'information) | https://fr.wikipedia.org/wiki/Ing%C3%A9nierie_sociale_(s%C3%A9curit%C3%A9_de_l'information) | français | article | CC BY-SA
+ressource: Wikipedia, Manipulation (psychology) | https://en.wikipedia.org/wiki/Manipulation_(psychology) | anglais | article | CC BY-SA
+ressource: Wikipedia, Social engineering (security) | https://en.wikipedia.org/wiki/Social_engineering_(security) | anglais | article | CC BY-SA
+ressource: Wikipedia, Persuasion | https://en.wikipedia.org/wiki/Persuasion | anglais | article | CC BY-SA
+ressource: Wikipedia, Elicitation technique | https://en.wikipedia.org/wiki/Elicitation_technique | anglais | article | CC BY-SA
+ressource: Wikipedia, Scam | https://en.wikipedia.org/wiki/Scam | anglais | article | CC BY-SA

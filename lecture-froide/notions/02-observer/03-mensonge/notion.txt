@@ -1,0 +1,10 @@
+titre: Pourquoi on repère mal un mensonge
+genre: liens
+
+ressource: Wikiversity, Pathological lying motivation | https://en.wikiversity.org/wiki/Motivation_and_emotion/Book/2019/Pathological_lying_motivation | anglais | cours | CC BY-SA
+ressource: Wikipédia, Mensonge | https://fr.wikipedia.org/wiki/Mensonge | français | article | CC BY-SA
+ressource: Wikipedia, Research interview | https://en.wikipedia.org/wiki/Research_interview | anglais | article | CC BY-SA
+ressource: Wikipedia, Lie detection | https://en.wikipedia.org/wiki/Lie_detection | anglais | article | CC BY-SA
+ressource: Wikipedia, Deception | https://en.wikipedia.org/wiki/Deception | anglais | article | CC BY-SA
+ressource: Wikipedia, Polygraph | https://en.wikipedia.org/wiki/Polygraph | anglais | article | CC BY-SA
+ressource: Wikipedia, Truth-default theory | https://en.wikipedia.org/wiki/Truth-default_theory | anglais | article | CC BY-SA

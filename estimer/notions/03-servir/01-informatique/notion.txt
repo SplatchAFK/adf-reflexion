@@ -1,0 +1,10 @@
+titre: Estimer en informatique : temps, place, coût
+genre: liens
+
+ressource: System Design Primer | https://github.com/donnemartin/system-design-primer | anglais | cours | CC BY
+ressource: Wikipédia, Analyse de la complexité des algorithmes | https://fr.wikipedia.org/wiki/Analyse_de_la_complexit%C3%A9_des_algorithmes | français | article | CC BY-SA
+ressource: Wikipédia, Préfixe binaire | https://fr.wikipedia.org/wiki/Pr%C3%A9fixe_binaire | français | article | CC BY-SA
+ressource: Wikipedia, Latency (engineering) | https://en.wikipedia.org/wiki/Latency_(engineering) | anglais | article | CC BY-SA
+ressource: Wikipedia, Capacity planning | https://en.wikipedia.org/wiki/Capacity_planning | anglais | article | CC BY-SA
+ressource: Wikipedia, Orders of magnitude (data) | https://en.wikipedia.org/wiki/Orders_of_magnitude_(data) | anglais | article | CC BY-SA
+ressource: Wikipedia, Performance engineering | https://en.wikipedia.org/wiki/Performance_engineering | anglais | article | CC BY-SA

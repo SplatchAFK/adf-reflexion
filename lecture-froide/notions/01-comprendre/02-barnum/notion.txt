@@ -1,0 +1,11 @@
+titre: Des phrases vraies pour tout le monde
+genre: liens
+
+ressource: Wikiversity, Confirmation bias motivation | https://en.wikiversity.org/wiki/Motivation_and_emotion/Book/2018/Confirmation_bias_motivation | anglais | cours | CC BY-SA
+ressource: Wikipédia, Effet Barnum | https://fr.wikipedia.org/wiki/Effet_Barnum | français | article | CC BY-SA
+ressource: Wikipédia, Biais de confirmation | https://fr.wikipedia.org/wiki/Biais_de_confirmation | français | article | CC BY-SA
+ressource: Wikipedia, Barnum effect | https://en.wikipedia.org/wiki/Barnum_effect | anglais | article | CC BY-SA
+ressource: Wikipedia, Subjective validation | https://en.wikipedia.org/wiki/Subjective_validation | anglais | article | CC BY-SA
+ressource: Wikipedia, Confirmation bias | https://en.wikipedia.org/wiki/Confirmation_bias | anglais | article | CC BY-SA
+ressource: Wikipedia, Horoscope | https://en.wikipedia.org/wiki/Horoscope | anglais | article | CC BY-SA
+ressource: Wikipedia, Personality test | https://en.wikipedia.org/wiki/Personality_test | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Combien ça rapporte en moyenne
+genre: liens
+
+ressource: Wikibooks, Reasoning and Decision Making | https://en.wikibooks.org/wiki/Cognitive_Psychology_and_Cognitive_Neuroscience/Reasoning_and_Decision_Making | anglais | cours | CC BY-SA
+ressource: Wikipédia, Espérance mathématique | https://fr.wikipedia.org/wiki/Esp%C3%A9rance_math%C3%A9matique | français | article | CC BY-SA
+ressource: Wikipédia, Paradoxe de Saint-Pétersbourg | https://fr.wikipedia.org/wiki/Paradoxe_de_Saint-P%C3%A9tersbourg | français | article | CC BY-SA
+ressource: Wikipédia, Théorie de la décision | https://fr.wikipedia.org/wiki/Th%C3%A9orie_de_la_d%C3%A9cision | français | article | CC BY-SA
+ressource: Wikipedia, Expected value | https://en.wikipedia.org/wiki/Expected_value | anglais | article | CC BY-SA
+ressource: Wikipedia, Expected utility hypothesis | https://en.wikipedia.org/wiki/Expected_utility_hypothesis | anglais | article | CC BY-SA
+ressource: Wikipedia, Decision theory | https://en.wikipedia.org/wiki/Decision_theory | anglais | article | CC BY-SA
+ressource: Wikipedia, Pascal's wager | https://en.wikipedia.org/wiki/Pascal's_wager | anglais | article | CC BY-SA

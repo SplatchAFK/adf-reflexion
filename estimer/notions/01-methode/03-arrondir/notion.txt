@@ -1,0 +1,10 @@
+titre: Arrondir sans perdre le sens
+genre: liens
+
+ressource: Wikibooks, Significant figures | https://en.wikibooks.org/wiki/Introduction_to_Chemical_Engineering_Processes/Significant_figures | anglais | cours | CC BY-SA
+ressource: Wikipédia, Arrondi (mathématiques) | https://fr.wikipedia.org/wiki/Arrondi_(math%C3%A9matiques) | français | article | CC BY-SA
+ressource: Wikipédia, Chiffre significatif | https://fr.wikipedia.org/wiki/Chiffre_significatif | français | article | CC BY-SA
+ressource: Wikipedia, Significant figures | https://en.wikipedia.org/wiki/Significant_figures | anglais | article | CC BY-SA
+ressource: Wikipedia, Approximation | https://en.wikipedia.org/wiki/Approximation | anglais | article | CC BY-SA
+ressource: Wikipedia, Rounding | https://en.wikipedia.org/wiki/Rounding | anglais | article | CC BY-SA
+ressource: Wikipedia, Rule of thumb | https://en.wikipedia.org/wiki/Rule_of_thumb | anglais | article | CC BY-SA

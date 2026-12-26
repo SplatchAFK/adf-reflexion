@@ -1,0 +1,10 @@
+id: lecture-froide
+genre: cursus
+nom: Le cold reading
+description: Faire des hypothèses sur une personne à partir de très peu d'indices, sans se raconter d'histoires.
+version: 0.1.0
+base: 0.1.0
+groupe: comprendre | Comment ça marche
+groupe: observer | Observer sans se tromper
+groupe: parler | Faire parler avec respect
+groupe: defendre | Ne pas se faire lire

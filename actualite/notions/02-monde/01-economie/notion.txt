@@ -1,0 +1,11 @@
+titre: Les mots de l'économie
+genre: liens
+
+ressource: Vikidia, Économie | https://fr.vikidia.org/wiki/%C3%89conomie | français | cours | CC BY-SA
+ressource: Vikidia, Inflation | https://fr.vikidia.org/wiki/Inflation | français | cours | CC BY-SA
+ressource: Wikipédia, Produit intérieur brut | https://fr.wikipedia.org/wiki/Produit_int%C3%A9rieur_brut | français | article | CC BY-SA
+ressource: Wikipédia, Inflation | https://fr.wikipedia.org/wiki/Inflation | français | article | CC BY-SA
+ressource: Wikipédia, Dette publique | https://fr.wikipedia.org/wiki/Dette_publique | français | article | CC BY-SA
+ressource: Wikipédia, Taux d'intérêt | https://fr.wikipedia.org/wiki/Taux_d'int%C3%A9r%C3%AAt | français | article | CC BY-SA
+ressource: Our World in Data, Economic Growth | https://ourworldindata.org/economic-growth | anglais | article | CC BY
+ressource: Wikipedia, Gross domestic product | https://en.wikipedia.org/wiki/Gross_domestic_product | anglais | article | CC BY-SA

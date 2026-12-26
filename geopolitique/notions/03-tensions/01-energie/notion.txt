@@ -1,0 +1,11 @@
+titre: L'énergie
+genre: liens
+
+ressource: Wikibooks, Environment and World Politics | https://en.wikibooks.org/wiki/International_Relations/Environment_and_World_Politics | anglais | cours | CC BY-SA
+ressource: Wikipédia, Géopolitique du pétrole | https://fr.wikipedia.org/wiki/G%C3%A9opolitique_du_p%C3%A9trole | français | article | CC BY-SA
+ressource: Wikipédia, Organisation des pays exportateurs de pétrole | https://fr.wikipedia.org/wiki/Organisation_des_pays_exportateurs_de_p%C3%A9trole | français | article | CC BY-SA
+ressource: Our World in Data, Energy Mix | https://ourworldindata.org/energy-mix | anglais | article | CC BY
+ressource: Our World in Data, Fossil Fuels | https://ourworldindata.org/fossil-fuels | anglais | article | CC BY
+ressource: Wikipedia, Energy security | https://en.wikipedia.org/wiki/Energy_security | anglais | article | CC BY-SA
+ressource: Wikipedia, OPEC | https://en.wikipedia.org/wiki/OPEC | anglais | article | CC BY-SA
+ressource: Wikipedia, Petroleum politics | https://en.wikipedia.org/wiki/Petroleum_politics | anglais | article | CC BY-SA

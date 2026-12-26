@@ -1,0 +1,11 @@
+titre: Les empires coloniaux
+genre: liens
+
+ressource: Vikidia, Colonisation | https://fr.vikidia.org/wiki/Colonisation | français | cours | CC BY-SA
+ressource: Wikibooks, European Imperialism and Nationalism | https://en.wikibooks.org/wiki/European_History/European_Imperialism_and_Nationalism | anglais | cours | CC BY-SA
+ressource: Wikipédia, Colonisation | https://fr.wikipedia.org/wiki/Colonisation | français | article | CC BY-SA
+ressource: Wikipédia, Empire colonial | https://fr.wikipedia.org/wiki/Empire_colonial | français | article | CC BY-SA
+ressource: Wikipédia, Conférence de Berlin | https://fr.wikipedia.org/wiki/Conf%C3%A9rence_de_Berlin | français | article | CC BY-SA
+ressource: Wikipedia, Scramble for Africa | https://en.wikipedia.org/wiki/Scramble_for_Africa | anglais | article | CC BY-SA
+ressource: Wikipedia, Colonialism | https://en.wikipedia.org/wiki/Colonialism | anglais | article | CC BY-SA
+ressource: Wikipedia, New Imperialism | https://en.wikipedia.org/wiki/New_Imperialism | anglais | article | CC BY-SA
