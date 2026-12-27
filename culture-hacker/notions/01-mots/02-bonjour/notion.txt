@@ -1,0 +1,11 @@
+titre: « Hello, world », foo, bar, Alice et Bob
+genre: liens
+
+ressource: Vikidia, Programmation informatique | https://fr.vikidia.org/wiki/Programmation_informatique | français | cours | CC BY-SA
+ressource: Rosetta Code, Hello world/Text | https://rosettacode.org/wiki/Hello_world/Text | anglais | exemples | GNU FDL
+ressource: Wikipédia, Hello world | https://fr.wikipedia.org/wiki/Hello_world | français | article | CC BY-SA
+ressource: Wikipédia, Variable métasyntaxique | https://fr.wikipedia.org/wiki/Variable_m%C3%A9tasyntaxique | français | article | CC BY-SA
+ressource: Wikipédia, Alice et Bob | https://fr.wikipedia.org/wiki/Alice_et_Bob | français | article | CC BY-SA
+ressource: Wikipedia, Hello, world | https://en.wikipedia.org/wiki/Hello,_world | anglais | article | CC BY-SA
+ressource: Wikipedia, Foobar | https://en.wikipedia.org/wiki/Foobar | anglais | article | CC BY-SA
+ressource: Wikipedia, Alice and Bob | https://en.wikipedia.org/wiki/Alice_and_Bob | anglais | article | CC BY-SA

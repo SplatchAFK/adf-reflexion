@@ -1,0 +1,11 @@
+titre: Dépendre des autres, ou pas
+genre: liens
+
+ressource: Vikidia, Union européenne | https://fr.vikidia.org/wiki/Union_europ%C3%A9enne | français | cours | CC BY-SA
+ressource: Wikibooks, The Geopolitics of TikTok | https://en.wikibooks.org/wiki/Lentis/The_Geopolitics_of_TikTok | anglais | cours | CC BY-SA
+ressource: Wikipédia, Souveraineté numérique | https://fr.wikipedia.org/wiki/Souverainet%C3%A9_num%C3%A9rique | français | article | CC BY-SA
+ressource: Wikipédia, CLOUD Act | https://fr.wikipedia.org/wiki/CLOUD_Act | français | article | CC BY-SA
+ressource: Wikipédia, Gaia-X | https://fr.wikipedia.org/wiki/Gaia-X | français | article | CC BY-SA
+ressource: Wikipedia, Data sovereignty | https://en.wikipedia.org/wiki/Data_sovereignty | anglais | article | CC BY-SA
+ressource: Wikipedia, CLOUD Act | https://en.wikipedia.org/wiki/CLOUD_Act | anglais | article | CC BY-SA
+ressource: Wikipedia, Gaia-X | https://en.wikipedia.org/wiki/Gaia-X | anglais | article | CC BY-SA

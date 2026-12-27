@@ -1,0 +1,12 @@
+titre: La guerre des navigateurs
+genre: liens
+
+ressource: Vikidia, Navigateur Web | https://fr.vikidia.org/wiki/Navigateur_Web | français | cours | CC BY-SA
+ressource: Vikidia, Mozilla Firefox | https://fr.vikidia.org/wiki/Mozilla_Firefox | français | cours | CC BY-SA
+ressource: Wikipédia, Navigateur web | https://fr.wikipedia.org/wiki/Navigateur_web | français | article | CC BY-SA
+ressource: Wikipédia, Usage des navigateurs web | https://fr.wikipedia.org/wiki/Usage_des_navigateurs_web | français | article | CC BY-SA
+ressource: Wikipédia, Netscape Navigator | https://fr.wikipedia.org/wiki/Netscape_Navigator | français | article | CC BY-SA
+ressource: Wikipédia, Internet Explorer | https://fr.wikipedia.org/wiki/Internet_Explorer | français | article | CC BY-SA
+ressource: Wikipedia, Browser wars | https://en.wikipedia.org/wiki/Browser_wars | anglais | article | CC BY-SA
+ressource: Wikipedia, United States v. Microsoft Corp. | https://en.wikipedia.org/wiki/United_States_v._Microsoft_Corp. | anglais | article | CC BY-SA
+ressource: Wikipedia, History of the web browser | https://en.wikipedia.org/wiki/History_of_the_web_browser | anglais | article | CC BY-SA

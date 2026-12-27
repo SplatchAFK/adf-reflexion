@@ -1,0 +1,11 @@
+titre: Combien de courant pour tout ça ?
+genre: liens
+
+ressource: Vikidia, Énergie | https://fr.vikidia.org/wiki/%C3%89nergie | français | cours | CC BY-SA
+ressource: Wikibooks, Jevons Paradox | https://en.wikibooks.org/wiki/Lentis/Jevons_Paradox | anglais | cours | CC BY-SA
+ressource: Wikipédia, Impact environnemental du numérique | https://fr.wikipedia.org/wiki/Impact_environnemental_du_num%C3%A9rique | français | article | CC BY-SA
+ressource: Wikipédia, Informatique durable | https://fr.wikipedia.org/wiki/Informatique_durable | français | article | CC BY-SA
+ressource: Wikipédia, Paradoxe de Jevons | https://fr.wikipedia.org/wiki/Paradoxe_de_Jevons | français | article | CC BY-SA
+ressource: Wikipedia, Green computing | https://en.wikipedia.org/wiki/Green_computing | anglais | article | CC BY-SA
+ressource: Wikipedia, Environmental impact of AI | https://en.wikipedia.org/wiki/Environmental_impact_of_AI | anglais | article | CC BY-SA
+ressource: Wikipedia, IT energy management | https://en.wikipedia.org/wiki/IT_energy_management | anglais | article | CC BY-SA

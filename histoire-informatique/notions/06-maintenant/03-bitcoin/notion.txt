@@ -1,0 +1,11 @@
+titre: Bitcoin, une monnaie sans banque
+genre: liens
+
+ressource: Vikidia, Bitcoin | https://fr.vikidia.org/wiki/Bitcoin | français | cours | CC BY-SA
+ressource: Wikibooks, History of Cryptocurrency | https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/History_of_Cryptocurrency | anglais | cours | CC BY-SA
+ressource: Wikipédia, Bitcoin | https://fr.wikipedia.org/wiki/Bitcoin | français | article | CC BY-SA
+ressource: Wikipédia, Satoshi Nakamoto | https://fr.wikipedia.org/wiki/Satoshi_Nakamoto | français | article | CC BY-SA
+ressource: Wikipédia, Blockchain | https://fr.wikipedia.org/wiki/Blockchain | français | article | CC BY-SA
+ressource: Wikipédia, Cypherpunk | https://fr.wikipedia.org/wiki/Cypherpunk | français | article | CC BY-SA
+ressource: Wikipedia, History of bitcoin | https://en.wikipedia.org/wiki/History_of_bitcoin | anglais | article | CC BY-SA
+ressource: Wikipedia, Ecash | https://en.wikipedia.org/wiki/Ecash | anglais | article | CC BY-SA

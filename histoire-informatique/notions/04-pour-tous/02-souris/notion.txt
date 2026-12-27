@@ -1,0 +1,11 @@
+titre: La souris, les fenêtres et les icônes
+genre: liens
+
+ressource: Wikibooks, Peripherals/Mouse | https://en.wikibooks.org/wiki/The_Computer_Revolution/Peripherals/Mouse | anglais | cours | CC BY-SA
+ressource: Wikipédia, Souris (informatique) | https://fr.wikipedia.org/wiki/Souris_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Douglas Engelbart | https://fr.wikipedia.org/wiki/Douglas_Engelbart | français | article | CC BY-SA
+ressource: Wikipédia, Palo Alto Research Center | https://fr.wikipedia.org/wiki/Palo_Alto_Research_Center | français | article | CC BY-SA
+ressource: Wikipédia, Xerox Alto | https://fr.wikipedia.org/wiki/Xerox_Alto | français | article | CC BY-SA
+ressource: Wikipédia, Interface graphique | https://fr.wikipedia.org/wiki/Interface_graphique | français | article | CC BY-SA
+ressource: Wikipedia, The Mother of All Demos | https://en.wikipedia.org/wiki/The_Mother_of_All_Demos | anglais | article | CC BY-SA
+ressource: Wikipedia, History of the graphical user interface | https://en.wikipedia.org/wiki/History_of_the_graphical_user_interface | anglais | article | CC BY-SA

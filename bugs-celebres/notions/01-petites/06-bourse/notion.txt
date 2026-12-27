@@ -1,0 +1,11 @@
+titre: 440 millions perdus en 45 minutes
+genre: liens
+
+ressource: Wikibooks, Program and High Frequency Trading | https://en.wikibooks.org/wiki/Lentis/Program_and_High_Frequency_Trading | anglais | cours | CC BY-SA
+ressource: Wikipédia, Transactions à haute fréquence | https://fr.wikipedia.org/wiki/Transactions_%C3%A0_haute_fr%C3%A9quence | français | article | CC BY-SA
+ressource: Wikipédia, Flash Crash de 2010 | https://fr.wikipedia.org/wiki/Flash_Crash_de_2010 | français | article | CC BY-SA
+ressource: Wikipédia, Trading algorithmique | https://fr.wikipedia.org/wiki/Trading_algorithmique | français | article | CC BY-SA
+ressource: Wikipedia, Knight Capital Group | https://en.wikipedia.org/wiki/Knight_Capital_Group | anglais | article | CC BY-SA
+ressource: Wikipedia, 2010 flash crash | https://en.wikipedia.org/wiki/2010_flash_crash | anglais | article | CC BY-SA
+ressource: Wikipedia, High-frequency trading | https://en.wikipedia.org/wiki/High-frequency_trading | anglais | article | CC BY-SA
+ressource: Wikipedia, Dead code | https://en.wikipedia.org/wiki/Dead_code | anglais | article | CC BY-SA

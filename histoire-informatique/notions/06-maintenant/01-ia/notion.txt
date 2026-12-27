@@ -1,0 +1,12 @@
+titre: L'IA, soixante-dix ans de hauts et de bas
+genre: liens
+
+ressource: Vikidia, Intelligence artificielle | https://fr.vikidia.org/wiki/Intelligence_artificielle | français | cours | CC BY-SA
+ressource: Vikidia, Garry Kasparov | https://fr.vikidia.org/wiki/Garry_Kasparov | français | cours | CC BY-SA
+ressource: Wikipédia, Histoire de l'intelligence artificielle | https://fr.wikipedia.org/wiki/Histoire_de_l'intelligence_artificielle | français | article | CC BY-SA
+ressource: Wikipédia, Conférence de Dartmouth | https://fr.wikipedia.org/wiki/Conf%C3%A9rence_de_Dartmouth | français | article | CC BY-SA
+ressource: Wikipédia, Deep Blue | https://fr.wikipedia.org/wiki/Deep_Blue | français | article | CC BY-SA
+ressource: Wikipédia, AlphaGo | https://fr.wikipedia.org/wiki/AlphaGo | français | article | CC BY-SA
+ressource: Wikipedia, AI winter | https://en.wikipedia.org/wiki/AI_winter | anglais | article | CC BY-SA
+ressource: Wikipedia, Dartmouth workshop | https://en.wikipedia.org/wiki/Dartmouth_workshop | anglais | article | CC BY-SA
+ressource: Our World in Data, The brief history of artificial intelligence: the world has changed fast - what might be next? | https://ourworldindata.org/brief-history-of-ai | anglais | article | CC BY

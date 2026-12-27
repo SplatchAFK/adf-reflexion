@@ -1,0 +1,11 @@
+titre: Les hackers au cinéma, vrai ou faux ?
+genre: liens
+
+ressource: Vikidia, Matrix | https://fr.vikidia.org/wiki/Matrix | français | cours | CC BY-SA
+ressource: Vikidia, Terminator | https://fr.vikidia.org/wiki/Terminator | français | cours | CC BY-SA
+ressource: Wikipédia, Wargames (film) | https://fr.wikipedia.org/wiki/Wargames_(film) | français | article | CC BY-SA
+ressource: Wikipédia, Matrix (film) | https://fr.wikipedia.org/wiki/Matrix_(film) | français | article | CC BY-SA
+ressource: Wikipédia, Mr. Robot (série télévisée) | https://fr.wikipedia.org/wiki/Mr._Robot_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e) | français | article | CC BY-SA
+ressource: Wikipédia, Hackers | https://fr.wikipedia.org/wiki/Hackers | français | article | CC BY-SA
+ressource: Wikipedia, WarGames | https://en.wikipedia.org/wiki/WarGames | anglais | article | CC BY-SA
+ressource: Wikipedia, HAL 9000 | https://en.wikipedia.org/wiki/HAL_9000 | anglais | article | CC BY-SA

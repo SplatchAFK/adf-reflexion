@@ -1,0 +1,11 @@
+titre: 2038, le prochain rendez-vous
+genre: liens
+
+ressource: Vikidia, Seconde (temps) | https://fr.vikidia.org/wiki/Seconde_(temps) | français | cours | CC BY-SA
+ressource: Vikidia, Temps | https://fr.vikidia.org/wiki/Temps | français | cours | CC BY-SA
+ressource: Wikipédia, Bug de l'an 2038 | https://fr.wikipedia.org/wiki/Bug_de_l'an_2038 | français | article | CC BY-SA
+ressource: Wikipédia, Heure Unix | https://fr.wikipedia.org/wiki/Heure_Unix | français | article | CC BY-SA
+ressource: Wikipédia, Seconde intercalaire | https://fr.wikipedia.org/wiki/Seconde_intercalaire | français | article | CC BY-SA
+ressource: Wikipedia, Year 2038 problem | https://en.wikipedia.org/wiki/Year_2038_problem | anglais | article | CC BY-SA
+ressource: Wikipedia, Unix time | https://en.wikipedia.org/wiki/Unix_time | anglais | article | CC BY-SA
+ressource: Wikipedia, Leap second | https://en.wikipedia.org/wiki/Leap_second | anglais | article | CC BY-SA

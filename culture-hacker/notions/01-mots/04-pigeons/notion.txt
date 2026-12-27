@@ -1,0 +1,11 @@
+titre: Internet par pigeon voyageur, et autres blagues sérieuses
+genre: liens
+
+ressource: Vikidia, Pigeon voyageur | https://fr.vikidia.org/wiki/Pigeon_voyageur | français | cours | CC BY-SA
+ressource: Vikidia, Poisson d'avril | https://fr.vikidia.org/wiki/Poisson_d'avril | français | cours | CC BY-SA
+ressource: Wikipédia, IP over Avian Carriers | https://fr.wikipedia.org/wiki/IP_over_Avian_Carriers | français | article | CC BY-SA
+ressource: Wikipédia, Request for comments | https://fr.wikipedia.org/wiki/Request_for_comments | français | article | CC BY-SA
+ressource: Wikipédia, Hyper Text Coffee Pot Control Protocol | https://fr.wikipedia.org/wiki/Hyper_Text_Coffee_Pot_Control_Protocol | français | article | CC BY-SA
+ressource: Wikipedia, IP over Avian Carriers | https://en.wikipedia.org/wiki/IP_over_Avian_Carriers | anglais | article | CC BY-SA
+ressource: Wikipedia, April Fools' Day Request for Comments | https://en.wikipedia.org/wiki/April_Fools'_Day_Request_for_Comments | anglais | article | CC BY-SA
+ressource: Wikipedia, Hyper Text Coffee Pot Control Protocol | https://en.wikipedia.org/wiki/Hyper_Text_Coffee_Pot_Control_Protocol | anglais | article | CC BY-SA

@@ -1,0 +1,12 @@
+titre: RTFM, 1337, et le problème entre la chaise et le clavier
+genre: liens
+
+ressource: Vikidia, Nétiquette | https://fr.vikidia.org/wiki/N%C3%A9tiquette | français | cours | CC BY-SA
+ressource: Wikibooks, Internet Subcultures | https://en.wikibooks.org/wiki/Lentis/Internet_Subcultures | anglais | cours | CC BY-SA
+ressource: Wikipédia, Jargon File | https://fr.wikipedia.org/wiki/Jargon_File | français | article | CC BY-SA
+ressource: Wikipédia, Leet speak | https://fr.wikipedia.org/wiki/Leet_speak | français | article | CC BY-SA
+ressource: Wikipédia, Culture numérique | https://fr.wikipedia.org/wiki/Culture_num%C3%A9rique | français | article | CC BY-SA
+ressource: Wikipedia, Jargon File | https://en.wikipedia.org/wiki/Jargon_File | anglais | article | CC BY-SA
+ressource: Wikipedia, RTFM | https://en.wikipedia.org/wiki/RTFM | anglais | article | CC BY-SA
+ressource: Wikipedia, User error | https://en.wikipedia.org/wiki/User_error | anglais | article | CC BY-SA
+ressource: Wikipedia, Internet slang | https://en.wikipedia.org/wiki/Internet_slang | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: L'Europe face aux plateformes et à l'IA
+genre: liens
+
+ressource: Vikidia, Commission européenne | https://fr.vikidia.org/wiki/Commission_europ%C3%A9enne | français | cours | CC BY-SA
+ressource: Vikidia, Parlement européen | https://fr.vikidia.org/wiki/Parlement_europ%C3%A9en | français | cours | CC BY-SA
+ressource: Wikipédia, Règlement sur les services numériques | https://fr.wikipedia.org/wiki/R%C3%A8glement_sur_les_services_num%C3%A9riques | français | article | CC BY-SA
+ressource: Wikipédia, Règlement sur les marchés numériques | https://fr.wikipedia.org/wiki/R%C3%A8glement_sur_les_march%C3%A9s_num%C3%A9riques | français | article | CC BY-SA
+ressource: Wikipédia, Règlement sur l'intelligence artificielle | https://fr.wikipedia.org/wiki/R%C3%A8glement_sur_l'intelligence_artificielle | français | article | CC BY-SA
+ressource: Wikipedia, Digital Services Act | https://en.wikipedia.org/wiki/Digital_Services_Act | anglais | article | CC BY-SA
+ressource: Wikipedia, Digital Markets Act | https://en.wikipedia.org/wiki/Digital_Markets_Act | anglais | article | CC BY-SA
+ressource: Wikipedia, Artificial Intelligence Act | https://en.wikipedia.org/wiki/Artificial_Intelligence_Act | anglais | article | CC BY-SA

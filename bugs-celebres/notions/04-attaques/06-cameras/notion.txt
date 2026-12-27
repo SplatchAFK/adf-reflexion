@@ -1,0 +1,11 @@
+titre: Mirai, quand les caméras attaquent
+genre: liens
+
+ressource: Wikibooks, Internet of Things (IoT) | https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Internet_of_Things_(IoT) | anglais | cours | CC BY-SA
+ressource: Wikipédia, Mirai (logiciel malveillant) | https://fr.wikipedia.org/wiki/Mirai_(logiciel_malveillant) | français | article | CC BY-SA
+ressource: Wikipédia, Botnet | https://fr.wikipedia.org/wiki/Botnet | français | article | CC BY-SA
+ressource: Wikipédia, Attaque par déni de service | https://fr.wikipedia.org/wiki/Attaque_par_d%C3%A9ni_de_service | français | article | CC BY-SA
+ressource: Wikipédia, Internet des objets | https://fr.wikipedia.org/wiki/Internet_des_objets | français | article | CC BY-SA
+ressource: Wikipedia, Mirai (malware) | https://en.wikipedia.org/wiki/Mirai_(malware) | anglais | article | CC BY-SA
+ressource: Wikipedia, DDoS attacks on Dyn | https://en.wikipedia.org/wiki/DDoS_attacks_on_Dyn | anglais | article | CC BY-SA
+ressource: Wikipedia, Botnet | https://en.wikipedia.org/wiki/Botnet | anglais | article | CC BY-SA

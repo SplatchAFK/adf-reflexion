@@ -1,0 +1,11 @@
+titre: La démoscène, de l'art dans 4 Ko
+genre: liens
+
+ressource: Vikidia, Demoscene | https://fr.vikidia.org/wiki/Demoscene | français | cours | CC BY-SA
+ressource: Wikipédia, Scène démo | https://fr.wikipedia.org/wiki/Sc%C3%A8ne_d%C3%A9mo | français | article | CC BY-SA
+ressource: Wikipédia, Chiptune | https://fr.wikipedia.org/wiki/Chiptune | français | article | CC BY-SA
+ressource: Wikipédia, .kkrieger | https://fr.wikipedia.org/wiki/.kkrieger | français | article | CC BY-SA
+ressource: Wikipédia, Commodore 64 | https://fr.wikipedia.org/wiki/Commodore_64 | français | article | CC BY-SA
+ressource: Wikipedia, Demoscene | https://en.wikipedia.org/wiki/Demoscene | anglais | article | CC BY-SA
+ressource: Wikipedia, Crack intro | https://en.wikipedia.org/wiki/Crack_intro | anglais | article | CC BY-SA
+ressource: Wikipedia, Assembly (demoparty) | https://en.wikipedia.org/wiki/Assembly_(demoparty) | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Le planeur, cinq cases devenues un emblème
+genre: liens
+
+ressource: Wikibooks, Cellular Automata | https://en.wikibooks.org/wiki/Cellular_Automata | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Conway's Game of Life | https://rosettacode.org/wiki/Conway's_Game_of_Life | anglais | exemples | GNU FDL
+ressource: Wikipédia, Jeu de la vie | https://fr.wikipedia.org/wiki/Jeu_de_la_vie | français | article | CC BY-SA
+ressource: Wikipédia, John Horton Conway | https://fr.wikipedia.org/wiki/John_Horton_Conway | français | article | CC BY-SA
+ressource: Wikipédia, Automate cellulaire | https://fr.wikipedia.org/wiki/Automate_cellulaire | français | article | CC BY-SA
+ressource: Wikipedia, Conway's Game of Life | https://en.wikipedia.org/wiki/Conway's_Game_of_Life | anglais | article | CC BY-SA
+ressource: Wikipedia, Glider (Conway's Game of Life) | https://en.wikipedia.org/wiki/Glider_(Conway's_Game_of_Life) | anglais | article | CC BY-SA
+ressource: Wikipedia, Gun (cellular automaton) | https://en.wikipedia.org/wiki/Gun_(cellular_automaton) | anglais | article | CC BY-SA

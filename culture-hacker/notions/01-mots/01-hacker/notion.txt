@@ -1,0 +1,11 @@
+titre: Un hacker n'est pas forcément un pirate
+genre: liens
+
+ressource: Vikidia, Hacker | https://fr.vikidia.org/wiki/Hacker | français | cours | CC BY-SA
+ressource: Wikibooks, Hacker Culture | https://en.wikibooks.org/wiki/Lentis/Hacker_Culture | anglais | cours | CC BY-SA
+ressource: Wikibooks, Pekka Himanen and The Hacker Ethic | https://en.wikibooks.org/wiki/Professionalism/Pekka_Himanen_and_The_Hacker_Ethic | anglais | cours | CC BY-SA
+ressource: Wikipédia, Hacker (sous-culture) | https://fr.wikipedia.org/wiki/Hacker_(sous-culture) | français | article | CC BY-SA
+ressource: Wikipédia, Steven Levy | https://fr.wikipedia.org/wiki/Steven_Levy | français | article | CC BY-SA
+ressource: Wikipedia, Hacker culture | https://en.wikipedia.org/wiki/Hacker_culture | anglais | article | CC BY-SA
+ressource: Wikipedia, Tech Model Railroad Club | https://en.wikipedia.org/wiki/Tech_Model_Railroad_Club | anglais | article | CC BY-SA
+ressource: Wikipedia, Hacker ethic | https://en.wikipedia.org/wiki/Hacker_ethic | anglais | article | CC BY-SA

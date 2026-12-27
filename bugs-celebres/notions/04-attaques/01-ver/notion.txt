@@ -1,0 +1,11 @@
+titre: Le ver Morris, une expérience qui échappe à son auteur
+genre: liens
+
+ressource: Vikidia, Virus informatique | https://fr.vikidia.org/wiki/Virus_informatique | français | cours | CC BY-SA
+ressource: Wikipédia, Ver informatique | https://fr.wikipedia.org/wiki/Ver_informatique | français | article | CC BY-SA
+ressource: Wikipédia, Morris (ver informatique) | https://fr.wikipedia.org/wiki/Morris_(ver_informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Robert Tappan Morris | https://fr.wikipedia.org/wiki/Robert_Tappan_Morris | français | article | CC BY-SA
+ressource: Wikipédia, Creeper (programme) | https://fr.wikipedia.org/wiki/Creeper_(programme) | français | article | CC BY-SA
+ressource: Wikipedia, Morris worm | https://en.wikipedia.org/wiki/Morris_worm | anglais | article | CC BY-SA
+ressource: Wikipedia, Computer worm | https://en.wikipedia.org/wiki/Computer_worm | anglais | article | CC BY-SA
+ressource: Wikipedia, Creeper and Reaper | https://en.wikipedia.org/wiki/Creeper_and_Reaper | anglais | article | CC BY-SA

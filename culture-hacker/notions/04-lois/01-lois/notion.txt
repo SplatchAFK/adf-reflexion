@@ -1,0 +1,11 @@
+titre: Moore, Brooks, Conway : des lois sans juge
+genre: liens
+
+ressource: Vikidia, Loi de Murphy | https://fr.vikidia.org/wiki/Loi_de_Murphy | français | cours | CC BY-SA
+ressource: Wikipédia, Loi de Moore | https://fr.wikipedia.org/wiki/Loi_de_Moore | français | article | CC BY-SA
+ressource: Wikipédia, Loi de Brooks | https://fr.wikipedia.org/wiki/Loi_de_Brooks | français | article | CC BY-SA
+ressource: Wikipédia, Loi de Conway | https://fr.wikipedia.org/wiki/Loi_de_Conway | français | article | CC BY-SA
+ressource: Wikipédia, Loi de Goodhart | https://fr.wikipedia.org/wiki/Loi_de_Goodhart | français | article | CC BY-SA
+ressource: Wikipedia, Brooks's law | https://en.wikipedia.org/wiki/Brooks's_law | anglais | article | CC BY-SA
+ressource: Wikipedia, Hofstadter's law | https://en.wikipedia.org/wiki/Hofstadter's_law | anglais | article | CC BY-SA
+ressource: Hacker Laws, les lois et principes de l'informatique | https://github.com/dwmkerr/hacker-laws | anglais | référence | CC BY-SA

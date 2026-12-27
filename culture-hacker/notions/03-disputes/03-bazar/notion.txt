@@ -1,0 +1,11 @@
+titre: La cathédrale et le bazar
+genre: liens
+
+ressource: Vikidia, Open source | https://fr.vikidia.org/wiki/Open_source | français | cours | CC BY-SA
+ressource: Guides open source, Open Source Guides | https://opensource.guide/fr/ | français | cours | CC BY
+ressource: Wikibooks, Eric Raymond and Open Source Software | https://en.wikibooks.org/wiki/Professionalism/Eric_Raymond_and_Open_Source_Software | anglais | cours | CC BY-SA
+ressource: Wikibooks, The Open-Source Movement | https://en.wikibooks.org/wiki/Lentis/The_Open-Source_Movement | anglais | cours | CC BY-SA
+ressource: Wikipédia, La Cathédrale et le Bazar | https://fr.wikipedia.org/wiki/La_Cath%C3%A9drale_et_le_Bazar | français | article | CC BY-SA
+ressource: Wikipédia, Eric Raymond | https://fr.wikipedia.org/wiki/Eric_Raymond | français | article | CC BY-SA
+ressource: Wikipedia, The Cathedral and the Bazaar | https://en.wikipedia.org/wiki/The_Cathedral_and_the_Bazaar | anglais | article | CC BY-SA
+ressource: Wikipedia, Linus's law | https://en.wikipedia.org/wiki/Linus's_law | anglais | article | CC BY-SA

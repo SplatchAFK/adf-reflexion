@@ -1,0 +1,11 @@
+titre: Parler d'une nouvelle sans se fâcher
+genre: liens
+
+ressource: Vikidia, Troll (Internet) | https://fr.vikidia.org/wiki/Troll_(Internet) | français | cours | CC BY-SA
+ressource: Wikibooks, Reasoning and Decision Making | https://en.wikibooks.org/wiki/Cognitive_Psychology_and_Cognitive_Neuroscience/Reasoning_and_Decision_Making | anglais | cours | CC BY-SA
+ressource: Wikipédia, Esprit critique | https://fr.wikipedia.org/wiki/Esprit_critique | français | article | CC BY-SA
+ressource: Wikipédia, Épouvantail (rhétorique) | https://fr.wikipedia.org/wiki/%C3%89pouvantail_(rh%C3%A9torique) | français | article | CC BY-SA
+ressource: Wikipédia, Principe de charité | https://fr.wikipedia.org/wiki/Principe_de_charit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipedia, Principle of charity | https://en.wikipedia.org/wiki/Principle_of_charity | anglais | article | CC BY-SA
+ressource: Wikipedia, Straw man | https://en.wikipedia.org/wiki/Straw_man | anglais | article | CC BY-SA
+ressource: Wikipedia, List of fallacies | https://en.wikipedia.org/wiki/List_of_fallacies | anglais | article | CC BY-SA

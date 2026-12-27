@@ -1,0 +1,11 @@
+titre: Faire une seule chose, et la faire bien
+genre: liens
+
+ressource: Cours de Python, université Paris Cité, Bonnes pratiques en programmation Python | https://python.sdv.u-pariscite.fr/16_bonnes_pratiques/ | français | cours | CC BY-SA
+ressource: Wikipédia, Philosophie d'Unix | https://fr.wikipedia.org/wiki/Philosophie_d'Unix | français | article | CC BY-SA
+ressource: Wikipédia, Principe KISS | https://fr.wikipedia.org/wiki/Principe_KISS | français | article | CC BY-SA
+ressource: Wikipédia, Zen de Python | https://fr.wikipedia.org/wiki/Zen_de_Python | français | article | CC BY-SA
+ressource: Wikipédia, Ne vous répétez pas | https://fr.wikipedia.org/wiki/Ne_vous_r%C3%A9p%C3%A9tez_pas | français | article | CC BY-SA
+ressource: Wikipedia, Unix philosophy | https://en.wikipedia.org/wiki/Unix_philosophy | anglais | article | CC BY-SA
+ressource: Wikipedia, Zen of Python | https://en.wikipedia.org/wiki/Zen_of_Python | anglais | article | CC BY-SA
+ressource: Wikipedia, Worse is better | https://en.wikipedia.org/wiki/Worse_is_better | anglais | article | CC BY-SA

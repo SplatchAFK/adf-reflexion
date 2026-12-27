@@ -1,0 +1,12 @@
+titre: Ceux qui restent dehors
+genre: liens
+
+ressource: Wikibooks, Cell Phones in Developing Countries | https://en.wikibooks.org/wiki/Lentis/Cell_Phones_in_Developing_Countries | anglais | cours | CC BY-SA
+ressource: Wikipédia, Fracture numérique | https://fr.wikipedia.org/wiki/Fracture_num%C3%A9rique | français | article | CC BY-SA
+ressource: Wikipédia, Illectronisme | https://fr.wikipedia.org/wiki/Illectronisme | français | article | CC BY-SA
+ressource: Wikipédia, Accessibilité du web | https://fr.wikipedia.org/wiki/Accessibilit%C3%A9_du_web | français | article | CC BY-SA
+ressource: Wikipédia, Accès à Internet | https://fr.wikipedia.org/wiki/Acc%C3%A8s_%C3%A0_Internet | français | article | CC BY-SA
+ressource: Wikipedia, Digital divide | https://en.wikipedia.org/wiki/Digital_divide | anglais | article | CC BY-SA
+ressource: Wikipedia, Global internet usage | https://en.wikipedia.org/wiki/Global_internet_usage | anglais | article | CC BY-SA
+ressource: Our World in Data, Internet | https://ourworldindata.org/internet | anglais | article | CC BY
+ressource: Wikipedia, Right to internet access | https://en.wikipedia.org/wiki/Right_to_internet_access | anglais | article | CC BY-SA

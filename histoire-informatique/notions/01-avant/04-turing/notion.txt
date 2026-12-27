@@ -1,0 +1,12 @@
+titre: Alan Turing et la machine Enigma
+genre: liens
+
+ressource: Vikidia, Alan Turing | https://fr.vikidia.org/wiki/Alan_Turing | français | cours | CC BY-SA
+ressource: Vikidia, Enigma | https://fr.vikidia.org/wiki/Enigma | français | cours | CC BY-SA
+ressource: Wikipédia, Alan Turing | https://fr.wikipedia.org/wiki/Alan_Turing | français | article | CC BY-SA
+ressource: Wikipédia, Enigma (machine) | https://fr.wikipedia.org/wiki/Enigma_(machine) | français | article | CC BY-SA
+ressource: Wikipédia, Cryptanalyse d'Enigma | https://fr.wikipedia.org/wiki/Cryptanalyse_d'Enigma | français | article | CC BY-SA
+ressource: Wikipédia, Bletchley Park | https://fr.wikipedia.org/wiki/Bletchley_Park | français | article | CC BY-SA
+ressource: Wikipédia, Marian Rejewski | https://fr.wikipedia.org/wiki/Marian_Rejewski | français | article | CC BY-SA
+ressource: Wikipedia, Cryptanalysis of the Enigma | https://en.wikipedia.org/wiki/Cryptanalysis_of_the_Enigma | anglais | article | CC BY-SA
+ressource: Wikipedia, Bombe | https://en.wikipedia.org/wiki/Bombe | anglais | article | CC BY-SA

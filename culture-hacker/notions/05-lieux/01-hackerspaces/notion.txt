@@ -1,0 +1,11 @@
+titre: Les hackerspaces et les grands rendez-vous
+genre: liens
+
+ressource: Vikidia, Fab lab | https://fr.vikidia.org/wiki/Fab_lab | français | cours | CC BY-SA
+ressource: Wikipédia, Hackerspace | https://fr.wikipedia.org/wiki/Hackerspace | français | article | CC BY-SA
+ressource: Wikipédia, Chaos Computer Club | https://fr.wikipedia.org/wiki/Chaos_Computer_Club | français | article | CC BY-SA
+ressource: Wikipédia, Chaos Communication Congress | https://fr.wikipedia.org/wiki/Chaos_Communication_Congress | français | article | CC BY-SA
+ressource: Wikipédia, DEF CON | https://fr.wikipedia.org/wiki/DEF_CON | français | article | CC BY-SA
+ressource: Wikipédia, Hackathon | https://fr.wikipedia.org/wiki/Hackathon | français | article | CC BY-SA
+ressource: Wikipedia, Hackerspace | https://en.wikipedia.org/wiki/Hackerspace | anglais | article | CC BY-SA
+ressource: Wikipedia, DEF CON | https://en.wikipedia.org/wiki/DEF_CON | anglais | article | CC BY-SA

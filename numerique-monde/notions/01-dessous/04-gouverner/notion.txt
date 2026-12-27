@@ -1,0 +1,11 @@
+titre: Qui gouverne Internet ?
+genre: liens
+
+ressource: Wikibooks, Introduction | https://en.wikibooks.org/wiki/Internet_Governance/Introduction | anglais | cours | CC BY-SA
+ressource: Wikibooks, Issues and Actors | https://en.wikibooks.org/wiki/Internet_Governance/Issues_and_Actors | anglais | cours | CC BY-SA
+ressource: Wikipédia, Gouvernance d'Internet | https://fr.wikipedia.org/wiki/Gouvernance_d'Internet | français | article | CC BY-SA
+ressource: Wikipédia, Internet Corporation for Assigned Names and Numbers | https://fr.wikipedia.org/wiki/Internet_Corporation_for_Assigned_Names_and_Numbers | français | article | CC BY-SA
+ressource: Wikipédia, Internet Engineering Task Force | https://fr.wikipedia.org/wiki/Internet_Engineering_Task_Force | français | article | CC BY-SA
+ressource: Wikipédia, World Wide Web Consortium | https://fr.wikipedia.org/wiki/World_Wide_Web_Consortium | français | article | CC BY-SA
+ressource: Wikipedia, Internet governance | https://en.wikipedia.org/wiki/Internet_governance | anglais | article | CC BY-SA
+ressource: Wikipedia, Jon Postel | https://en.wikipedia.org/wiki/Jon_Postel | anglais | article | CC BY-SA

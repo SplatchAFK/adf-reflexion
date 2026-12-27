@@ -1,0 +1,11 @@
+titre: Lire une étude ou un chiffre
+genre: liens
+
+ressource: Vikidia, Méthode scientifique | https://fr.vikidia.org/wiki/M%C3%A9thode_scientifique | français | cours | CC BY-SA
+ressource: Vikidia, Sondage | https://fr.vikidia.org/wiki/Sondage | français | cours | CC BY-SA
+ressource: Learning statistics with R, A brief introduction to research design | https://learningstatisticswithr.com/02-studydesign.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Évaluation par les pairs | https://fr.wikipedia.org/wiki/%C3%89valuation_par_les_pairs | français | article | CC BY-SA
+ressource: Wikipédia, Crise de la reproductibilité | https://fr.wikipedia.org/wiki/Crise_de_la_reproductibilit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipédia, ArXiv | https://fr.wikipedia.org/wiki/ArXiv | français | article | CC BY-SA
+ressource: Wikipedia, Preprint | https://en.wikipedia.org/wiki/Preprint | anglais | article | CC BY-SA
+ressource: Wikipedia, Science journalism | https://en.wikipedia.org/wiki/Science_journalism | anglais | article | CC BY-SA

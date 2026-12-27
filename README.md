@@ -1,15 +1,17 @@
 # Atlas des fous : Réflexion
 
-Une famille de modules de l'Atlas des fous : les façons de raisonner et la culture générale. Chaque dossier est un module ou un projet. Tu en choisis un dans l'outil, et seul son dossier est téléchargé.
+Une famille de modules de l'Atlas des fous : les façons de raisonner et la culture informatique. Chaque dossier est un module ou un projet. Tu en choisis un dans l'outil, et seul son dossier est téléchargé.
 
 | Dossier | Contenu |
 |---|---|
+| `bugs-celebres` | Les bugs et les pannes célèbres |
 | `estimer` | Le calcul de Fermi |
 | `lecture-froide` | Le cold reading |
-| `geopolitique` | La géopolitique |
-| `histoire-monde` | L'histoire du monde |
+| `culture-hacker` | La culture hacker |
+| `histoire-informatique` | L'histoire de l'informatique |
+| `numerique-monde` | Le numérique et le monde |
 | `penser-probable` | Penser en probabilités |
-| `actualite` | Suivre l'actualité |
+| `actu-informatique` | Suivre l'actu de l'informatique |
 
 Les sources et les licences sont écrites dans le `README.md` et le `PROVENANCE.md` de chaque module.
 

@@ -1,0 +1,11 @@
+titre: L'ordinateur qui est allé sur la Lune
+genre: liens
+
+ressource: Vikidia, Apollo 11 | https://fr.vikidia.org/wiki/Apollo_11 | français | cours | CC BY-SA
+ressource: Vikidia, Programme Apollo | https://fr.vikidia.org/wiki/Programme_Apollo | français | cours | CC BY-SA
+ressource: Apollo-11, le vrai code de l'ordinateur de la mission | https://github.com/chrislgarry/Apollo-11 | anglais | exemples | domaine public
+ressource: Wikipédia, Apollo Guidance Computer | https://fr.wikipedia.org/wiki/Apollo_Guidance_Computer | français | article | CC BY-SA
+ressource: Wikipédia, Mémoire à tores magnétiques | https://fr.wikipedia.org/wiki/M%C3%A9moire_%C3%A0_tores_magn%C3%A9tiques | français | article | CC BY-SA
+ressource: Wikipedia, Apollo Guidance Computer | https://en.wikipedia.org/wiki/Apollo_Guidance_Computer | anglais | article | CC BY-SA
+ressource: Wikipedia, Margaret Hamilton (software engineer) | https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer) | anglais | article | CC BY-SA
+ressource: Wikipedia, Core rope memory | https://en.wikipedia.org/wiki/Core_rope_memory | anglais | article | CC BY-SA

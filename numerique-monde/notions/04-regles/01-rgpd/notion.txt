@@ -1,0 +1,11 @@
+titre: Le RGPD et la CNIL
+genre: liens
+
+ressource: Vikidia, Commission nationale de l'informatique et des libertés | https://fr.vikidia.org/wiki/Commission_nationale_de_l'informatique_et_des_libert%C3%A9s | français | cours | CC BY-SA
+ressource: Vikidia, Confidentialité | https://fr.vikidia.org/wiki/Confidentialit%C3%A9 | français | cours | CC BY-SA
+ressource: Wikibooks, GDPR Compliance | https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/GDPR_Compliance | anglais | cours | CC BY-SA
+ressource: Wikibooks, The Right to Be Forgotten | https://en.wikibooks.org/wiki/Professionalism/The_Right_to_Be_Forgotten | anglais | cours | CC BY-SA
+ressource: Wikipédia, Règlement général sur la protection des données | https://fr.wikipedia.org/wiki/R%C3%A8glement_g%C3%A9n%C3%A9ral_sur_la_protection_des_donn%C3%A9es | français | article | CC BY-SA
+ressource: Wikipédia, Commission nationale de l'informatique et des libertés | https://fr.wikipedia.org/wiki/Commission_nationale_de_l'informatique_et_des_libert%C3%A9s | français | article | CC BY-SA
+ressource: Wikipédia, SAFARI (projet informatique) | https://fr.wikipedia.org/wiki/SAFARI_(projet_informatique) | français | article | CC BY-SA
+ressource: Wikipedia, General Data Protection Regulation | https://en.wikipedia.org/wiki/General_Data_Protection_Regulation | anglais | article | CC BY-SA

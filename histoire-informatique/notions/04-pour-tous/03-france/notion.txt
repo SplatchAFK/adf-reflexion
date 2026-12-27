@@ -1,0 +1,12 @@
+titre: En France : le Micral, Cyclades et le Minitel
+genre: liens
+
+ressource: Vikidia, Minitel | https://fr.vikidia.org/wiki/Minitel | français | cours | CC BY-SA
+ressource: Wikipédia, Minitel | https://fr.wikipedia.org/wiki/Minitel | français | article | CC BY-SA
+ressource: Wikipédia, Micral | https://fr.wikipedia.org/wiki/Micral | français | article | CC BY-SA
+ressource: Wikipédia, Plan Calcul | https://fr.wikipedia.org/wiki/Plan_Calcul | français | article | CC BY-SA
+ressource: Wikipédia, Cyclades (réseau) | https://fr.wikipedia.org/wiki/Cyclades_(r%C3%A9seau) | français | article | CC BY-SA
+ressource: Wikipédia, Louis Pouzin | https://fr.wikipedia.org/wiki/Louis_Pouzin | français | article | CC BY-SA
+ressource: Wikipédia, Transpac | https://fr.wikipedia.org/wiki/Transpac | français | article | CC BY-SA
+ressource: Wikipédia, Bull (entreprise) | https://fr.wikipedia.org/wiki/Bull_(entreprise) | français | article | CC BY-SA
+ressource: Wikipedia, Minitel | https://en.wikipedia.org/wiki/Minitel | anglais | article | CC BY-SA

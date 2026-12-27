@@ -1,0 +1,12 @@
+titre: Moteurs de recherche et réseaux sociaux
+genre: liens
+
+ressource: Vikidia, Google | https://fr.vikidia.org/wiki/Google | français | cours | CC BY-SA
+ressource: Vikidia, Réseau social | https://fr.vikidia.org/wiki/R%C3%A9seau_social | français | cours | CC BY-SA
+ressource: Vikidia, Facebook | https://fr.vikidia.org/wiki/Facebook | français | cours | CC BY-SA
+ressource: Wikibooks, Search engine | https://en.wikibooks.org/wiki/Internet_Technologies/Search_engine | anglais | cours | CC BY-SA
+ressource: Wikipédia, Moteur de recherche | https://fr.wikipedia.org/wiki/Moteur_de_recherche | français | article | CC BY-SA
+ressource: Wikipédia, PageRank | https://fr.wikipedia.org/wiki/PageRank | français | article | CC BY-SA
+ressource: Wikipédia, Web 2.0 | https://fr.wikipedia.org/wiki/Web_2.0 | français | article | CC BY-SA
+ressource: Wikipedia, Timeline of web search engines | https://en.wikipedia.org/wiki/Timeline_of_web_search_engines | anglais | article | CC BY-SA
+ressource: Wikipedia, Timeline of social media | https://en.wikipedia.org/wiki/Timeline_of_social_media | anglais | article | CC BY-SA

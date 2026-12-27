@@ -1,0 +1,13 @@
+titre: Du tube au transistor, puis à la puce
+genre: liens
+
+ressource: Vikidia, Transistor | https://fr.vikidia.org/wiki/Transistor | français | cours | CC BY-SA
+ressource: Vikidia, Semi-conducteur | https://fr.vikidia.org/wiki/Semi-conducteur | français | cours | CC BY-SA
+ressource: Wikipédia, Transistor | https://fr.wikipedia.org/wiki/Transistor | français | article | CC BY-SA
+ressource: Wikipédia, Tube électronique | https://fr.wikipedia.org/wiki/Tube_%C3%A9lectronique | français | article | CC BY-SA
+ressource: Wikipédia, Circuit intégré | https://fr.wikipedia.org/wiki/Circuit_int%C3%A9gr%C3%A9 | français | article | CC BY-SA
+ressource: Wikipédia, Loi de Moore | https://fr.wikipedia.org/wiki/Loi_de_Moore | français | article | CC BY-SA
+ressource: Wikipédia, Intel 4004 | https://fr.wikipedia.org/wiki/Intel_4004 | français | article | CC BY-SA
+ressource: Wikipedia, History of the transistor | https://en.wikipedia.org/wiki/History_of_the_transistor | anglais | article | CC BY-SA
+ressource: Wikipedia, Invention of the integrated circuit | https://en.wikipedia.org/wiki/Invention_of_the_integrated_circuit | anglais | article | CC BY-SA
+ressource: Wikipedia, Moore's law | https://en.wikipedia.org/wiki/Moore's_law | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: L'an 2000, la panne qui n'a presque pas eu lieu
+genre: liens
+
+ressource: Vikidia, Calendrier | https://fr.vikidia.org/wiki/Calendrier | français | cours | CC BY-SA
+ressource: Wikibooks, The Precautionary Principle | https://en.wikibooks.org/wiki/Professionalism/The_Precautionary_Principle | anglais | cours | CC BY-SA
+ressource: Wikipédia, Passage informatique à l'an 2000 | https://fr.wikipedia.org/wiki/Passage_informatique_%C3%A0_l'an_2000 | français | article | CC BY-SA
+ressource: Wikipédia, Cobol | https://fr.wikipedia.org/wiki/Cobol | français | article | CC BY-SA
+ressource: Wikipédia, Prophétie autoréalisatrice | https://fr.wikipedia.org/wiki/Proph%C3%A9tie_autor%C3%A9alisatrice | français | article | CC BY-SA
+ressource: Wikipedia, Year 2000 problem | https://en.wikipedia.org/wiki/Year_2000_problem | anglais | article | CC BY-SA
+ressource: Wikipedia, Preparedness paradox | https://en.wikipedia.org/wiki/Preparedness_paradox | anglais | article | CC BY-SA
+ressource: Wikipedia, Time formatting and storage bugs | https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs | anglais | article | CC BY-SA

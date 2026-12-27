@@ -1,0 +1,11 @@
+titre: Tux, le gnou et les autres
+genre: liens
+
+ressource: Vikidia, Tux | https://fr.vikidia.org/wiki/Tux | français | cours | CC BY-SA
+ressource: Vikidia, Linux | https://fr.vikidia.org/wiki/Linux | français | cours | CC BY-SA
+ressource: Wikipédia, Tux | https://fr.wikipedia.org/wiki/Tux | français | article | CC BY-SA
+ressource: Wikipédia, BSD Daemon | https://fr.wikipedia.org/wiki/BSD_Daemon | français | article | CC BY-SA
+ressource: Wikipédia, Projet GNU | https://fr.wikipedia.org/wiki/Projet_GNU | français | article | CC BY-SA
+ressource: Wikipedia, Tux (mascot) | https://en.wikipedia.org/wiki/Tux_(mascot) | anglais | article | CC BY-SA
+ressource: Wikipedia, BSD Daemon | https://en.wikipedia.org/wiki/BSD_Daemon | anglais | article | CC BY-SA
+ressource: Wikipedia, List of computing mascots | https://en.wikipedia.org/wiki/List_of_computing_mascots | anglais | article | CC BY-SA

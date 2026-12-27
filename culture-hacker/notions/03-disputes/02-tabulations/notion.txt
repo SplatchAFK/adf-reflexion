@@ -1,0 +1,11 @@
+titre: Tabulations ou espaces, et les autres guerres
+genre: liens
+
+ressource: Wikibooks, Code style | https://en.wikibooks.org/wiki/C_programming/Code_style | anglais | cours | CC BY-SA
+ressource: Wikipédia, Style d'indentation | https://fr.wikipedia.org/wiki/Style_d'indentation | français | article | CC BY-SA
+ressource: Wikipédia, Boutisme | https://fr.wikipedia.org/wiki/Boutisme | français | article | CC BY-SA
+ressource: Wikipédia, Loi de futilité de Parkinson | https://fr.wikipedia.org/wiki/Loi_de_futilit%C3%A9_de_Parkinson | français | article | CC BY-SA
+ressource: Wikipedia, Indentation style | https://en.wikipedia.org/wiki/Indentation_style | anglais | article | CC BY-SA
+ressource: Wikipedia, Endianness | https://en.wikipedia.org/wiki/Endianness | anglais | article | CC BY-SA
+ressource: Wikipedia, Law of triviality | https://en.wikipedia.org/wiki/Law_of_triviality | anglais | article | CC BY-SA
+ressource: Wikipedia, Flaming (internet term) | https://en.wikipedia.org/wiki/Flaming_(internet_term) | anglais | article | CC BY-SA

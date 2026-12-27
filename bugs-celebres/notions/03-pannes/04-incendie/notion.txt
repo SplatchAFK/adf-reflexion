@@ -1,0 +1,11 @@
+titre: Le centre de données qui brûle
+genre: liens
+
+ressource: Vikidia, Incendie | https://fr.vikidia.org/wiki/Incendie | français | cours | CC BY-SA
+ressource: Vikidia, Serveur informatique | https://fr.vikidia.org/wiki/Serveur_informatique | français | cours | CC BY-SA
+ressource: Wikipédia, OVHcloud | https://fr.wikipedia.org/wiki/OVHcloud | français | article | CC BY-SA
+ressource: Wikipédia, Centre de données | https://fr.wikipedia.org/wiki/Centre_de_donn%C3%A9es | français | article | CC BY-SA
+ressource: Wikipédia, Sauvegarde (informatique) | https://fr.wikipedia.org/wiki/Sauvegarde_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Plan de reprise d'activité | https://fr.wikipedia.org/wiki/Plan_de_reprise_d'activit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipedia, OVHcloud | https://en.wikipedia.org/wiki/OVHcloud | anglais | article | CC BY-SA
+ressource: Wikipedia, Backup | https://en.wikipedia.org/wiki/Backup | anglais | article | CC BY-SA

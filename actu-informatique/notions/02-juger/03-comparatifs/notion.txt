@@ -1,0 +1,12 @@
+titre: Lire un comparatif de vitesse
+genre: liens
+
+ressource: Wikibooks, Volkswagen's Emissions Scandal | https://en.wikibooks.org/wiki/Professionalism/Volkswagen's_Emissions_Scandal | anglais | cours | CC BY-SA
+ressource: Wikipédia, Test de performance | https://fr.wikipedia.org/wiki/Test_de_performance | français | article | CC BY-SA
+ressource: Wikipédia, Loi d'Amdahl | https://fr.wikipedia.org/wiki/Loi_d'Amdahl | français | article | CC BY-SA
+ressource: Wikipédia, Loi de Goodhart | https://fr.wikipedia.org/wiki/Loi_de_Goodhart | français | article | CC BY-SA
+ressource: Wikipédia, FLOPS | https://fr.wikipedia.org/wiki/FLOPS | français | article | CC BY-SA
+ressource: Wikipedia, Benchmark (computing) | https://en.wikipedia.org/wiki/Benchmark_(computing) | anglais | article | CC BY-SA
+ressource: Wikipedia, Misleading graph | https://en.wikipedia.org/wiki/Misleading_graph | anglais | article | CC BY-SA
+ressource: Wikipedia, Defeat device | https://en.wikipedia.org/wiki/Defeat_device | anglais | article | CC BY-SA
+ressource: Wikipedia, Goodhart's law | https://en.wikipedia.org/wiki/Goodhart's_law | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Pourquoi Python, Bluetooth et Debian s'appellent comme ça
+genre: liens
+
+ressource: Vikidia, Python (langage de programmation) | https://fr.vikidia.org/wiki/Python_(langage_de_programmation) | français | cours | CC BY-SA
+ressource: Vikidia, Monty Python | https://fr.vikidia.org/wiki/Monty_Python | français | cours | CC BY-SA
+ressource: Wikipédia, Bluetooth | https://fr.wikipedia.org/wiki/Bluetooth | français | article | CC BY-SA
+ressource: Wikipédia, Harald à la Dent bleue | https://fr.wikipedia.org/wiki/Harald_%C3%A0_la_Dent_bleue | français | article | CC BY-SA
+ressource: Wikipédia, Debian | https://fr.wikipedia.org/wiki/Debian | français | article | CC BY-SA
+ressource: Wikipédia, Sigle récursif | https://fr.wikipedia.org/wiki/Sigle_r%C3%A9cursif | français | article | CC BY-SA
+ressource: Wikipedia, List of computer term etymologies | https://en.wikipedia.org/wiki/List_of_computer_term_etymologies | anglais | article | CC BY-SA
+ressource: Wikipedia, Recursive acronym | https://en.wikipedia.org/wiki/Recursive_acronym | anglais | article | CC BY-SA

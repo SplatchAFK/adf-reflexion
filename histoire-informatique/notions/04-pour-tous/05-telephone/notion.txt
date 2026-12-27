@@ -1,0 +1,11 @@
+titre: L'ordinateur dans la poche
+genre: liens
+
+ressource: Vikidia, Smartphone | https://fr.vikidia.org/wiki/Smartphone | français | cours | CC BY-SA
+ressource: Vikidia, IPhone | https://fr.vikidia.org/wiki/IPhone | français | cours | CC BY-SA
+ressource: Wikibooks, Smartphone revolution | https://en.wikibooks.org/wiki/History_of_Apple_Inc./Smartphone_revolution | anglais | cours | CC BY-SA
+ressource: Wikipédia, Smartphone | https://fr.wikipedia.org/wiki/Smartphone | français | article | CC BY-SA
+ressource: Wikipédia, Téléphone mobile | https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9phone_mobile | français | article | CC BY-SA
+ressource: Wikipédia, Android | https://fr.wikipedia.org/wiki/Android | français | article | CC BY-SA
+ressource: Wikipedia, History of mobile phones | https://en.wikipedia.org/wiki/History_of_mobile_phones | anglais | article | CC BY-SA
+ressource: Wikipedia, IBM Simon | https://en.wikipedia.org/wiki/IBM_Simon | anglais | article | CC BY-SA

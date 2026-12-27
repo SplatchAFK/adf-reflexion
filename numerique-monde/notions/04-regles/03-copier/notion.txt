@@ -1,0 +1,11 @@
+titre: Copier, partager, créer : le droit d'auteur en ligne
+genre: liens
+
+ressource: Vikidia, Droit d'auteur | https://fr.vikidia.org/wiki/Droit_d'auteur | français | cours | CC BY-SA
+ressource: Vikidia, Licences Creative Commons | https://fr.vikidia.org/wiki/Licences_Creative_Commons | français | cours | CC BY-SA
+ressource: Wikibooks, Intellectual Property in the Internet Age | https://en.wikibooks.org/wiki/Lentis/Intellectual_Property_in_the_Internet_Age | anglais | cours | CC BY-SA
+ressource: Wikibooks, Digital Piracy | https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Digital_Piracy | anglais | cours | CC BY-SA
+ressource: Wikipédia, Droit d'auteur | https://fr.wikipedia.org/wiki/Droit_d'auteur | français | article | CC BY-SA
+ressource: Wikipédia, Gestion des droits numériques | https://fr.wikipedia.org/wiki/Gestion_des_droits_num%C3%A9riques | français | article | CC BY-SA
+ressource: Wikipedia, Digital rights management | https://en.wikipedia.org/wiki/Digital_rights_management | anglais | article | CC BY-SA
+ressource: Wikipedia, Napster | https://en.wikipedia.org/wiki/Napster | anglais | article | CC BY-SA

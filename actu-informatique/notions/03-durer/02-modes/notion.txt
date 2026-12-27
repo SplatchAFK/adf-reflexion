@@ -1,0 +1,11 @@
+titre: Faut-il apprendre chaque nouveauté ?
+genre: liens
+
+ressource: Vikidia, Langage de programmation | https://fr.vikidia.org/wiki/Langage_de_programmation | français | cours | CC BY-SA
+ressource: Wikipédia, Effet de mode | https://fr.wikipedia.org/wiki/Effet_de_mode | français | article | CC BY-SA
+ressource: Wikipédia, Cycle de vie (commerce) | https://fr.wikipedia.org/wiki/Cycle_de_vie_(commerce) | français | article | CC BY-SA
+ressource: Wikipédia, Index TIOBE | https://fr.wikipedia.org/wiki/Index_TIOBE | français | article | CC BY-SA
+ressource: Wikipedia, Diffusion of innovations | https://en.wikipedia.org/wiki/Diffusion_of_innovations | anglais | article | CC BY-SA
+ressource: Wikipedia, Lindy effect | https://en.wikipedia.org/wiki/Lindy_effect | anglais | article | CC BY-SA
+ressource: Wikipedia, Bandwagon effect | https://en.wikipedia.org/wiki/Bandwagon_effect | anglais | article | CC BY-SA
+ressource: Wikipedia, TIOBE index | https://en.wikipedia.org/wiki/TIOBE_index | anglais | article | CC BY-SA

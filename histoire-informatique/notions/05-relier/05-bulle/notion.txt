@@ -1,0 +1,12 @@
+titre: La bulle Internet
+genre: liens
+
+ressource: Vikidia, Amazon | https://fr.vikidia.org/wiki/Amazon | français | cours | CC BY-SA
+ressource: Wikipédia, Bulle Internet | https://fr.wikipedia.org/wiki/Bulle_Internet | français | article | CC BY-SA
+ressource: Wikipédia, Amazon | https://fr.wikipedia.org/wiki/Amazon | français | article | CC BY-SA
+ressource: Wikipédia, EBay | https://fr.wikipedia.org/wiki/EBay | français | article | CC BY-SA
+ressource: Wikipédia, Boo.com | https://fr.wikipedia.org/wiki/Boo.com | français | article | CC BY-SA
+ressource: Wikipédia, Start-up | https://fr.wikipedia.org/wiki/Start-up | français | article | CC BY-SA
+ressource: Wikipedia, Dot-com bubble | https://en.wikipedia.org/wiki/Dot-com_bubble | anglais | article | CC BY-SA
+ressource: Wikipedia, Pets.com | https://en.wikipedia.org/wiki/Pets.com | anglais | article | CC BY-SA
+ressource: Wikipedia, Webvan | https://en.wikipedia.org/wiki/Webvan | anglais | article | CC BY-SA

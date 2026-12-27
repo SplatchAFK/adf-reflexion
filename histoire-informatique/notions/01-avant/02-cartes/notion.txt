@@ -1,0 +1,11 @@
+titre: Des trous dans du carton
+genre: liens
+
+ressource: Vikidia, Joseph Marie Jacquard | https://fr.vikidia.org/wiki/Joseph_Marie_Jacquard | français | cours | CC BY-SA
+ressource: Vikidia, IBM | https://fr.vikidia.org/wiki/IBM | français | cours | CC BY-SA
+ressource: Wikibooks, Early Innovations | https://en.wikibooks.org/wiki/History_of_Computers/Early_Innovations | anglais | cours | CC BY-SA
+ressource: Wikipédia, Métier Jacquard | https://fr.wikipedia.org/wiki/M%C3%A9tier_Jacquard | français | article | CC BY-SA
+ressource: Wikipédia, Carte perforée | https://fr.wikipedia.org/wiki/Carte_perfor%C3%A9e | français | article | CC BY-SA
+ressource: Wikipédia, Herman Hollerith | https://fr.wikipedia.org/wiki/Herman_Hollerith | français | article | CC BY-SA
+ressource: Wikipedia, Punched card | https://en.wikipedia.org/wiki/Punched_card | anglais | article | CC BY-SA
+ressource: Wikipedia, Tabulating machine | https://en.wikipedia.org/wiki/Tabulating_machine | anglais | article | CC BY-SA

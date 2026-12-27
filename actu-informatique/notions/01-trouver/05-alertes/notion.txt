@@ -1,0 +1,11 @@
+titre: Lire une alerte de sécurité
+genre: liens
+
+ressource: Vikidia, Cybersécurité | https://fr.vikidia.org/wiki/Cybers%C3%A9curit%C3%A9 | français | cours | CC BY-SA
+ressource: Wikibooks, Software Vulnerability Disclosure | https://en.wikibooks.org/wiki/Professionalism/Software_Vulnerability_Disclosure | anglais | cours | CC BY-SA
+ressource: Wikipédia, Common Vulnerabilities and Exposures | https://fr.wikipedia.org/wiki/Common_Vulnerabilities_and_Exposures | français | article | CC BY-SA
+ressource: Wikipédia, Common Vulnerability Scoring System | https://fr.wikipedia.org/wiki/Common_Vulnerability_Scoring_System | français | article | CC BY-SA
+ressource: Wikipedia, Common Vulnerabilities and Exposures | https://en.wikipedia.org/wiki/Common_Vulnerabilities_and_Exposures | anglais | article | CC BY-SA
+ressource: Wikipedia, Common Vulnerability Scoring System | https://en.wikipedia.org/wiki/Common_Vulnerability_Scoring_System | anglais | article | CC BY-SA
+ressource: Wikipedia, Vulnerability disclosure | https://en.wikipedia.org/wiki/Vulnerability_disclosure | anglais | article | CC BY-SA
+ressource: CERT-FR, les alertes de sécurité | https://cert.cyber.gouv.fr/ | français | référence | Licence Ouverte

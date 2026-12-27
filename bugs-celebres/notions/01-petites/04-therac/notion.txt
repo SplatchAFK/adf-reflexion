@@ -1,0 +1,11 @@
+titre: Therac-25, la machine qui soignait trop fort
+genre: liens
+
+ressource: Vikidia, Cancer | https://fr.vikidia.org/wiki/Cancer | français | cours | CC BY-SA
+ressource: Wikibooks, Therac-25 | https://en.wikibooks.org/wiki/Professionalism/Therac-25 | anglais | cours | CC BY-SA
+ressource: Wikipédia, Therac-25 | https://fr.wikipedia.org/wiki/Therac-25 | français | article | CC BY-SA
+ressource: Wikipédia, Situation de compétition | https://fr.wikipedia.org/wiki/Situation_de_comp%C3%A9tition | français | article | CC BY-SA
+ressource: Wikipédia, Radiothérapie | https://fr.wikipedia.org/wiki/Radioth%C3%A9rapie | français | article | CC BY-SA
+ressource: Wikipédia, Système critique | https://fr.wikipedia.org/wiki/Syst%C3%A8me_critique | français | article | CC BY-SA
+ressource: Wikipedia, Therac-25 | https://en.wikipedia.org/wiki/Therac-25 | anglais | article | CC BY-SA
+ressource: Wikipedia, Race condition | https://en.wikipedia.org/wiki/Race_condition | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Lire les notes d'une nouvelle version
+genre: liens
+
+ressource: Keep a Changelog, tenir un journal des changements | https://keepachangelog.com/fr/1.1.0/ | français | cours | MIT
+ressource: Wikipédia, Version d'un logiciel | https://fr.wikipedia.org/wiki/Version_d'un_logiciel | français | article | CC BY-SA
+ressource: Wikipédia, Long-term support | https://fr.wikipedia.org/wiki/Long-term_support | français | article | CC BY-SA
+ressource: Wikipedia, Software versioning | https://en.wikipedia.org/wiki/Software_versioning | anglais | article | CC BY-SA
+ressource: Wikipedia, Release notes | https://en.wikipedia.org/wiki/Release_notes | anglais | article | CC BY-SA
+ressource: Wikipedia, Software release life cycle | https://en.wikipedia.org/wiki/Software_release_life_cycle | anglais | article | CC BY-SA
+ressource: Wikipedia, Long-term support | https://en.wikipedia.org/wiki/Long-term_support | anglais | article | CC BY-SA
+ressource: Gestion sémantique de version | https://semver.org/lang/fr/ | français | référence | CC BY

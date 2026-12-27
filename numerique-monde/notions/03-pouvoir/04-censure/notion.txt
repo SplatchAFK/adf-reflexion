@@ -1,0 +1,11 @@
+titre: Filtrer ou couper Internet
+genre: liens
+
+ressource: Vikidia, Censure | https://fr.vikidia.org/wiki/Censure | français | cours | CC BY-SA
+ressource: Wikibooks, Harmonious Society: Internet Censorship in China | https://en.wikibooks.org/wiki/Lentis/Harmonious_Society:_Internet_Censorship_in_China | anglais | cours | CC BY-SA
+ressource: Wikipédia, Censure d'Internet | https://fr.wikipedia.org/wiki/Censure_d'Internet | français | article | CC BY-SA
+ressource: Wikipédia, Grand Firewall de Chine | https://fr.wikipedia.org/wiki/Grand_Firewall_de_Chine | français | article | CC BY-SA
+ressource: Wikipédia, Tor (réseau) | https://fr.wikipedia.org/wiki/Tor_(r%C3%A9seau) | français | article | CC BY-SA
+ressource: Wikipedia, Internet censorship | https://en.wikipedia.org/wiki/Internet_censorship | anglais | article | CC BY-SA
+ressource: Wikipedia, Great Firewall | https://en.wikipedia.org/wiki/Great_Firewall | anglais | article | CC BY-SA
+ressource: Wikipedia, Internet outage | https://en.wikipedia.org/wiki/Internet_outage | anglais | article | CC BY-SA

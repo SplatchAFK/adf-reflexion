@@ -1,0 +1,11 @@
+titre: Stuxnet, un virus contre une usine
+genre: liens
+
+ressource: Wikibooks, Cyber-Attacks on Cyber-Physical Systems | https://en.wikibooks.org/wiki/Lentis/Cyber-Attacks_on_Cyber-Physical_Systems | anglais | cours | CC BY-SA
+ressource: Wikipédia, Stuxnet | https://fr.wikipedia.org/wiki/Stuxnet | français | article | CC BY-SA
+ressource: Wikipédia, Vulnérabilité zero-day | https://fr.wikipedia.org/wiki/Vuln%C3%A9rabilit%C3%A9_zero-day | français | article | CC BY-SA
+ressource: Wikipédia, Automate programmable industriel | https://fr.wikipedia.org/wiki/Automate_programmable_industriel | français | article | CC BY-SA
+ressource: Wikipedia, Stuxnet | https://en.wikipedia.org/wiki/Stuxnet | anglais | article | CC BY-SA
+ressource: Wikipedia, Zero-day vulnerability | https://en.wikipedia.org/wiki/Zero-day_vulnerability | anglais | article | CC BY-SA
+ressource: Wikipedia, Operation Olympic Games | https://en.wikipedia.org/wiki/Operation_Olympic_Games | anglais | article | CC BY-SA
+ressource: Wikipedia, Air gap (networking) | https://en.wikipedia.org/wiki/Air_gap_(networking) | anglais | article | CC BY-SA

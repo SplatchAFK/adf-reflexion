@@ -1,0 +1,11 @@
+titre: Réparer, recycler ou jeter
+genre: liens
+
+ressource: Vikidia, Recyclage | https://fr.vikidia.org/wiki/Recyclage | français | cours | CC BY-SA
+ressource: Wikibooks, The Right to Repair | https://en.wikibooks.org/wiki/Professionalism/The_Right_to_Repair | anglais | cours | CC BY-SA
+ressource: Wikibooks, Planned Obsolescence | https://en.wikibooks.org/wiki/Lentis/Planned_Obsolescence | anglais | cours | CC BY-SA
+ressource: Wikipédia, Déchets d'équipements électriques et électroniques | https://fr.wikipedia.org/wiki/D%C3%A9chets_d'%C3%A9quipements_%C3%A9lectriques_et_%C3%A9lectroniques | français | article | CC BY-SA
+ressource: Wikipédia, Obsolescence programmée | https://fr.wikipedia.org/wiki/Obsolescence_programm%C3%A9e | français | article | CC BY-SA
+ressource: Wikipédia, Indice de réparabilité | https://fr.wikipedia.org/wiki/Indice_de_r%C3%A9parabilit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipedia, Electronic waste | https://en.wikipedia.org/wiki/Electronic_waste | anglais | article | CC BY-SA
+ressource: Wikipedia, Right to repair | https://en.wikipedia.org/wiki/Right_to_repair | anglais | article | CC BY-SA

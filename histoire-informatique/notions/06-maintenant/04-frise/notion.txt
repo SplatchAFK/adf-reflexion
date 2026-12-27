@@ -1,0 +1,11 @@
+titre: Tout remettre dans l'ordre
+genre: liens
+
+ressource: Vikidia, Informatique | https://fr.vikidia.org/wiki/Informatique | français | cours | CC BY-SA
+ressource: Wikipédia, Histoire de l'informatique | https://fr.wikipedia.org/wiki/Histoire_de_l'informatique | français | article | CC BY-SA
+ressource: Wikipédia, Chronologie de l'informatique | https://fr.wikipedia.org/wiki/Chronologie_de_l'informatique | français | article | CC BY-SA
+ressource: Wikipedia, History of computing | https://en.wikipedia.org/wiki/History_of_computing | anglais | article | CC BY-SA
+ressource: Wikipedia, Timeline of computing | https://en.wikipedia.org/wiki/Timeline_of_computing | anglais | article | CC BY-SA
+ressource: Wikipedia, Timeline of computing 1950-1979 | https://en.wikipedia.org/wiki/Timeline_of_computing_1950%E2%80%931979 | anglais | article | CC BY-SA
+ressource: Our World in Data, Technological Change | https://ourworldindata.org/technological-change | anglais | article | CC BY
+ressource: Wikipedia, Computer History Museum | https://en.wikipedia.org/wiki/Computer_History_Museum | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Les petites mains derrière les écrans
+genre: liens
+
+ressource: Wikibooks, Content Moderation | https://en.wikibooks.org/wiki/Lentis/Content_Moderation | anglais | cours | CC BY-SA
+ressource: Wikibooks, Digital Labour on Social Media Platforms | https://en.wikibooks.org/wiki/Living_in_a_Connected_World/Digital_Labour_on_Social_Media_Platforms | anglais | cours | CC BY-SA
+ressource: Wikipédia, Travail numérique | https://fr.wikipedia.org/wiki/Travail_num%C3%A9rique | français | article | CC BY-SA
+ressource: Wikipédia, Amazon Mechanical Turk | https://fr.wikipedia.org/wiki/Amazon_Mechanical_Turk | français | article | CC BY-SA
+ressource: Wikipédia, Microtravail | https://fr.wikipedia.org/wiki/Microtravail | français | article | CC BY-SA
+ressource: Wikipedia, Microwork | https://en.wikipedia.org/wiki/Microwork | anglais | article | CC BY-SA
+ressource: Wikipedia, Content moderation | https://en.wikipedia.org/wiki/Content_moderation | anglais | article | CC BY-SA
+ressource: Wikipedia, Ghost work | https://en.wikipedia.org/wiki/Ghost_work | anglais | article | CC BY-SA

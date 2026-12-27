@@ -1,0 +1,12 @@
+titre: GNU, Linux et le logiciel libre
+genre: liens
+
+ressource: Vikidia, Richard Stallman | https://fr.vikidia.org/wiki/Richard_Stallman | français | cours | CC BY-SA
+ressource: Vikidia, Linux | https://fr.vikidia.org/wiki/Linux | français | cours | CC BY-SA
+ressource: Wikiversité, Historique | https://fr.wikiversity.org/wiki/Logiciel_libre/Historique | français | cours | CC BY-SA
+ressource: Wikibooks, Linux | https://en.wikibooks.org/wiki/FOSS_A_General_Introduction/Linux | anglais | cours | CC BY-SA
+ressource: Wikipédia, Projet GNU | https://fr.wikipedia.org/wiki/Projet_GNU | français | article | CC BY-SA
+ressource: Wikipédia, Linus Torvalds | https://fr.wikipedia.org/wiki/Linus_Torvalds | français | article | CC BY-SA
+ressource: Wikipédia, Mouvement du logiciel libre | https://fr.wikipedia.org/wiki/Mouvement_du_logiciel_libre | français | article | CC BY-SA
+ressource: Wikipedia, History of Linux | https://en.wikipedia.org/wiki/History_of_Linux | anglais | article | CC BY-SA
+ressource: Wikipedia, History of free and open-source software | https://en.wikipedia.org/wiki/History_of_free_and_open-source_software | anglais | article | CC BY-SA

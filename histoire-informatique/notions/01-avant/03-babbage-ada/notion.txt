@@ -1,0 +1,11 @@
+titre: Babbage, Ada Lovelace et le premier programme
+genre: liens
+
+ressource: Vikidia, Ada Lovelace | https://fr.vikidia.org/wiki/Ada_Lovelace | français | cours | CC BY-SA
+ressource: Wikipédia, Ada Lovelace | https://fr.wikipedia.org/wiki/Ada_Lovelace | français | article | CC BY-SA
+ressource: Wikipédia, Charles Babbage | https://fr.wikipedia.org/wiki/Charles_Babbage | français | article | CC BY-SA
+ressource: Wikipédia, Machine analytique | https://fr.wikipedia.org/wiki/Machine_analytique | français | article | CC BY-SA
+ressource: Wikipédia, Machine à différences | https://fr.wikipedia.org/wiki/Machine_%C3%A0_diff%C3%A9rences | français | article | CC BY-SA
+ressource: Wikipedia, Analytical engine | https://en.wikipedia.org/wiki/Analytical_engine | anglais | article | CC BY-SA
+ressource: Wikipedia, Ada Lovelace | https://en.wikipedia.org/wiki/Ada_Lovelace | anglais | article | CC BY-SA
+ressource: Wikipedia, Note G | https://en.wikipedia.org/wiki/Note_G | anglais | article | CC BY-SA

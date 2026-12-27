@@ -1,0 +1,11 @@
+titre: Le vrai papillon dans la machine
+genre: liens
+
+ressource: Vikidia, Bug | https://fr.vikidia.org/wiki/Bug | français | cours | CC BY-SA
+ressource: Vikidia, Grace Hopper | https://fr.vikidia.org/wiki/Grace_Hopper | français | cours | CC BY-SA
+ressource: Wikipédia, Bug (informatique) | https://fr.wikipedia.org/wiki/Bug_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Grace Hopper | https://fr.wikipedia.org/wiki/Grace_Hopper | français | article | CC BY-SA
+ressource: Wikipédia, Harvard Mark II | https://fr.wikipedia.org/wiki/Harvard_Mark_II | français | article | CC BY-SA
+ressource: Wikipedia, Software bug | https://en.wikipedia.org/wiki/Software_bug | anglais | article | CC BY-SA
+ressource: Wikipedia, Harvard Mark II | https://en.wikipedia.org/wiki/Harvard_Mark_II | anglais | article | CC BY-SA
+ressource: Wikipedia, Debugging | https://en.wikipedia.org/wiki/Debugging | anglais | article | CC BY-SA

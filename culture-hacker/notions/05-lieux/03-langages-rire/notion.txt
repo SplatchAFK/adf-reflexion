@@ -1,0 +1,12 @@
+titre: Des langages inventés pour rire
+genre: liens
+
+ressource: Vikidia, Langage de programmation | https://fr.vikidia.org/wiki/Langage_de_programmation | français | cours | CC BY-SA
+ressource: Learn X in Y minutes, BF | https://learnxinyminutes.com/fr/bf/ | français | exemples | CC BY-SA
+ressource: Wikipédia, Langage de programmation exotique | https://fr.wikipedia.org/wiki/Langage_de_programmation_exotique | français | article | CC BY-SA
+ressource: Wikipédia, Brainfuck | https://fr.wikipedia.org/wiki/Brainfuck | français | article | CC BY-SA
+ressource: Wikipédia, LOLCODE | https://fr.wikipedia.org/wiki/LOLCODE | français | article | CC BY-SA
+ressource: Wikipédia, INTERCAL | https://fr.wikipedia.org/wiki/INTERCAL | français | article | CC BY-SA
+ressource: Wikipedia, Esoteric programming language | https://en.wikipedia.org/wiki/Esoteric_programming_language | anglais | article | CC BY-SA
+ressource: Wikipedia, Whitespace (programming language) | https://en.wikipedia.org/wiki/Whitespace_(programming_language) | anglais | article | CC BY-SA
+ressource: Esolang, le wiki des langages pour rire | https://esolangs.org/wiki/Main_Page | anglais | référence | CC0

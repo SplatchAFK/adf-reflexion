@@ -1,0 +1,12 @@
+titre: Les annonces sur l'IA, sans s'emballer
+genre: liens
+
+ressource: Vikidia, Intelligence artificielle | https://fr.vikidia.org/wiki/Intelligence_artificielle | français | cours | CC BY-SA
+ressource: Wikibooks, Marc Andreessen and Techno-Optimism | https://en.wikibooks.org/wiki/Professionalism/Marc_Andreessen_and_Techno-Optimism | anglais | cours | CC BY-SA
+ressource: Wikipédia, Cycle de la hype | https://fr.wikipedia.org/wiki/Cycle_de_la_hype | français | article | CC BY-SA
+ressource: Wikipédia, Vaporware | https://fr.wikipedia.org/wiki/Vaporware | français | article | CC BY-SA
+ressource: Wikipedia, Gartner hype cycle | https://en.wikipedia.org/wiki/Gartner_hype_cycle | anglais | article | CC BY-SA
+ressource: Wikipedia, AI bubble | https://en.wikipedia.org/wiki/AI_bubble | anglais | article | CC BY-SA
+ressource: Wikipedia, AI winter | https://en.wikipedia.org/wiki/AI_winter | anglais | article | CC BY-SA
+ressource: Wikipedia, Language model benchmark | https://en.wikipedia.org/wiki/Language_model_benchmark | anglais | article | CC BY-SA
+ressource: Our World in Data, Artificial Intelligence | https://ourworldindata.org/artificial-intelligence | anglais | article | CC BY

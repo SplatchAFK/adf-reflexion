@@ -1,0 +1,11 @@
+id: culture-hacker
+genre: cursus
+nom: La culture hacker
+description: Les mots, les blagues, les disputes et les règles de ceux qui aiment comprendre.
+version: 0.1.0
+base: 0.1.0
+groupe: mots | Les mots et les blagues
+groupe: symboles | Les symboles
+groupe: disputes | Les grandes disputes
+groupe: lois | Les phrases qu'on se répète
+groupe: lieux | Les lieux et les gens

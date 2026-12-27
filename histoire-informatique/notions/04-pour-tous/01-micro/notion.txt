@@ -1,0 +1,12 @@
+titre: Le micro-ordinateur, du garage au bureau
+genre: liens
+
+ressource: Vikidia, Apple | https://fr.vikidia.org/wiki/Apple | français | cours | CC BY-SA
+ressource: Vikidia, Steve Jobs | https://fr.vikidia.org/wiki/Steve_Jobs | français | cours | CC BY-SA
+ressource: Wikibooks, The Rise of the Microcomputer | https://en.wikibooks.org/wiki/History_of_Computers/The_Rise_of_the_Microcomputer | anglais | cours | CC BY-SA
+ressource: Wikipédia, Ordinateur personnel | https://fr.wikipedia.org/wiki/Ordinateur_personnel | français | article | CC BY-SA
+ressource: Wikipédia, Altair 8800 | https://fr.wikipedia.org/wiki/Altair_8800 | français | article | CC BY-SA
+ressource: Wikipédia, Apple II | https://fr.wikipedia.org/wiki/Apple_II | français | article | CC BY-SA
+ressource: Wikipédia, IBM PC | https://fr.wikipedia.org/wiki/IBM_PC | français | article | CC BY-SA
+ressource: Wikipedia, History of personal computers | https://en.wikipedia.org/wiki/History_of_personal_computers | anglais | article | CC BY-SA
+ressource: Wikipedia, Homebrew Computer Club | https://en.wikipedia.org/wiki/Homebrew_Computer_Club | anglais | article | CC BY-SA

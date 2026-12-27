@@ -1,0 +1,12 @@
+id: histoire-informatique
+genre: cursus
+nom: L'histoire de l'informatique
+description: Du boulier à l'IA : qui a eu l'idée, quand, et ce que ça a changé dans nos vies.
+version: 0.1.0
+base: 0.1.0
+groupe: avant | Avant l'ordinateur
+groupe: geants | Les machines géantes
+groupe: langages | Les langages et les systèmes
+groupe: pour-tous | L'ordinateur pour tous
+groupe: relier | Relier le monde
+groupe: maintenant | Jusqu'à maintenant

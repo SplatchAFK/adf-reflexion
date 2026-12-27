@@ -1,0 +1,11 @@
+titre: Un seul fil pour tout suivre
+genre: liens
+
+ressource: Vikidia, Blog | https://fr.vikidia.org/wiki/Blog | français | cours | CC BY-SA
+ressource: Vikidia, Podcast | https://fr.vikidia.org/wiki/Podcast | français | cours | CC BY-SA
+ressource: Wikipédia, RSS | https://fr.wikipedia.org/wiki/RSS | français | article | CC BY-SA
+ressource: Wikipédia, Agrégateur | https://fr.wikipedia.org/wiki/Agr%C3%A9gateur | français | article | CC BY-SA
+ressource: Wikipedia, RSS | https://en.wikipedia.org/wiki/RSS | anglais | article | CC BY-SA
+ressource: Wikipedia, News aggregator | https://en.wikipedia.org/wiki/News_aggregator | anglais | article | CC BY-SA
+ressource: Wikipedia, Comparison of feed aggregators | https://en.wikipedia.org/wiki/Comparison_of_feed_aggregators | anglais | article | CC BY-SA
+ressource: Wikipedia, Atom (web standard) | https://en.wikipedia.org/wiki/Atom_(web_standard) | anglais | article | CC BY-SA

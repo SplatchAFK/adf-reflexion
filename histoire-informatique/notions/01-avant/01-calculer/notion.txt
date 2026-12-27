@@ -1,0 +1,12 @@
+titre: Compter avec des perles, puis avec des roues
+genre: liens
+
+ressource: Vikidia, Blaise Pascal | https://fr.vikidia.org/wiki/Blaise_Pascal | français | cours | CC BY-SA
+ressource: Wikibooks, The Pursuit of Computation | https://en.wikibooks.org/wiki/History_of_Computers/The_Pursuit_of_Computation | anglais | cours | CC BY-SA
+ressource: Wikipédia, Boulier | https://fr.wikipedia.org/wiki/Boulier | français | article | CC BY-SA
+ressource: Wikipédia, Pascaline | https://fr.wikipedia.org/wiki/Pascaline | français | article | CC BY-SA
+ressource: Wikipédia, Calculatrice mécanique | https://fr.wikipedia.org/wiki/Calculatrice_m%C3%A9canique | français | article | CC BY-SA
+ressource: Wikipédia, Machine d'Anticythère | https://fr.wikipedia.org/wiki/Machine_d'Anticyth%C3%A8re | français | article | CC BY-SA
+ressource: Wikipédia, Règle à calcul | https://fr.wikipedia.org/wiki/R%C3%A8gle_%C3%A0_calcul | français | article | CC BY-SA
+ressource: Wikipedia, Mechanical calculator | https://en.wikipedia.org/wiki/Mechanical_calculator | anglais | article | CC BY-SA
+ressource: Wikipedia, Abacus | https://en.wikipedia.org/wiki/Abacus | anglais | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Ariane 5, quarante secondes de vol
+genre: liens
+
+ressource: Vikidia, Ariane 5 | https://fr.vikidia.org/wiki/Ariane_5 | français | cours | CC BY-SA
+ressource: Wikibooks, Ariane 5 Flight 501 | https://en.wikibooks.org/wiki/Professionalism/Ariane_5_Flight_501 | anglais | cours | CC BY-SA
+ressource: Wikipédia, Vol 501 d'Ariane 5 | https://fr.wikipedia.org/wiki/Vol_501_d'Ariane_5 | français | article | CC BY-SA
+ressource: Wikipédia, Dépassement d'entier | https://fr.wikipedia.org/wiki/D%C3%A9passement_d'entier | français | article | CC BY-SA
+ressource: Wikipédia, Ariane 5 | https://fr.wikipedia.org/wiki/Ariane_5 | français | article | CC BY-SA
+ressource: Wikipedia, Ariane flight V88 | https://en.wikipedia.org/wiki/Ariane_flight_V88 | anglais | article | CC BY-SA
+ressource: Wikipedia, Integer overflow | https://en.wikipedia.org/wiki/Integer_overflow | anglais | article | CC BY-SA

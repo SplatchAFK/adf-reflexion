@@ -1,0 +1,11 @@
+titre: Quand c'est gratuit : la publicité et tes données
+genre: liens
+
+ressource: Vikidia, Publicité | https://fr.vikidia.org/wiki/Publicit%C3%A9 | français | cours | CC BY-SA
+ressource: Wikibooks, Targeted Advertising | https://en.wikibooks.org/wiki/Lentis/Targeted_Advertising | anglais | cours | CC BY-SA
+ressource: Wikibooks, Surveillance Capitalism | https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Surveillance_Capitalism | anglais | cours | CC BY-SA
+ressource: Wikibooks, Facebook, Cambridge Analytica, and User Data | https://en.wikibooks.org/wiki/Professionalism/Facebook,_Cambridge_Analytica,_and_User_Data | anglais | cours | CC BY-SA
+ressource: Wikipédia, Économie de l'attention | https://fr.wikipedia.org/wiki/%C3%89conomie_de_l'attention | français | article | CC BY-SA
+ressource: Wikipédia, Économie de la surveillance | https://fr.wikipedia.org/wiki/%C3%89conomie_de_la_surveillance | français | article | CC BY-SA
+ressource: Wikipédia, Scandale Facebook-Cambridge Analytica | https://fr.wikipedia.org/wiki/Scandale_Facebook-Cambridge_Analytica | français | article | CC BY-SA
+ressource: Wikipedia, Attention economy | https://en.wikipedia.org/wiki/Attention_economy | anglais | article | CC BY-SA

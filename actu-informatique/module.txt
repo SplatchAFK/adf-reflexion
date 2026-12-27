@@ -1,0 +1,9 @@
+id: actu-informatique
+genre: cursus
+nom: Suivre l'actu de l'informatique
+description: Quelques bonnes sources, et la tête froide devant les grandes annonces.
+version: 0.1.0
+base: 0.1.0
+groupe: trouver | Où trouver les nouvelles
+groupe: juger | Garder la tête froide
+groupe: durer | Tenir dans la durée

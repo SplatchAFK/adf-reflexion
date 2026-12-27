@@ -1,0 +1,11 @@
+titre: Les grandes fuites de données
+genre: liens
+
+ressource: Vikidia, Mot de passe | https://fr.vikidia.org/wiki/Mot_de_passe | français | cours | CC BY-SA
+ressource: Wikibooks, The Equifax Data Leak | https://en.wikibooks.org/wiki/Professionalism/The_Equifax_Data_Leak | anglais | cours | CC BY-SA
+ressource: Wikibooks, Response to Sony Hack of 2014 | https://en.wikibooks.org/wiki/Professionalism/Response_to_Sony_Hack_of_2014 | anglais | cours | CC BY-SA
+ressource: Wikipédia, Violation de données | https://fr.wikipedia.org/wiki/Violation_de_donn%C3%A9es | français | article | CC BY-SA
+ressource: Wikipedia, Data breach | https://en.wikipedia.org/wiki/Data_breach | anglais | article | CC BY-SA
+ressource: Wikipedia, List of data breaches | https://en.wikipedia.org/wiki/List_of_data_breaches | anglais | article | CC BY-SA
+ressource: Wikipedia, Yahoo data breaches | https://en.wikipedia.org/wiki/Yahoo_data_breaches | anglais | article | CC BY-SA
+ressource: Wikipedia, 2017 Equifax data breach | https://en.wikipedia.org/wiki/2017_Equifax_data_breach | anglais | article | CC BY-SA

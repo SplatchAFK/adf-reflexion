@@ -1,0 +1,10 @@
+titre: Cinquante millions de personnes dans le noir
+genre: liens
+
+ressource: Vikidia, Électricité | https://fr.vikidia.org/wiki/%C3%89lectricit%C3%A9 | français | cours | CC BY-SA
+ressource: Wikibooks, Northeast Blackout of 2003 | https://en.wikibooks.org/wiki/Professionalism/Northeast_Blackout_of_2003 | anglais | cours | CC BY-SA
+ressource: Wikipédia, Panne de courant nord-américaine de 2003 | https://fr.wikipedia.org/wiki/Panne_de_courant_nord-am%C3%A9ricaine_de_2003 | français | article | CC BY-SA
+ressource: Wikipédia, Réseau électrique | https://fr.wikipedia.org/wiki/R%C3%A9seau_%C3%A9lectrique | français | article | CC BY-SA
+ressource: Wikipedia, Northeast blackout of 2003 | https://en.wikipedia.org/wiki/Northeast_blackout_of_2003 | anglais | article | CC BY-SA
+ressource: Wikipedia, Cascading failure | https://en.wikipedia.org/wiki/Cascading_failure | anglais | article | CC BY-SA
+ressource: Wikipedia, List of major power outages | https://en.wikipedia.org/wiki/List_of_major_power_outages | anglais | article | CC BY-SA

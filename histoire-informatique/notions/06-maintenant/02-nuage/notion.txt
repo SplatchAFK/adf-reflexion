@@ -1,0 +1,11 @@
+titre: Du gros ordinateur au nuage, aller et retour
+genre: liens
+
+ressource: Vikidia, Informatique en nuage | https://fr.vikidia.org/wiki/Informatique_en_nuage | français | cours | CC BY-SA
+ressource: Wikibooks, Chapter 7 : Cloud-computing | https://en.wikibooks.org/wiki/A_Bit_History_of_Internet/Chapter_7_:_Cloud-computing | anglais | cours | CC BY-SA
+ressource: Wikipédia, Ordinateur central | https://fr.wikipedia.org/wiki/Ordinateur_central | français | article | CC BY-SA
+ressource: Wikipédia, Temps partagé | https://fr.wikipedia.org/wiki/Temps_partag%C3%A9 | français | article | CC BY-SA
+ressource: Wikipédia, Cloud computing | https://fr.wikipedia.org/wiki/Cloud_computing | français | article | CC BY-SA
+ressource: Wikipédia, Virtualisation | https://fr.wikipedia.org/wiki/Virtualisation | français | article | CC BY-SA
+ressource: Wikipedia, Time-sharing | https://en.wikipedia.org/wiki/Time-sharing | anglais | article | CC BY-SA
+ressource: Wikipedia, Mainframe computer | https://en.wikipedia.org/wiki/Mainframe_computer | anglais | article | CC BY-SA

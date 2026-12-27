@@ -1,0 +1,11 @@
+titre: Une division fausse, un dixième mal arrondi
+genre: liens
+
+ressource: Vikidia, Microprocesseur | https://fr.vikidia.org/wiki/Microprocesseur | français | cours | CC BY-SA
+ressource: Wikibooks, Rounding Off Errors | https://en.wikibooks.org/wiki/Introduction_to_Numerical_Methods/Rounding_Off_Errors | anglais | cours | CC BY-SA
+ressource: Wikipédia, Bug de la division du Pentium | https://fr.wikipedia.org/wiki/Bug_de_la_division_du_Pentium | français | article | CC BY-SA
+ressource: Wikipédia, Virgule flottante | https://fr.wikipedia.org/wiki/Virgule_flottante | français | article | CC BY-SA
+ressource: Wikipédia, Arrondi (mathématiques) | https://fr.wikipedia.org/wiki/Arrondi_(math%C3%A9matiques) | français | article | CC BY-SA
+ressource: Wikipedia, Pentium FDIV bug | https://en.wikipedia.org/wiki/Pentium_FDIV_bug | anglais | article | CC BY-SA
+ressource: Wikipedia, Round-off error | https://en.wikipedia.org/wiki/Round-off_error | anglais | article | CC BY-SA
+ressource: Wikipedia, MIM-104 Patriot | https://en.wikipedia.org/wiki/MIM-104_Patriot | anglais | article | CC BY-SA

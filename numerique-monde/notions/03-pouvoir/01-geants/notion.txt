@@ -1,0 +1,12 @@
+titre: Les géants du numérique
+genre: liens
+
+ressource: Vikidia, GAFAM | https://fr.vikidia.org/wiki/GAFAM | français | cours | CC BY-SA
+ressource: Vikidia, Google | https://fr.vikidia.org/wiki/Google | français | cours | CC BY-SA
+ressource: Vikidia, Microsoft | https://fr.vikidia.org/wiki/Microsoft | français | cours | CC BY-SA
+ressource: Wikipédia, GAFAM | https://fr.wikipedia.org/wiki/GAFAM | français | article | CC BY-SA
+ressource: Wikipédia, BATX | https://fr.wikipedia.org/wiki/BATX | français | article | CC BY-SA
+ressource: Wikipédia, Effet de réseau | https://fr.wikipedia.org/wiki/Effet_de_r%C3%A9seau | français | article | CC BY-SA
+ressource: Wikipedia, Big Tech | https://en.wikipedia.org/wiki/Big_Tech | anglais | article | CC BY-SA
+ressource: Wikipedia, Network effect | https://en.wikipedia.org/wiki/Network_effect | anglais | article | CC BY-SA
+ressource: Wikipedia, United States v. Google LLC (2020) | https://en.wikipedia.org/wiki/United_States_v._Google_LLC_(2020) | anglais | article | CC BY-SA

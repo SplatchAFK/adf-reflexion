@@ -1,0 +1,12 @@
+titre: Ce que les jeux vidéo ont changé
+genre: liens
+
+ressource: Vikidia, Histoire du jeu vidéo | https://fr.vikidia.org/wiki/Histoire_du_jeu_vid%C3%A9o | français | cours | CC BY-SA
+ressource: Vikidia, Tetris | https://fr.vikidia.org/wiki/Tetris | français | cours | CC BY-SA
+ressource: Wikibooks, Early games | https://en.wikibooks.org/wiki/History_of_video_games/Early_games | anglais | cours | CC BY-SA
+ressource: Wikibooks, 1970-1979 | https://en.wikibooks.org/wiki/History_of_video_games/1970-1979 | anglais | cours | CC BY-SA
+ressource: Wikipédia, Histoire du jeu vidéo | https://fr.wikipedia.org/wiki/Histoire_du_jeu_vid%C3%A9o | français | article | CC BY-SA
+ressource: Wikipédia, Spacewar! | https://fr.wikipedia.org/wiki/Spacewar! | français | article | CC BY-SA
+ressource: Wikipédia, Pong | https://fr.wikipedia.org/wiki/Pong | français | article | CC BY-SA
+ressource: Wikipédia, Krach du jeu vidéo de 1983 | https://fr.wikipedia.org/wiki/Krach_du_jeu_vid%C3%A9o_de_1983 | français | article | CC BY-SA
+ressource: Wikipedia, Early history of video games | https://en.wikipedia.org/wiki/Early_history_of_video_games | anglais | article | CC BY-SA

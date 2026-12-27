@@ -1,0 +1,12 @@
+titre: Unix, l'ancêtre de presque tout
+genre: liens
+
+ressource: Vikidia, Système d'exploitation | https://fr.vikidia.org/wiki/Syst%C3%A8me_d'exploitation | français | cours | CC BY-SA
+ressource: Wikibooks, The Operating System History | https://en.wikibooks.org/wiki/History_of_Computers/The_Operating_System_History | anglais | cours | CC BY-SA
+ressource: Wikipédia, Unix | https://fr.wikipedia.org/wiki/Unix | français | article | CC BY-SA
+ressource: Wikipédia, Ken Thompson | https://fr.wikipedia.org/wiki/Ken_Thompson | français | article | CC BY-SA
+ressource: Wikipédia, Dennis Ritchie | https://fr.wikipedia.org/wiki/Dennis_Ritchie | français | article | CC BY-SA
+ressource: Wikipédia, Laboratoires Bell | https://fr.wikipedia.org/wiki/Laboratoires_Bell | français | article | CC BY-SA
+ressource: Wikipédia, Multics | https://fr.wikipedia.org/wiki/Multics | français | article | CC BY-SA
+ressource: Wikipedia, History of Unix | https://en.wikipedia.org/wiki/History_of_Unix | anglais | article | CC BY-SA
+ressource: Wikipedia, Berkeley Software Distribution | https://en.wikipedia.org/wiki/Berkeley_Software_Distribution | anglais | article | CC BY-SA

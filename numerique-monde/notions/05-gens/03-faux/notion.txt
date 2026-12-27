@@ -1,0 +1,12 @@
+titre: Faux comptes, trolls et images inventées
+genre: liens
+
+ressource: Vikidia, Fake news | https://fr.vikidia.org/wiki/Fake_news | français | cours | CC BY-SA
+ressource: Vikidia, Désinformation | https://fr.vikidia.org/wiki/D%C3%A9sinformation | français | cours | CC BY-SA
+ressource: Vikidia, Troll (Internet) | https://fr.vikidia.org/wiki/Troll_(Internet) | français | cours | CC BY-SA
+ressource: Wikibooks, Fake Users | https://en.wikibooks.org/wiki/Lentis/Fake_Users | anglais | cours | CC BY-SA
+ressource: Wikibooks, Deepfakes | https://en.wikibooks.org/wiki/Lentis/Deepfakes | anglais | cours | CC BY-SA
+ressource: Wikipédia, Désinformation | https://fr.wikipedia.org/wiki/D%C3%A9sinformation | français | article | CC BY-SA
+ressource: Wikipédia, Deepfake | https://fr.wikipedia.org/wiki/Deepfake | français | article | CC BY-SA
+ressource: Wikipedia, Troll farm | https://en.wikipedia.org/wiki/Troll_farm | anglais | article | CC BY-SA
+ressource: Wikipedia, Astroturfing | https://en.wikipedia.org/wiki/Astroturfing | anglais | article | CC BY-SA

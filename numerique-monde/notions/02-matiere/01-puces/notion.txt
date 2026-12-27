@@ -1,0 +1,12 @@
+titre: Les puces, et pourquoi on parle tant de Taïwan
+genre: liens
+
+ressource: Vikidia, Taïwan | https://fr.vikidia.org/wiki/Ta%C3%AFwan | français | cours | CC BY-SA
+ressource: Vikidia, Semi-conducteur | https://fr.vikidia.org/wiki/Semi-conducteur | français | cours | CC BY-SA
+ressource: Wikipédia, Taiwan Semiconductor Manufacturing Company | https://fr.wikipedia.org/wiki/Taiwan_Semiconductor_Manufacturing_Company | français | article | CC BY-SA
+ressource: Wikipédia, ASML | https://fr.wikipedia.org/wiki/ASML | français | article | CC BY-SA
+ressource: Wikipédia, Fabrication des dispositifs à semi-conducteurs | https://fr.wikipedia.org/wiki/Fabrication_des_dispositifs_%C3%A0_semi-conducteurs | français | article | CC BY-SA
+ressource: Wikipedia, TSMC | https://en.wikipedia.org/wiki/TSMC | anglais | article | CC BY-SA
+ressource: Wikipedia, Semiconductor industry | https://en.wikipedia.org/wiki/Semiconductor_industry | anglais | article | CC BY-SA
+ressource: Wikipedia, 2020-2023 global chip shortage | https://en.wikipedia.org/wiki/2020%E2%80%932023_global_chip_shortage | anglais | article | CC BY-SA
+ressource: Wikipedia, CHIPS and Science Act | https://en.wikipedia.org/wiki/CHIPS_and_Science_Act | anglais | article | CC BY-SA

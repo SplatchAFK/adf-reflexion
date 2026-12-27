@@ -1,0 +1,12 @@
+titre: Le Web naît dans un laboratoire de physique
+genre: liens
+
+ressource: Vikidia, World Wide Web | https://fr.vikidia.org/wiki/World_Wide_Web | français | cours | CC BY-SA
+ressource: Vikidia, Organisation européenne pour la recherche nucléaire | https://fr.vikidia.org/wiki/Organisation_europ%C3%A9enne_pour_la_recherche_nucl%C3%A9aire | français | cours | CC BY-SA
+ressource: Wikibooks, History of the Web | https://en.wikibooks.org/wiki/Internet_Technologies/History_of_the_Web | anglais | cours | CC BY-SA
+ressource: Wikipédia, World Wide Web | https://fr.wikipedia.org/wiki/World_Wide_Web | français | article | CC BY-SA
+ressource: Wikipédia, Tim Berners-Lee | https://fr.wikipedia.org/wiki/Tim_Berners-Lee | français | article | CC BY-SA
+ressource: Wikipédia, Organisation européenne pour la recherche nucléaire | https://fr.wikipedia.org/wiki/Organisation_europ%C3%A9enne_pour_la_recherche_nucl%C3%A9aire | français | article | CC BY-SA
+ressource: Wikipédia, NCSA Mosaic | https://fr.wikipedia.org/wiki/NCSA_Mosaic | français | article | CC BY-SA
+ressource: Wikipedia, History of the World Wide Web | https://en.wikipedia.org/wiki/History_of_the_World_Wide_Web | anglais | article | CC BY-SA
+ressource: Wikipedia, List of websites founded before 1995 | https://en.wikipedia.org/wiki/List_of_websites_founded_before_1995 | anglais | article | CC BY-SA

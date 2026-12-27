@@ -1,0 +1,11 @@
+titre: Boeing 737 MAX : un capteur, deux accidents
+genre: liens
+
+ressource: Vikidia, Boeing 737 | https://fr.vikidia.org/wiki/Boeing_737 | français | cours | CC BY-SA
+ressource: Vikidia, Avion | https://fr.vikidia.org/wiki/Avion | français | cours | CC BY-SA
+ressource: Wikibooks, Diane Vaughan and the normalization of deviance | https://en.wikibooks.org/wiki/Professionalism/Diane_Vaughan_and_the_normalization_of_deviance | anglais | cours | CC BY-SA
+ressource: Wikipédia, Boeing 737 Max | https://fr.wikipedia.org/wiki/Boeing_737_Max | français | article | CC BY-SA
+ressource: Wikipédia, Vol Lion Air 610 | https://fr.wikipedia.org/wiki/Vol_Lion_Air_610 | français | article | CC BY-SA
+ressource: Wikipédia, Vol Ethiopian Airlines 302 | https://fr.wikipedia.org/wiki/Vol_Ethiopian_Airlines_302 | français | article | CC BY-SA
+ressource: Wikipedia, Boeing 737 MAX groundings | https://en.wikipedia.org/wiki/Boeing_737_MAX_groundings | anglais | article | CC BY-SA
+ressource: Wikipedia, Maneuvering Characteristics Augmentation System | https://en.wikipedia.org/wiki/Maneuvering_Characteristics_Augmentation_System | anglais | article | CC BY-SA

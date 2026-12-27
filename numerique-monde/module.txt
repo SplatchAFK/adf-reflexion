@@ -1,0 +1,11 @@
+id: numerique-monde
+genre: cursus
+nom: Le numérique et le monde
+description: Câbles, puces, lois et argent : qui fait marcher Internet, et qui décide.
+version: 0.1.0
+base: 0.1.0
+groupe: dessous | Ce qu'on ne voit pas
+groupe: matiere | La matière et l'énergie
+groupe: pouvoir | Le pouvoir
+groupe: regles | Les règles
+groupe: gens | Les gens

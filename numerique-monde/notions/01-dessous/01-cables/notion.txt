@@ -1,0 +1,11 @@
+titre: Les câbles au fond des mers
+genre: liens
+
+ressource: Vikidia, Océan | https://fr.vikidia.org/wiki/Oc%C3%A9an | français | cours | CC BY-SA
+ressource: Vikidia, Fibre optique | https://fr.vikidia.org/wiki/Fibre_optique | français | cours | CC BY-SA
+ressource: Wikipédia, Câble sous-marin | https://fr.wikipedia.org/wiki/C%C3%A2ble_sous-marin | français | article | CC BY-SA
+ressource: Wikipédia, Câbles télégraphiques transatlantiques | https://fr.wikipedia.org/wiki/C%C3%A2bles_t%C3%A9l%C3%A9graphiques_transatlantiques | français | article | CC BY-SA
+ressource: Wikipédia, Fibre optique | https://fr.wikipedia.org/wiki/Fibre_optique | français | article | CC BY-SA
+ressource: Wikipedia, Submarine communications cable | https://en.wikipedia.org/wiki/Submarine_communications_cable | anglais | article | CC BY-SA
+ressource: Wikipedia, Transatlantic telegraph cable | https://en.wikipedia.org/wiki/Transatlantic_telegraph_cable | anglais | article | CC BY-SA
+ressource: Wikipedia, 2024 Baltic Sea submarine cable disruptions | https://en.wikipedia.org/wiki/2024_Baltic_Sea_submarine_cable_disruptions | anglais | article | CC BY-SA

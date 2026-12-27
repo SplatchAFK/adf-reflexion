@@ -1,0 +1,11 @@
+titre: « I love you », un courriel ouvert par des millions de gens
+genre: liens
+
+ressource: Vikidia, Hameçonnage | https://fr.vikidia.org/wiki/Hame%C3%A7onnage | français | cours | CC BY-SA
+ressource: Wikibooks, Social Engineering | https://en.wikibooks.org/wiki/Lentis/Social_Engineering | anglais | cours | CC BY-SA
+ressource: Wikipédia, I love you (ver informatique) | https://fr.wikipedia.org/wiki/I_love_you_(ver_informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Ingénierie sociale (sécurité de l'information) | https://fr.wikipedia.org/wiki/Ing%C3%A9nierie_sociale_(s%C3%A9curit%C3%A9_de_l'information) | français | article | CC BY-SA
+ressource: Wikipédia, Melissa (virus informatique) | https://fr.wikipedia.org/wiki/Melissa_(virus_informatique) | français | article | CC BY-SA
+ressource: Wikipedia, ILOVEYOU | https://en.wikipedia.org/wiki/ILOVEYOU | anglais | article | CC BY-SA
+ressource: Wikipedia, Melissa (computer virus) | https://en.wikipedia.org/wiki/Melissa_(computer_virus) | anglais | article | CC BY-SA
+ressource: Wikipedia, Social engineering (security) | https://en.wikipedia.org/wiki/Social_engineering_(security) | anglais | article | CC BY-SA

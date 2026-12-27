@@ -1,0 +1,11 @@
+titre: Les messages cachés dans les logiciels
+genre: liens
+
+ressource: Vikidia, Easter egg | https://fr.vikidia.org/wiki/Easter_egg | français | cours | CC BY-SA
+ressource: Vikidia, Histoire du jeu vidéo | https://fr.vikidia.org/wiki/Histoire_du_jeu_vid%C3%A9o | français | cours | CC BY-SA
+ressource: Wikipédia, Easter egg | https://fr.wikipedia.org/wiki/Easter_egg | français | article | CC BY-SA
+ressource: Wikipédia, Code Konami | https://fr.wikipedia.org/wiki/Code_Konami | français | article | CC BY-SA
+ressource: Wikipédia, Adventure (jeu vidéo) | https://fr.wikipedia.org/wiki/Adventure_(jeu_vid%C3%A9o) | français | article | CC BY-SA
+ressource: Wikipedia, Easter egg (media) | https://en.wikipedia.org/wiki/Easter_egg_(media) | anglais | article | CC BY-SA
+ressource: Wikipedia, Konami Code | https://en.wikipedia.org/wiki/Konami_Code | anglais | article | CC BY-SA
+ressource: Wikipedia, List of Google Easter eggs | https://en.wikipedia.org/wiki/List_of_Google_Easter_eggs | anglais | article | CC BY-SA

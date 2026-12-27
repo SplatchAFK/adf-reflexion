@@ -1,0 +1,11 @@
+titre: Voter avec un ordinateur ?
+genre: liens
+
+ressource: Vikidia, Élection | https://fr.vikidia.org/wiki/%C3%89lection | français | cours | CC BY-SA
+ressource: Vikidia, Vote | https://fr.vikidia.org/wiki/Vote | français | cours | CC BY-SA
+ressource: Wikibooks, Electronic Voting | https://en.wikibooks.org/wiki/Lentis/Electronic_Voting | anglais | cours | CC BY-SA
+ressource: Wikipédia, Vote électronique | https://fr.wikipedia.org/wiki/Vote_%C3%A9lectronique | français | article | CC BY-SA
+ressource: Wikipedia, Electronic voting | https://en.wikipedia.org/wiki/Electronic_voting | anglais | article | CC BY-SA
+ressource: Wikipedia, Electronic voting in Estonia | https://en.wikipedia.org/wiki/Electronic_voting_in_Estonia | anglais | article | CC BY-SA
+ressource: Wikipedia, Voting machine | https://en.wikipedia.org/wiki/Voting_machine | anglais | article | CC BY-SA
+ressource: Wikipedia, Risk-limiting audit | https://en.wikipedia.org/wiki/Risk-limiting_audit | anglais | article | CC BY-SA

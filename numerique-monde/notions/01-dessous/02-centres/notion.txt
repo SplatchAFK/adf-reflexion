@@ -1,0 +1,11 @@
+titre: Le nuage est un bâtiment
+genre: liens
+
+ressource: Vikidia, Informatique en nuage | https://fr.vikidia.org/wiki/Informatique_en_nuage | français | cours | CC BY-SA
+ressource: Vikidia, Serveur informatique | https://fr.vikidia.org/wiki/Serveur_informatique | français | cours | CC BY-SA
+ressource: Wikibooks, Data Centers and Energy | https://en.wikibooks.org/wiki/Lentis/Data_Centers_and_Energy | anglais | cours | CC BY-SA
+ressource: Wikipédia, Centre de données | https://fr.wikipedia.org/wiki/Centre_de_donn%C3%A9es | français | article | CC BY-SA
+ressource: Wikipédia, Cloud computing | https://fr.wikipedia.org/wiki/Cloud_computing | français | article | CC BY-SA
+ressource: Wikipédia, Amazon Web Services | https://fr.wikipedia.org/wiki/Amazon_Web_Services | français | article | CC BY-SA
+ressource: Wikipedia, Data center | https://en.wikipedia.org/wiki/Data_center | anglais | article | CC BY-SA
+ressource: Wikipedia, Content delivery network | https://en.wikipedia.org/wiki/Content_delivery_network | anglais | article | CC BY-SA

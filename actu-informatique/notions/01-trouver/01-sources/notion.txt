@@ -1,0 +1,11 @@
+titre: Choisir quelques bonnes sources
+genre: liens
+
+ressource: Vikidia, Presse | https://fr.vikidia.org/wiki/Presse | français | cours | CC BY-SA
+ressource: Vikidia, Journaliste | https://fr.vikidia.org/wiki/Journaliste | français | cours | CC BY-SA
+ressource: LinuxFr.org, l'actualité du libre | https://linuxfr.org/ | français | article | CC BY-SA
+ressource: Framablog, le blog de Framasoft | https://framablog.org/ | français | article | CC BY-SA
+ressource: Wikipédia, Linuxfr | https://fr.wikipedia.org/wiki/Linuxfr | français | article | CC BY-SA
+ressource: Wikipédia, Framasoft | https://fr.wikipedia.org/wiki/Framasoft | français | article | CC BY-SA
+ressource: Wikipédia, Slashdot | https://fr.wikipedia.org/wiki/Slashdot | français | article | CC BY-SA
+ressource: Wikipedia, Hacker News | https://en.wikipedia.org/wiki/Hacker_News | anglais | article | CC BY-SA

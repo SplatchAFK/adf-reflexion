@@ -1,0 +1,11 @@
+titre: Le premier courriel et l'arobase
+genre: liens
+
+ressource: Vikidia, Mail | https://fr.vikidia.org/wiki/Mail | français | cours | CC BY-SA
+ressource: Wikibooks, History of email | https://en.wikibooks.org/wiki/Internet_Technologies/History_of_email | anglais | cours | CC BY-SA
+ressource: Wikipédia, Courrier électronique | https://fr.wikipedia.org/wiki/Courrier_%C3%A9lectronique | français | article | CC BY-SA
+ressource: Wikipédia, Ray Tomlinson | https://fr.wikipedia.org/wiki/Ray_Tomlinson | français | article | CC BY-SA
+ressource: Wikipédia, Arobase | https://fr.wikipedia.org/wiki/Arobase | français | article | CC BY-SA
+ressource: Wikipédia, Spam | https://fr.wikipedia.org/wiki/Spam | français | article | CC BY-SA
+ressource: Wikipedia, History of email | https://en.wikipedia.org/wiki/History_of_email | anglais | article | CC BY-SA
+ressource: Wikipedia, At sign | https://en.wikipedia.org/wiki/At_sign | anglais | article | CC BY-SA

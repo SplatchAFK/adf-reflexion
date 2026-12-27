@@ -1,0 +1,11 @@
+titre: Un titre n'est pas une preuve
+genre: liens
+
+ressource: Vikidia, Fake news | https://fr.vikidia.org/wiki/Fake_news | français | cours | CC BY-SA
+ressource: Wikiversity, Curiosity | https://en.wikiversity.org/wiki/Motivation_and_emotion/Book/2018/Curiosity | anglais | cours | CC BY-SA
+ressource: Wikipédia, Piège à clics | https://fr.wikipedia.org/wiki/Pi%C3%A8ge_%C3%A0_clics | français | article | CC BY-SA
+ressource: Wikipédia, Cadrage (sciences sociales) | https://fr.wikipedia.org/wiki/Cadrage_(sciences_sociales) | français | article | CC BY-SA
+ressource: Wikipedia, Clickbait | https://en.wikipedia.org/wiki/Clickbait | anglais | article | CC BY-SA
+ressource: Wikipedia, Betteridge's law of headlines | https://en.wikipedia.org/wiki/Betteridge's_law_of_headlines | anglais | article | CC BY-SA
+ressource: Wikipedia, Sensationalism | https://en.wikipedia.org/wiki/Sensationalism | anglais | article | CC BY-SA
+ressource: Wikipedia, Fact-checking | https://en.wikipedia.org/wiki/Fact-checking | anglais | article | CC BY-SA

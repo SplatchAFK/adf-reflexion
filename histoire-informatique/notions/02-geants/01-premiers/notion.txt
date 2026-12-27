@@ -1,0 +1,12 @@
+titre: Le premier ordinateur, c'est lequel ?
+genre: liens
+
+ressource: Wikiversité, Une petite histoire de l'informatique | https://fr.wikiversity.org/wiki/Informatique_au_lyc%C3%A9e/Une_petite_histoire_de_l'informatique | français | cours | CC BY-SA
+ressource: Vikidia, Ordinateur | https://fr.vikidia.org/wiki/Ordinateur | français | cours | CC BY-SA
+ressource: Wikipédia, Histoire des ordinateurs | https://fr.wikipedia.org/wiki/Histoire_des_ordinateurs | français | article | CC BY-SA
+ressource: Wikipédia, ENIAC | https://fr.wikipedia.org/wiki/ENIAC | français | article | CC BY-SA
+ressource: Wikipédia, Colossus (ordinateur) | https://fr.wikipedia.org/wiki/Colossus_(ordinateur) | français | article | CC BY-SA
+ressource: Wikipédia, Zuse 3 | https://fr.wikipedia.org/wiki/Zuse_3 | français | article | CC BY-SA
+ressource: Wikipédia, Architecture de von Neumann | https://fr.wikipedia.org/wiki/Architecture_de_von_Neumann | français | article | CC BY-SA
+ressource: Wikipedia, ENIAC | https://en.wikipedia.org/wiki/ENIAC | anglais | article | CC BY-SA
+ressource: Wikipedia, Manchester Baby | https://en.wikipedia.org/wiki/Manchester_Baby | anglais | article | CC BY-SA

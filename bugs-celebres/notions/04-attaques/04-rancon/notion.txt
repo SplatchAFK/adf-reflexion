@@ -1,0 +1,11 @@
+titre: WannaCry et NotPetya, des ordinateurs pris en otage
+genre: liens
+
+ressource: Vikidia, Cybersécurité | https://fr.vikidia.org/wiki/Cybers%C3%A9curit%C3%A9 | français | cours | CC BY-SA
+ressource: Vikidia, Hôpital | https://fr.vikidia.org/wiki/H%C3%B4pital | français | cours | CC BY-SA
+ressource: Wikipédia, WannaCry | https://fr.wikipedia.org/wiki/WannaCry | français | article | CC BY-SA
+ressource: Wikipédia, Cyberattaque NotPetya | https://fr.wikipedia.org/wiki/Cyberattaque_NotPetya | français | article | CC BY-SA
+ressource: Wikipédia, Rançongiciel | https://fr.wikipedia.org/wiki/Ran%C3%A7ongiciel | français | article | CC BY-SA
+ressource: Wikipedia, WannaCry ransomware attack | https://en.wikipedia.org/wiki/WannaCry_ransomware_attack | anglais | article | CC BY-SA
+ressource: Wikipedia, 2017 Ukraine ransomware attacks | https://en.wikipedia.org/wiki/2017_Ukraine_ransomware_attacks | anglais | article | CC BY-SA
+ressource: Wikipedia, EternalBlue | https://en.wikipedia.org/wiki/EternalBlue | anglais | article | CC BY-SA

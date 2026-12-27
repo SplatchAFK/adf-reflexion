@@ -1,0 +1,11 @@
+titre: Mitnick, le Captain Crunch et Anonymous
+genre: liens
+
+ressource: Vikidia, Anonymous | https://fr.vikidia.org/wiki/Anonymous | français | cours | CC BY-SA
+ressource: Wikibooks, Kevin Mitnick | https://en.wikibooks.org/wiki/Professionalism/Kevin_Mitnick | anglais | cours | CC BY-SA
+ressource: Wikibooks, Hacktivism | https://en.wikibooks.org/wiki/Professionalism/Hacktivism | anglais | cours | CC BY-SA
+ressource: Wikibooks, Phreaking | https://en.wikibooks.org/wiki/Lentis/Phreaking | anglais | cours | CC BY-SA
+ressource: Wikipédia, Kevin Mitnick | https://fr.wikipedia.org/wiki/Kevin_Mitnick | français | article | CC BY-SA
+ressource: Wikipédia, John Draper | https://fr.wikipedia.org/wiki/John_Draper | français | article | CC BY-SA
+ressource: Wikipédia, Anonymous (collectif) | https://fr.wikipedia.org/wiki/Anonymous_(collectif) | français | article | CC BY-SA
+ressource: Wikipedia, Phreaking | https://en.wikipedia.org/wiki/Phreaking | anglais | article | CC BY-SA

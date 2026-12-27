@@ -1,0 +1,11 @@
+titre: Juillet 2024 : une mise à jour, des millions d'écrans bleus
+genre: liens
+
+ressource: Vikidia, Microsoft Windows | https://fr.vikidia.org/wiki/Microsoft_Windows | français | cours | CC BY-SA
+ressource: Wikipédia, Panne informatique mondiale de juillet 2024 | https://fr.wikipedia.org/wiki/Panne_informatique_mondiale_de_juillet_2024 | français | article | CC BY-SA
+ressource: Wikipédia, CrowdStrike | https://fr.wikipedia.org/wiki/CrowdStrike | français | article | CC BY-SA
+ressource: Wikipédia, Écran bleu de la mort | https://fr.wikipedia.org/wiki/%C3%89cran_bleu_de_la_mort | français | article | CC BY-SA
+ressource: Wikipedia, 2024 CrowdStrike-related IT outages | https://en.wikipedia.org/wiki/2024_CrowdStrike-related_IT_outages | anglais | article | CC BY-SA
+ressource: Wikipedia, CrowdStrike | https://en.wikipedia.org/wiki/CrowdStrike | anglais | article | CC BY-SA
+ressource: Wikipedia, Blue screen of death | https://en.wikipedia.org/wiki/Blue_screen_of_death | anglais | article | CC BY-SA
+ressource: Wikipedia, Single point of failure | https://en.wikipedia.org/wiki/Single_point_of_failure | anglais | article | CC BY-SA

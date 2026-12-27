@@ -1,0 +1,12 @@
+titre: La neutralité du Net
+genre: liens
+
+ressource: Wikibooks, Net Neutrality | https://en.wikibooks.org/wiki/Lentis/Net_Neutrality | anglais | cours | CC BY-SA
+ressource: Wikipédia, Neutralité du réseau | https://fr.wikipedia.org/wiki/Neutralit%C3%A9_du_r%C3%A9seau | français | article | CC BY-SA
+ressource: Wikipédia, Fournisseur d'accès à Internet | https://fr.wikipedia.org/wiki/Fournisseur_d'acc%C3%A8s_%C3%A0_Internet | français | article | CC BY-SA
+ressource: Wikipédia, Autorité de régulation des communications électroniques, des postes et de la distribution de la presse | https://fr.wikipedia.org/wiki/Autorit%C3%A9_de_r%C3%A9gulation_des_communications_%C3%A9lectroniques,_des_postes_et_de_la_distribution_de_la_presse | français | article | CC BY-SA
+ressource: Wikipedia, Net neutrality | https://en.wikipedia.org/wiki/Net_neutrality | anglais | article | CC BY-SA
+ressource: Wikipedia, Net neutrality by country | https://en.wikipedia.org/wiki/Net_neutrality_by_country | anglais | article | CC BY-SA
+ressource: Wikipedia, Tim Wu | https://en.wikipedia.org/wiki/Tim_Wu | anglais | article | CC BY-SA
+ressource: Wikipedia, Zero-rating | https://en.wikipedia.org/wiki/Zero-rating | anglais | article | CC BY-SA
+ressource: Wikipedia, Deep packet inspection | https://en.wikipedia.org/wiki/Deep_packet_inspection | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Onze lignes retirées, et des milliers de projets cassés
+genre: liens
+
+ressource: Wikibooks, The Open-Source Movement | https://en.wikibooks.org/wiki/Lentis/The_Open-Source_Movement | anglais | cours | CC BY-SA
+ressource: Wikipédia, Npm | https://fr.wikipedia.org/wiki/Npm | français | article | CC BY-SA
+ressource: Wikipédia, Bibliothèque logicielle | https://fr.wikipedia.org/wiki/Biblioth%C3%A8que_logicielle | français | article | CC BY-SA
+ressource: Wikipédia, Gestionnaire de paquets | https://fr.wikipedia.org/wiki/Gestionnaire_de_paquets | français | article | CC BY-SA
+ressource: Wikipedia, Npm left-pad incident | https://en.wikipedia.org/wiki/Npm_left-pad_incident | anglais | article | CC BY-SA
+ressource: Wikipedia, Npm | https://en.wikipedia.org/wiki/Npm | anglais | article | CC BY-SA
+ressource: Wikipedia, Dependency hell | https://en.wikipedia.org/wiki/Dependency_hell | anglais | article | CC BY-SA
+ressource: Wikipedia, Coupling (computer programming) | https://en.wikipedia.org/wiki/Coupling_(computer_programming) | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Des pays qui s'attaquent par ordinateur
+genre: liens
+
+ressource: Wikibooks, Cyberterrorism and Cyberwarfare | https://en.wikibooks.org/wiki/Lentis/Cyberterrorism_and_Cyberwarfare | anglais | cours | CC BY-SA
+ressource: Wikibooks, Cyber-attack Attribution | https://en.wikibooks.org/wiki/Lentis/Cyber-attack_Attribution | anglais | cours | CC BY-SA
+ressource: Wikipédia, Cyberguerre | https://fr.wikipedia.org/wiki/Cyberguerre | français | article | CC BY-SA
+ressource: Wikipédia, Cyberattaques de 2007 en Estonie | https://fr.wikipedia.org/wiki/Cyberattaques_de_2007_en_Estonie | français | article | CC BY-SA
+ressource: Wikipédia, Agence nationale de la sécurité des systèmes d'information | https://fr.wikipedia.org/wiki/Agence_nationale_de_la_s%C3%A9curit%C3%A9_des_syst%C3%A8mes_d'information | français | article | CC BY-SA
+ressource: Wikipedia, Cyberwarfare | https://en.wikipedia.org/wiki/Cyberwarfare | anglais | article | CC BY-SA
+ressource: Wikipedia, 2007 cyberattacks on Estonia | https://en.wikipedia.org/wiki/2007_cyberattacks_on_Estonia | anglais | article | CC BY-SA
+ressource: Wikipedia, Advanced persistent threat | https://en.wikipedia.org/wiki/Advanced_persistent_threat | anglais | article | CC BY-SA

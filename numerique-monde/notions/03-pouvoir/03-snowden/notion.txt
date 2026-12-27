@@ -1,0 +1,11 @@
+titre: Edward Snowden et la surveillance de masse
+genre: liens
+
+ressource: Vikidia, Edward Snowden | https://fr.vikidia.org/wiki/Edward_Snowden | français | cours | CC BY-SA
+ressource: Wikibooks, Edward Snowden and the NSA | https://en.wikibooks.org/wiki/Professionalism/Edward_Snowden_and_the_NSA | anglais | cours | CC BY-SA
+ressource: Wikibooks, Cryptography and Government Surveillance | https://en.wikibooks.org/wiki/Lentis/Cryptography_and_Government_Surveillance | anglais | cours | CC BY-SA
+ressource: Wikipédia, Edward Snowden | https://fr.wikipedia.org/wiki/Edward_Snowden | français | article | CC BY-SA
+ressource: Wikipédia, Révélations d'Edward Snowden | https://fr.wikipedia.org/wiki/R%C3%A9v%C3%A9lations_d'Edward_Snowden | français | article | CC BY-SA
+ressource: Wikipédia, PRISM (programme de surveillance) | https://fr.wikipedia.org/wiki/PRISM_(programme_de_surveillance) | français | article | CC BY-SA
+ressource: Wikipedia, Global surveillance | https://en.wikipedia.org/wiki/Global_surveillance | anglais | article | CC BY-SA
+ressource: Wikipedia, Crypto Wars | https://en.wikipedia.org/wiki/Crypto_Wars | anglais | article | CC BY-SA

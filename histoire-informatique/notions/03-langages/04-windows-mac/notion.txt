@@ -1,0 +1,12 @@
+titre: MS-DOS, Windows et Mac, la grande rivalité
+genre: liens
+
+ressource: Vikidia, Microsoft Windows | https://fr.vikidia.org/wiki/Microsoft_Windows | français | cours | CC BY-SA
+ressource: Vikidia, MacOS | https://fr.vikidia.org/wiki/MacOS | français | cours | CC BY-SA
+ressource: Wikibooks, Platform Wars | https://en.wikibooks.org/wiki/History_of_Apple_Inc./Platform_Wars | anglais | cours | CC BY-SA
+ressource: Wikipédia, MS-DOS | https://fr.wikipedia.org/wiki/MS-DOS | français | article | CC BY-SA
+ressource: Wikipédia, Microsoft Windows | https://fr.wikipedia.org/wiki/Microsoft_Windows | français | article | CC BY-SA
+ressource: Wikipédia, Macintosh | https://fr.wikipedia.org/wiki/Macintosh | français | article | CC BY-SA
+ressource: Wikipédia, Bill Gates | https://fr.wikipedia.org/wiki/Bill_Gates | français | article | CC BY-SA
+ressource: Wikipedia, Microsoft Windows version history | https://en.wikipedia.org/wiki/Microsoft_Windows_version_history | anglais | article | CC BY-SA
+ressource: Wikipedia, Apple Computer, Inc. v. Microsoft Corp. | https://en.wikipedia.org/wiki/Apple_Computer,_Inc._v._Microsoft_Corp. | anglais | article | CC BY-SA

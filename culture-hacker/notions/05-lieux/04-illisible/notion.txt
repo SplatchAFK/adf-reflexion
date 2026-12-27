@@ -1,0 +1,11 @@
+titre: Du code illisible, exprès
+genre: liens
+
+ressource: Vikidia, Code source | https://fr.vikidia.org/wiki/Code_source | français | cours | CC BY-SA
+ressource: Rosetta Code, Quine | https://rosettacode.org/wiki/Quine | anglais | exemples | GNU FDL
+ressource: Wikipédia, International Obfuscated C Code Contest | https://fr.wikipedia.org/wiki/International_Obfuscated_C_Code_Contest | français | article | CC BY-SA
+ressource: Wikipédia, Code impénétrable | https://fr.wikipedia.org/wiki/Code_imp%C3%A9n%C3%A9trable | français | article | CC BY-SA
+ressource: Wikipédia, Quine (informatique) | https://fr.wikipedia.org/wiki/Quine_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, International Obfuscated C Code Contest | https://en.wikipedia.org/wiki/International_Obfuscated_C_Code_Contest | anglais | article | CC BY-SA
+ressource: Wikipedia, Code golf | https://en.wikipedia.org/wiki/Code_golf | anglais | article | CC BY-SA
+ressource: Wikipedia, Quine (computing) | https://en.wikipedia.org/wiki/Quine_(computing) | anglais | article | CC BY-SA

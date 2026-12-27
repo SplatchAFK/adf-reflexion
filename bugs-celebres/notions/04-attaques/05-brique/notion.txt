@@ -1,0 +1,12 @@
+titre: Heartbleed, Log4Shell et xz : la petite brique utilisée partout
+genre: liens
+
+ressource: Vikidia, Logiciel libre | https://fr.vikidia.org/wiki/Logiciel_libre | français | cours | CC BY-SA
+ressource: Vikidia, Cryptographie | https://fr.vikidia.org/wiki/Cryptographie | français | cours | CC BY-SA
+ressource: Wikipédia, Heartbleed | https://fr.wikipedia.org/wiki/Heartbleed | français | article | CC BY-SA
+ressource: Wikipédia, Log4Shell | https://fr.wikipedia.org/wiki/Log4Shell | français | article | CC BY-SA
+ressource: Wikipédia, OpenSSL | https://fr.wikipedia.org/wiki/OpenSSL | français | article | CC BY-SA
+ressource: Wikipedia, Heartbleed | https://en.wikipedia.org/wiki/Heartbleed | anglais | article | CC BY-SA
+ressource: Wikipedia, Log4Shell | https://en.wikipedia.org/wiki/Log4Shell | anglais | article | CC BY-SA
+ressource: Wikipedia, XZ Utils backdoor | https://en.wikipedia.org/wiki/XZ_Utils_backdoor | anglais | article | CC BY-SA
+ressource: Wikipedia, Supply chain attack | https://en.wikipedia.org/wiki/Supply_chain_attack | anglais | article | CC BY-SA

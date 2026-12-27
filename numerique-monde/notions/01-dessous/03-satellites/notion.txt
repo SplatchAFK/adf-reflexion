@@ -1,0 +1,11 @@
+titre: Le GPS et Internet venu du ciel
+genre: liens
+
+ressource: Vikidia, Satellite artificiel | https://fr.vikidia.org/wiki/Satellite_artificiel | français | cours | CC BY-SA
+ressource: Vikidia, Géolocalisation | https://fr.vikidia.org/wiki/G%C3%A9olocalisation | français | cours | CC BY-SA
+ressource: Wikibooks, Iridium 33 and Kosmos 2251 | https://en.wikibooks.org/wiki/Professionalism/Iridium_33_and_Kosmos_2251 | anglais | cours | CC BY-SA
+ressource: Wikipédia, Global Positioning System | https://fr.wikipedia.org/wiki/Global_Positioning_System | français | article | CC BY-SA
+ressource: Wikipédia, Galileo (système de positionnement) | https://fr.wikipedia.org/wiki/Galileo_(syst%C3%A8me_de_positionnement) | français | article | CC BY-SA
+ressource: Wikipédia, Starlink | https://fr.wikipedia.org/wiki/Starlink | français | article | CC BY-SA
+ressource: Wikipedia, Starlink | https://en.wikipedia.org/wiki/Starlink | anglais | article | CC BY-SA
+ressource: Wikipedia, Global Positioning System | https://en.wikipedia.org/wiki/Global_Positioning_System | anglais | article | CC BY-SA

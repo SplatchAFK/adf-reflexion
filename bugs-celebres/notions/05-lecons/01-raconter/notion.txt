@@ -1,0 +1,12 @@
+titre: Raconter une panne sans chercher un coupable
+genre: liens
+
+ressource: Wikibooks, The Aviation Safety Reporting System | https://en.wikibooks.org/wiki/Professionalism/The_Aviation_Safety_Reporting_System | anglais | cours | CC BY-SA
+ressource: Wikipédia, Cinq pourquoi | https://fr.wikipedia.org/wiki/Cinq_pourquoi | français | article | CC BY-SA
+ressource: Wikipédia, Retour d'expérience | https://fr.wikipedia.org/wiki/Retour_d'exp%C3%A9rience | français | article | CC BY-SA
+ressource: Wikipédia, Arbre des causes | https://fr.wikipedia.org/wiki/Arbre_des_causes | français | article | CC BY-SA
+ressource: Wikipédia, Diagramme de causes et effets | https://fr.wikipedia.org/wiki/Diagramme_de_causes_et_effets | français | article | CC BY-SA
+ressource: Wikipedia, Five whys | https://en.wikipedia.org/wiki/Five_whys | anglais | article | CC BY-SA
+ressource: Wikipedia, Root-cause analysis | https://en.wikipedia.org/wiki/Root-cause_analysis | anglais | article | CC BY-SA
+ressource: Wikipedia, Just culture | https://en.wikipedia.org/wiki/Just_culture | anglais | article | CC BY-SA
+ressource: Wikipedia, Postmortem documentation | https://en.wikipedia.org/wiki/Postmortem_documentation | anglais | article | CC BY-SA

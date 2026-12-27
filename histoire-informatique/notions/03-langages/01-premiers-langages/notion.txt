@@ -1,0 +1,12 @@
+titre: Fortran, COBOL, Lisp : parler à la machine
+genre: liens
+
+ressource: Vikidia, Langage de programmation | https://fr.vikidia.org/wiki/Langage_de_programmation | français | cours | CC BY-SA
+ressource: Wikibooks, Programming Languages Evolution | https://en.wikibooks.org/wiki/History_of_Computers/Programming_Languages_Evolution | anglais | cours | CC BY-SA
+ressource: Wikipédia, Histoire des langages de programmation | https://fr.wikipedia.org/wiki/Histoire_des_langages_de_programmation | français | article | CC BY-SA
+ressource: Wikipédia, Fortran | https://fr.wikipedia.org/wiki/Fortran | français | article | CC BY-SA
+ressource: Wikipédia, Cobol | https://fr.wikipedia.org/wiki/Cobol | français | article | CC BY-SA
+ressource: Wikipédia, Lisp | https://fr.wikipedia.org/wiki/Lisp | français | article | CC BY-SA
+ressource: Wikipedia, History of programming languages | https://en.wikipedia.org/wiki/History_of_programming_languages | anglais | article | CC BY-SA
+ressource: Wikipedia, Timeline of programming languages | https://en.wikipedia.org/wiki/Timeline_of_programming_languages | anglais | article | CC BY-SA
+ressource: Wikipedia, FLOW-MATIC | https://en.wikipedia.org/wiki/FLOW-MATIC | anglais | article | CC BY-SA

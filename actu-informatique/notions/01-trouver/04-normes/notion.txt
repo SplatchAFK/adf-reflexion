@@ -1,0 +1,11 @@
+titre: Aller à la source : les RFC et le W3C
+genre: liens
+
+ressource: Wikibooks, Issues and Actors | https://en.wikibooks.org/wiki/Internet_Governance/Issues_and_Actors | anglais | cours | CC BY-SA
+ressource: Le blog de Stéphane Bortzmeyer, les RFC expliquées | https://www.bortzmeyer.org/ | français | article | GNU FDL
+ressource: Wikipédia, Request for comments | https://fr.wikipedia.org/wiki/Request_for_comments | français | article | CC BY-SA
+ressource: Wikipédia, Internet Engineering Task Force | https://fr.wikipedia.org/wiki/Internet_Engineering_Task_Force | français | article | CC BY-SA
+ressource: Wikipédia, World Wide Web Consortium | https://fr.wikipedia.org/wiki/World_Wide_Web_Consortium | français | article | CC BY-SA
+ressource: Wikipedia, Request for Comments | https://en.wikipedia.org/wiki/Request_for_Comments | anglais | article | CC BY-SA
+ressource: Wikipedia, Internet Standard | https://en.wikipedia.org/wiki/Internet_Standard | anglais | article | CC BY-SA
+ressource: Wikipedia, Technical standard | https://en.wikipedia.org/wiki/Technical_standard | anglais | article | CC BY-SA

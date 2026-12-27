@@ -1,0 +1,11 @@
+titre: Les mèmes, une langue à part
+genre: liens
+
+ressource: Vikidia, Mème Internet | https://fr.vikidia.org/wiki/M%C3%A8me_Internet | français | cours | CC BY-SA
+ressource: Vikidia, Émoji | https://fr.vikidia.org/wiki/%C3%89moji | français | cours | CC BY-SA
+ressource: Wikibooks, Internet Memes | https://en.wikibooks.org/wiki/Lentis/Internet_Memes | anglais | cours | CC BY-SA
+ressource: Wikipédia, Mème (contenu virtuel) | https://fr.wikipedia.org/wiki/M%C3%A8me_(contenu_virtuel) | français | article | CC BY-SA
+ressource: Wikipédia, Lolcat | https://fr.wikipedia.org/wiki/Lolcat | français | article | CC BY-SA
+ressource: Wikipédia, Rickroll | https://fr.wikipedia.org/wiki/Rickroll | français | article | CC BY-SA
+ressource: Wikipedia, Internet meme | https://en.wikipedia.org/wiki/Internet_meme | anglais | article | CC BY-SA
+ressource: Wikipedia, Dancing baby | https://en.wikipedia.org/wiki/Dancing_baby | anglais | article | CC BY-SA

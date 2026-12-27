@@ -1,0 +1,11 @@
+titre: Vi ou Emacs ?
+genre: liens
+
+ressource: Wikibooks, Learning the vi Editor | https://en.wikibooks.org/wiki/Learning_the_vi_Editor | anglais | cours | CC BY-SA
+ressource: Wikipédia, Guerre d'éditeurs de texte | https://fr.wikipedia.org/wiki/Guerre_d'%C3%A9diteurs_de_texte | français | article | CC BY-SA
+ressource: Wikipédia, Vi | https://fr.wikipedia.org/wiki/Vi | français | article | CC BY-SA
+ressource: Wikipédia, Vim | https://fr.wikipedia.org/wiki/Vim | français | article | CC BY-SA
+ressource: Wikipédia, Emacs | https://fr.wikipedia.org/wiki/Emacs | français | article | CC BY-SA
+ressource: Wikipedia, Editor war | https://en.wikipedia.org/wiki/Editor_war | anglais | article | CC BY-SA
+ressource: Wikipedia, Vi (text editor) | https://en.wikipedia.org/wiki/Vi_(text_editor) | anglais | article | CC BY-SA
+ressource: Wikipedia, Emacs | https://en.wikipedia.org/wiki/Emacs | anglais | article | CC BY-SA

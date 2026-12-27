@@ -1,0 +1,11 @@
+id: bugs-celebres
+genre: cursus
+nom: Les bugs et les pannes célèbres
+description: Une fusée perdue, des millions d'écrans bleus : ce qui a cassé, et ce qu'on en a appris.
+version: 0.1.0
+base: 0.1.0
+groupe: petites | Une petite erreur, un gros dégât
+groupe: temps | Quand le calendrier se détraque
+groupe: pannes | Le jour où tout s'est arrêté
+groupe: attaques | Les attaques qui ont marqué
+groupe: lecons | Ce qu'on en apprend

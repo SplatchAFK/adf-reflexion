@@ -1,0 +1,12 @@
+titre: Pourquoi les mêmes erreurs reviennent
+genre: liens
+
+ressource: Wikibooks, Software Quality | https://en.wikibooks.org/wiki/Information_Technology_and_Ethics/Software_Quality | anglais | cours | CC BY-SA
+ressource: Wikipédia, Dette technique | https://fr.wikipedia.org/wiki/Dette_technique | français | article | CC BY-SA
+ressource: Wikipédia, Rasoir de Hanlon | https://fr.wikipedia.org/wiki/Rasoir_de_Hanlon | français | article | CC BY-SA
+ressource: Wikipédia, Erreur humaine | https://fr.wikipedia.org/wiki/Erreur_humaine | français | article | CC BY-SA
+ressource: Wikipedia, Technical debt | https://en.wikipedia.org/wiki/Technical_debt | anglais | article | CC BY-SA
+ressource: Wikipedia, Swiss cheese model | https://en.wikipedia.org/wiki/Swiss_cheese_model | anglais | article | CC BY-SA
+ressource: Wikipedia, Normal Accidents | https://en.wikipedia.org/wiki/Normal_Accidents | anglais | article | CC BY-SA
+ressource: Wikipedia, List of software bugs | https://en.wikipedia.org/wiki/List_of_software_bugs | anglais | article | CC BY-SA
+ressource: Wikipedia, Human error | https://en.wikipedia.org/wiki/Human_error | anglais | article | CC BY-SA

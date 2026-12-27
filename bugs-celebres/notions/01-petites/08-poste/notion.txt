@@ -1,0 +1,12 @@
+titre: Des innocents accusés par un logiciel
+genre: liens
+
+ressource: Vikidia, Royaume-Uni | https://fr.vikidia.org/wiki/Royaume-Uni | français | cours | CC BY-SA
+ressource: Vikidia, Justice | https://fr.vikidia.org/wiki/Justice | français | cours | CC BY-SA
+ressource: Wikipédia, Scandale de la Poste britannique | https://fr.wikipedia.org/wiki/Scandale_de_la_Poste_britannique | français | article | CC BY-SA
+ressource: Wikipédia, Mr Bates contre le Post Office | https://fr.wikipedia.org/wiki/Mr_Bates_contre_le_Post_Office | français | article | CC BY-SA
+ressource: Wikipédia, Erreur judiciaire | https://fr.wikipedia.org/wiki/Erreur_judiciaire | français | article | CC BY-SA
+ressource: Wikipedia, British Post Office scandal | https://en.wikipedia.org/wiki/British_Post_Office_scandal | anglais | article | CC BY-SA
+ressource: Wikipedia, Horizon accounting system | https://en.wikipedia.org/wiki/Horizon_accounting_system | anglais | article | CC BY-SA
+ressource: Wikipedia, Automation bias | https://en.wikipedia.org/wiki/Automation_bias | anglais | article | CC BY-SA
+ressource: Wikipedia, Alan Bates (subpostmaster) | https://en.wikipedia.org/wiki/Alan_Bates_(subpostmaster) | anglais | article | CC BY-SA

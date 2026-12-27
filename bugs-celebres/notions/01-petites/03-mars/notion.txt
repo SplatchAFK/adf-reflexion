@@ -1,0 +1,11 @@
+titre: Une sonde perdue pour une histoire d'unités
+genre: liens
+
+ressource: Vikidia, Mars (planète) | https://fr.vikidia.org/wiki/Mars_(plan%C3%A8te) | français | cours | CC BY-SA
+ressource: Wikibooks, Mars Climate Orbiter | https://en.wikibooks.org/wiki/Professionalism/Mars_Climate_Orbiter | anglais | cours | CC BY-SA
+ressource: Wikibooks, Conversion to the Metric Standard in the United States | https://en.wikibooks.org/wiki/Lentis/Conversion_to_the_Metric_Standard_in_the_United_States | anglais | cours | CC BY-SA
+ressource: Wikipédia, Mars Climate Orbiter | https://fr.wikipedia.org/wiki/Mars_Climate_Orbiter | français | article | CC BY-SA
+ressource: Wikipédia, Système international d'unités | https://fr.wikipedia.org/wiki/Syst%C3%A8me_international_d'unit%C3%A9s | français | article | CC BY-SA
+ressource: Wikipédia, Mars Polar Lander | https://fr.wikipedia.org/wiki/Mars_Polar_Lander | français | article | CC BY-SA
+ressource: Wikipedia, Mars Climate Orbiter | https://en.wikipedia.org/wiki/Mars_Climate_Orbiter | anglais | article | CC BY-SA
+ressource: Wikipedia, Metrication | https://en.wikipedia.org/wiki/Metrication | anglais | article | CC BY-SA
