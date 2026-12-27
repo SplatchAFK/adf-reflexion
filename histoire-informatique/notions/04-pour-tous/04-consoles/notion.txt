@@ -1,4 +1,4 @@
-titre: Ce que les jeux vidéo ont changé
+titre: Pong, Tetris et les consoles
 genre: liens
 
 ressource: Vikidia, Histoire du jeu vidéo | https://fr.vikidia.org/wiki/Histoire_du_jeu_vid%C3%A9o | français | cours | CC BY-SA
